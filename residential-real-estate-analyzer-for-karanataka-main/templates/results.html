@@ -1,0 +1,274 @@
+{% extends "base.html" %}
+{% block title %}Results – {{ locality }}, {{ city }} | Karnataka Real Estate Analyzer{% endblock %}
+
+{% block content %}
+
+<!-- ── Result Header ──────────────────────────────────────────────────── -->
+<section class="result-header-section">
+  <div class="container">
+    <div class="breadcrumb-row">
+      <a href="{{ url_for('index') }}"><i class="bi bi-house me-1"></i>Home</a>
+      <i class="bi bi-chevron-right mx-2"></i>
+      <a href="{{ url_for('predict') }}">Predict</a>
+      <i class="bi bi-chevron-right mx-2"></i>
+      <span>Results</span>
+    </div>
+    <div class="row align-items-center mt-3">
+      <div class="col-lg-7">
+        <div class="hero-badge mb-2"><i class="bi bi-pin-map me-1"></i>{{ locality }}, {{ city }}</div>
+        <h1 class="result-main-title">Property Price <span class="text-accent">Analysis</span></h1>
+        <p class="result-sub">
+          {{ bedrooms }} BHK {{ property_type }} · {{ area_sqft | int }} sq ft ·
+          Built {{ year_built }} · {{ bathrooms }} Bathrooms
+        </p>
+      </div>
+      <div class="col-lg-5 text-lg-end mt-3 mt-lg-0">
+        <a href="{{ url_for('predict') }}" class="btn btn-outline-light me-2">
+          <i class="bi bi-arrow-left me-1"></i>New Search
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Main Price Cards ───────────────────────────────────────────────── -->
+<section class="section-light py-5">
+  <div class="container">
+
+    <!-- ── Price Overview Row ──────────────────────────────────────────── -->
+    <div class="row g-4 mb-4">
+
+      <!-- Current Price -->
+      <div class="col-md-4">
+        <div class="price-card price-card-current">
+          <div class="price-card-label"><i class="bi bi-tag-fill me-1"></i>Current Estimated Price</div>
+          <div class="price-card-value">₹{{ "%.2f"|format(result.predicted_price) }} <span>Lakhs</span></div>
+          <div class="price-card-sub">≈ ₹{{ "{:,.0f}".format(result.predicted_price * 100000) }}</div>
+          <div class="price-card-badge">AI Prediction</div>
+        </div>
+      </div>
+
+      <!-- 5-Year Forecast -->
+      <div class="col-md-4">
+        <div class="price-card price-card-5yr">
+          <div class="price-card-label"><i class="bi bi-calendar-plus me-1"></i>Predicted in 5 Years</div>
+          <div class="price-card-value">₹{{ "%.2f"|format(result.price_5yr) }} <span>Lakhs</span></div>
+          <div class="price-card-sub">
+            +{{ result.insight.gain_5yr_pct }}% from current
+          </div>
+          <div class="price-card-badge badge-5yr">~{{ 2024 + 5 }}</div>
+        </div>
+      </div>
+
+      <!-- 10-Year Forecast -->
+      <div class="col-md-4">
+        <div class="price-card price-card-10yr">
+          <div class="price-card-label"><i class="bi bi-calendar2-plus me-1"></i>Predicted in 10 Years</div>
+          <div class="price-card-value">₹{{ "%.2f"|format(result.price_10yr) }} <span>Lakhs</span></div>
+          <div class="price-card-sub">
+            +{{ result.insight.gain_10yr_pct }}% from current
+          </div>
+          <div class="price-card-badge badge-10yr">~{{ 2024 + 10 }}</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Growth Rate + Insight ───────────────────────────────────────── -->
+    <div class="row g-4 mb-5">
+      <!-- Annual Growth -->
+      <div class="col-md-4">
+        <div class="metric-card">
+          <div class="metric-icon growth-icon"><i class="bi bi-graph-up-arrow"></i></div>
+          <div class="metric-body">
+            <div class="metric-label">Annual Growth Rate</div>
+            <div class="metric-value text-accent">{{ result.annual_growth }}%</div>
+            <div class="metric-sub">per year (estimated)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Investment Verdict -->
+      <div class="col-md-8">
+        {% set verdict = result.insight.verdict %}
+        {% if "Excellent" in verdict %}
+          {% set verdict_class = "verdict-excellent" %}
+          {% set verdict_icon = "bi-star-fill" %}
+        {% elif "Good" in verdict %}
+          {% set verdict_class = "verdict-good" %}
+          {% set verdict_icon = "bi-check-circle-fill" %}
+        {% elif "Moderate" in verdict %}
+          {% set verdict_class = "verdict-moderate" %}
+          {% set verdict_icon = "bi-exclamation-circle-fill" %}
+        {% else %}
+          {% set verdict_class = "verdict-low" %}
+          {% set verdict_icon = "bi-info-circle-fill" %}
+        {% endif %}
+        <div class="insight-card {{ verdict_class }}">
+          <div class="insight-header">
+            <i class="bi {{ verdict_icon }} me-2"></i>
+            Investment Insight: <strong>{{ verdict }}</strong>
+          </div>
+          <p class="insight-text mb-0">{{ result.insight.advice }}</p>
+          <div class="insight-gains mt-3 d-flex gap-4">
+            <div><span class="gain-label">5-Year Gain</span><span class="gain-value">+{{ result.insight.gain_5yr_pct }}%</span></div>
+            <div><span class="gain-label">10-Year Gain</span><span class="gain-value">+{{ result.insight.gain_10yr_pct }}%</span></div>
+            <div><span class="gain-label">Annual CAGR</span><span class="gain-value">{{ result.annual_growth }}%</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Charts Row ─────────────────────────────────────────────────── -->
+    <div class="row g-4 mb-4">
+
+      <!-- Future Price Forecast Chart -->
+      <div class="col-lg-5">
+        <div class="chart-card">
+          <div class="chart-card-title">
+            <i class="bi bi-graph-up me-2 text-accent"></i>Price Forecast Timeline
+          </div>
+          <div class="chart-wrap">
+            <canvas id="forecastChart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Locality Comparison Chart -->
+      <div class="col-lg-7">
+        <div class="chart-card">
+          <div class="chart-card-title">
+            <i class="bi bi-bar-chart-line me-2 text-accent"></i>Locality Price Comparison — {{ city }}
+          </div>
+          <div class="chart-wrap">
+            <canvas id="comparisonChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Average Price by Locality Chart ───────────────────────────── -->
+    <div class="row g-4 mb-4">
+      <div class="col-12">
+        <div class="chart-card">
+          <div class="chart-card-title">
+            <i class="bi bi-bar-chart-fill me-2 text-accent"></i>Average Property Prices by Locality — {{ city }}
+          </div>
+          <div style="height:320px;">
+            <canvas id="avgPriceChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Price Trend Chart ─────────────────────────────────────────── -->
+    <div class="row g-4 mb-5">
+      <div class="col-12">
+        <div class="chart-card">
+          <div class="chart-card-title">
+            <i class="bi bi-activity me-2 text-accent"></i>Price Trend by Year Built — {{ locality }}, {{ city }}
+          </div>
+          <div style="height:280px;">
+            <canvas id="trendChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Locality Comparison Table ─────────────────────────────────── -->
+    <div class="row g-4">
+      <div class="col-12">
+        <div class="comp-table-card">
+          <div class="comp-table-header">
+            <h5 class="mb-0">
+              <i class="bi bi-table me-2 text-accent"></i>
+              Similar Properties in Other Localities — {{ city }}
+            </h5>
+            <p class="text-muted small mb-0 mt-1">
+              Same spec ({{ area_sqft | int }} sq ft · {{ bedrooms }} BHK · {{ bathrooms }} Bath · {{ property_type }})
+            </p>
+          </div>
+          <div class="table-responsive">
+            <table class="table comp-table align-middle mb-0">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Locality</th>
+                  <th>Estimated Price</th>
+                  <th>vs Selected Locality</th>
+                  <th>Annual Growth</th>
+                  <th>Price / sq ft</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Selected locality row -->
+                <tr class="table-selected-row">
+                  <td><span class="rank-badge rank-you">YOU</span></td>
+                  <td>
+                    <strong>{{ locality }}</strong>
+                    <span class="badge ms-2" style="background:#7c3aed;font-size:0.7rem;">Selected</span>
+                  </td>
+                  <td><span class="price-strong">₹{{ "%.2f"|format(result.predicted_price) }}L</span></td>
+                  <td><span class="badge bg-secondary">–</span></td>
+                  <td>{{ result.annual_growth }}%</td>
+                  <td>₹{{ "{:,.0f}".format(result.predicted_price * 100000 / area_sqft) }}/sq ft</td>
+                </tr>
+                {% for comp in comparison[:15] %}
+                {% set diff = comp.price - result.predicted_price %}
+                {% set diff_pct = ((comp.price - result.predicted_price) / result.predicted_price * 100) | round(1) %}
+                <tr>
+                  <td><span class="rank-badge">{{ loop.index }}</span></td>
+                  <td>{{ comp.locality }}</td>
+                  <td><span class="price-normal">₹{{ "%.2f"|format(comp.price) }}L</span></td>
+                  <td>
+                    {% if diff > 0 %}
+                      <span class="diff-positive"><i class="bi bi-arrow-up me-1"></i>+{{ "%.2f"|format(diff) }}L ({{ diff_pct }}%)</span>
+                    {% elif diff < 0 %}
+                      <span class="diff-negative"><i class="bi bi-arrow-down me-1"></i>{{ "%.2f"|format(diff) }}L ({{ diff_pct }}%)</span>
+                    {% else %}
+                      <span class="text-muted">Same</span>
+                    {% endif %}
+                  </td>
+                  <td>{{ comp.growth_rate }}%</td>
+                  <td>₹{{ "{:,.0f}".format(comp.price * 100000 / area_sqft) }}/sq ft</td>
+                </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Actions ────────────────────────────────────────────────────── -->
+    <div class="text-center mt-5 d-flex gap-3 justify-content-center flex-wrap">
+      <a href="{{ url_for('predict') }}" class="btn btn-hero-primary">
+        <i class="bi bi-arrow-repeat me-2"></i>New Prediction
+      </a>
+      <button onclick="window.print()" class="btn btn-outline-light">
+        <i class="bi bi-printer me-2"></i>Print / Save Report
+      </button>
+    </div>
+
+  </div>
+</section>
+
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+// Inject server-side data for charts
+const RESULT_DATA = {
+  city:             {{ city | tojson }},
+  locality:         {{ locality | tojson }},
+  currentPrice:     {{ result.predicted_price }},
+  price5yr:         {{ result.price_5yr }},
+  price10yr:        {{ result.price_10yr }},
+  annualGrowth:     {{ result.annual_growth }},
+  comparison:       {{ comparison | tojson }},
+  avgPrices:        {{ avg_prices | tojson }},
+  trend:            {{ trend | tojson }},
+  selectedLocality: {{ locality | tojson }},
+};
+</script>
+<script src="{{ url_for('static', filename='js/results.js') }}"></script>
+{% endblock %}

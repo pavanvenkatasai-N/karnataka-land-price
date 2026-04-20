@@ -1,0 +1,193 @@
+{% extends "base.html" %}
+{% block title %}Predict Price – Karnataka Real Estate Analyzer{% endblock %}
+
+{% block content %}
+
+<!-- ── Page Header ────────────────────────────────────────────────────── -->
+<section class="page-header">
+  <div class="container text-center">
+    <div class="hero-badge mb-3"><i class="bi bi-calculator me-1"></i>Price Estimator</div>
+    <h1 class="page-title">Property Price <span class="text-accent">Prediction</span></h1>
+    <p class="page-sub">Fill in the property details and let the AI estimate the market price for you.</p>
+  </div>
+</section>
+
+<!-- ── Prediction Form ────────────────────────────────────────────────── -->
+<section class="section-light py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+
+        <div class="form-card">
+          <div class="form-card-header">
+            <i class="bi bi-house-add-fill me-2"></i>Enter Property Details
+          </div>
+          <div class="form-card-body">
+            <form action="{{ url_for('predict') }}" method="POST" id="predictForm">
+
+              <!-- Row 1: City + Locality -->
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="city">
+                    <i class="bi bi-geo-alt-fill me-1 text-accent"></i>City
+                  </label>
+                  <select class="form-select custom-select" id="city" name="city" required>
+                    <option value="" disabled selected>Select a city…</option>
+                    {% for city in meta["cities"] %}
+                    <option value="{{ city }}">{{ city }}</option>
+                    {% endfor %}
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="locality">
+                    <i class="bi bi-pin-map-fill me-1 text-accent"></i>Locality
+                  </label>
+                  <select class="form-select custom-select" id="locality" name="locality" required disabled>
+                    <option value="" disabled selected>Select city first…</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Row 2: Area + Property Type -->
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="area_sqft">
+                    <i class="bi bi-arrows-angle-expand me-1 text-accent"></i>Area (Square Feet)
+                  </label>
+                  <div class="input-group custom-input-group">
+                    <input type="number" class="form-control custom-input" id="area_sqft"
+                           name="area_sqft" min="300" max="10000" placeholder="e.g. 1200" required />
+                    <span class="input-group-text">sq ft</span>
+                  </div>
+                  <div class="form-text">Enter area between 300 – 10,000 sq ft</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="property_type">
+                    <i class="bi bi-building me-1 text-accent"></i>Property Type
+                  </label>
+                  <select class="form-select custom-select" id="property_type" name="property_type" required>
+                    {% for pt in meta["property_types"] %}
+                    <option value="{{ pt }}">{{ pt }}</option>
+                    {% endfor %}
+                  </select>
+                </div>
+              </div>
+
+              <!-- Row 3: Bedrooms + Bathrooms + Year -->
+              <div class="row g-3 mb-4">
+                <div class="col-md-4">
+                  <label class="form-label" for="bedrooms">
+                    <i class="bi bi-door-open me-1 text-accent"></i>Bedrooms
+                  </label>
+                  <select class="form-select custom-select" id="bedrooms" name="bedrooms" required>
+                    {% for n in [1,2,3,4,5] %}
+                    <option value="{{ n }}" {% if n==2 %}selected{% endif %}>{{ n }} BHK</option>
+                    {% endfor %}
+                  </select>
+                </div>
+                <div class="col-md-4">
+                  <label class="form-label" for="bathrooms">
+                    <i class="bi bi-droplet-fill me-1 text-accent"></i>Bathrooms
+                  </label>
+                  <select class="form-select custom-select" id="bathrooms" name="bathrooms" required>
+                    {% for n in [1,2,3,4,5] %}
+                    <option value="{{ n }}" {% if n==2 %}selected{% endif %}>{{ n }}</option>
+                    {% endfor %}
+                  </select>
+                </div>
+                <div class="col-md-4">
+                  <label class="form-label" for="year_built">
+                    <i class="bi bi-calendar3 me-1 text-accent"></i>Year Built
+                  </label>
+                  <select class="form-select custom-select" id="year_built" name="year_built">
+                    {% for y in range(2024, 1999, -1) %}
+                    <option value="{{ y }}" {% if y==2015 %}selected{% endif %}>{{ y }}</option>
+                    {% endfor %}
+                  </select>
+                </div>
+              </div>
+
+              <!-- Submit -->
+              <div class="d-grid">
+                <button type="submit" class="btn btn-predict-submit" id="submitBtn">
+                  <span id="btnNormal"><i class="bi bi-magic me-2"></i>Predict Property Price</span>
+                  <span id="btnLoading" class="d-none">
+                    <span class="spinner-border spinner-border-sm me-2"></span>Analyzing…
+                  </span>
+                </button>
+              </div>
+
+            </form>
+          </div>
+        </div>
+
+        <!-- Tips card -->
+        <div class="tips-card mt-4">
+          <h6 class="tips-title"><i class="bi bi-lightbulb-fill me-2"></i>Tips for Best Results</h6>
+          <ul class="tips-list">
+            <li>Enter the actual carpet area, not super-built-up area.</li>
+            <li>Choose the city and locality where the property is physically located.</li>
+            <li>Predictions are estimates based on historical data and ML — actual prices may vary.</li>
+            <li>Use the results page to compare localities before making a decision.</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Sidebar info -->
+      <div class="col-lg-4 mt-4 mt-lg-0">
+        <div class="info-sidebar">
+          <h6 class="sidebar-title">
+            <i class="bi bi-info-circle-fill me-2 text-accent"></i>About the Model
+          </h6>
+          <p>Our <strong>Random Forest Regressor</strong> is trained on {{ "2,520" }} Karnataka residential property records.</p>
+          <div class="model-stat">
+            <span>Algorithm</span><strong>Random Forest</strong>
+          </div>
+          <div class="model-stat">
+            <span>Trees</span><strong>200 Estimators</strong>
+          </div>
+          <div class="model-stat">
+            <span>Model Accuracy</span><strong>~R² ≥ 0.90</strong>
+          </div>
+          <div class="model-stat">
+            <span>Cities</span><strong>8 Karnataka Cities</strong>
+          </div>
+          <div class="model-stat">
+            <span>Localities</span><strong>58+</strong>
+          </div>
+          <hr class="my-3" style="border-color:#333">
+          <h6 class="sidebar-title">
+            <i class="bi bi-shield-check-fill me-2 text-accent"></i>Features Used
+          </h6>
+          <div class="feature-pill-list">
+            <span class="feature-pill">City</span>
+            <span class="feature-pill">Locality</span>
+            <span class="feature-pill">Area (sq ft)</span>
+            <span class="feature-pill">Bedrooms</span>
+            <span class="feature-pill">Bathrooms</span>
+            <span class="feature-pill">Property Type</span>
+            <span class="feature-pill">Property Age</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+const LOCALITIES = {{ meta["city_localities"] | tojson }};
+// Auto-fill city from query string
+const urlParams = new URLSearchParams(window.location.search);
+const preCity = urlParams.get('city');
+if (preCity) {
+  const citySelect = document.getElementById('city');
+  citySelect.value = preCity;
+  populateLocalities(preCity);
+}
+</script>
+{% endblock %}

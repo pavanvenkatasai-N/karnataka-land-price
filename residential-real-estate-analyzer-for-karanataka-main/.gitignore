@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local SQLite DB (regenerated from CSV at runtime)
+real_estate.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Vercel build cache
+.vercel/
+
+# NOTE: models/ files (rf_model.joblib, encoders.joblib, meta.json) are
+# intentionally NOT ignored – they must be committed so Vercel can read
+# them at cold-start without needing to retrain on every deploy.

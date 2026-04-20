@@ -1,0 +1,7 @@
+{
+  "startupCommands": [
+    "cd /home/user/app && pip install -r requirements.txt -q && python app.py"
+  ],
+  "projectId": "59d8aa2f-fa1f-4a48-b0b8-da516f4aa1dc",
+  "templateId": "any"
+}

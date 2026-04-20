@@ -1,0 +1,253 @@
+{% extends "base.html" %}
+{% block title %}Home – Karnataka Real Estate Analyzer{% endblock %}
+
+{% block content %}
+
+<!-- ── Hero ──────────────────────────────────────────────────────────────── -->
+<section class="hero-section">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content text-center">
+    <div class="hero-badge mb-3">
+      <i class="bi bi-geo-alt-fill me-1"></i>Karnataka, India
+    </div>
+    <h1 class="hero-title">Residential Real Estate<br><span class="text-accent">AI Price Analyzer</span></h1>
+    <p class="hero-subtitle">
+      Predict property prices, compare localities, and forecast future investment<br>
+      returns across top cities in Karnataka — powered by Machine Learning.
+    </p>
+    <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
+      <a href="{{ url_for('predict') }}" class="btn btn-hero-primary">
+        <i class="bi bi-magic me-2"></i>Predict Property Price
+      </a>
+      <a href="#how-it-works" class="btn btn-hero-secondary">
+        <i class="bi bi-play-circle me-2"></i>How It Works
+      </a>
+    </div>
+
+    <!-- Stats row -->
+    <div class="hero-stats row justify-content-center mt-5 g-3">
+      <div class="col-6 col-md-3">
+        <div class="stat-card">
+          <div class="stat-number">{{ stats | length }}</div>
+          <div class="stat-label">Localities Covered</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-card">
+          <div class="stat-number">8</div>
+          <div class="stat-label">Karnataka Cities</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-card">
+          <div class="stat-number">2,520+</div>
+          <div class="stat-label">Property Records</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-card">
+          <div class="stat-number">RF</div>
+          <div class="stat-label">ML Algorithm</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Cities Grid ─────────────────────────────────────────────────────── -->
+<section class="section-light py-5">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <span class="section-badge">Coverage</span>
+      <h2 class="section-title">Cities We Analyze</h2>
+      <p class="section-sub">Choose your city and get AI-powered insights into residential property markets.</p>
+    </div>
+
+    {% set city_icons = {
+      "Bengaluru":  "bi-building",
+      "Mysuru":     "bi-bank",
+      "Mangaluru":  "bi-water",
+      "Hubballi":   "bi-gear",
+      "Belagavi":   "bi-shield",
+      "Shivamogga": "bi-tree",
+      "Tumakuru":   "bi-sun",
+      "Davanagere": "bi-lightning"
+    } %}
+
+    {% set city_descs = {
+      "Bengaluru":  "Silicon Valley of India",
+      "Mysuru":     "Heritage & Tourism Hub",
+      "Mangaluru":  "Coastal Business City",
+      "Hubballi":   "Twin Cities of Commerce",
+      "Belagavi":   "Border Trade City",
+      "Shivamogga": "Gateway to Malnad",
+      "Tumakuru":   "Silk City of Karnataka",
+      "Davanagere": "Steel Town"
+    } %}
+
+    {% set city_localities = meta["city_localities"] %}
+    <div class="row g-4">
+      {% for city, localities in city_localities.items() %}
+      <div class="col-sm-6 col-lg-3">
+        <div class="city-card" onclick="window.location='{{ url_for('predict') }}?city={{ city }}'">
+          <div class="city-icon-wrap">
+            <i class="bi {{ city_icons.get(city, 'bi-geo-alt') }}"></i>
+          </div>
+          <h5 class="city-name">{{ city }}</h5>
+          <p class="city-desc">{{ city_descs.get(city, '') }}</p>
+          <div class="city-meta">
+            <span><i class="bi bi-pin-map me-1"></i>{{ localities | length }} Localities</span>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ── How It Works ────────────────────────────────────────────────────── -->
+<section class="section-dark py-5" id="how-it-works">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <span class="section-badge">Process</span>
+      <h2 class="section-title text-white">How It Works</h2>
+      <p class="section-sub text-muted">Three simple steps to get your property analysis</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <div class="step-icon"><i class="bi bi-pencil-square"></i></div>
+          <h5>Enter Details</h5>
+          <p>Select city, locality, area (sq ft), bedrooms, bathrooms, and property type.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <div class="step-icon"><i class="bi bi-cpu"></i></div>
+          <h5>AI Analysis</h5>
+          <p>Our Random Forest model analyses 200+ decision trees to estimate the best price.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <div class="step-icon"><i class="bi bi-graph-up-arrow"></i></div>
+          <h5>Get Insights</h5>
+          <p>View current price, 5/10-year forecast, locality comparison charts, and investment advice.</p>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-5">
+      <a href="{{ url_for('predict') }}" class="btn btn-hero-primary btn-lg">
+        <i class="bi bi-arrow-right-circle me-2"></i>Start Predicting
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── City Average Prices Overview Chart ─────────────────────────────── -->
+<section class="section-light py-5">
+  <div class="container">
+    <div class="section-header text-center mb-4">
+      <span class="section-badge">Market Data</span>
+      <h2 class="section-title">Average Property Prices by City</h2>
+      <p class="section-sub">Market overview based on our dataset of 2,520+ properties</p>
+    </div>
+
+    <!-- City selector tabs -->
+    <div class="chart-city-tabs d-flex flex-wrap gap-2 justify-content-center mb-4" id="cityTabs">
+      {% for city in meta["cities"] %}
+      <button class="btn btn-tab {% if loop.first %}active{% endif %}" data-city="{{ city }}">{{ city }}</button>
+      {% endfor %}
+    </div>
+
+    <div class="chart-container-lg">
+      <canvas id="overviewChart"></canvas>
+    </div>
+  </div>
+</section>
+
+<!-- ── Recent Searches ─────────────────────────────────────────────────── -->
+{% if recent %}
+<section class="section-dark py-5">
+  <div class="container">
+    <div class="section-header text-center mb-4">
+      <span class="section-badge">Activity</span>
+      <h2 class="section-title text-white">Recent Searches</h2>
+    </div>
+    <div class="table-responsive recent-table-wrap">
+      <table class="table recent-table align-middle">
+        <thead>
+          <tr>
+            <th>City</th><th>Locality</th><th>Area</th>
+            <th>Beds/Baths</th><th>Predicted Price</th><th>5-Year Price</th><th>Searched</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for r in recent %}
+          <tr>
+            <td><span class="badge-city">{{ r.city }}</span></td>
+            <td>{{ r.locality }}</td>
+            <td>{{ r.area_sqft | int }} sq ft</td>
+            <td>{{ r.bedrooms }}B / {{ r.bathrooms }}Ba</td>
+            <td>
+              {% if r.predicted_price %}
+                <span class="price-highlight">₹{{ "%.2f"|format(r.predicted_price) }}L</span>
+              {% else %}–{% endif %}
+            </td>
+            <td>
+              {% if r.price_5yr %}
+                <span class="text-accent fw-600">₹{{ "%.2f"|format(r.price_5yr) }}L</span>
+              {% else %}–{% endif %}
+            </td>
+            <td class="text-muted small">{{ r.searched_at[:16] if r.searched_at else '–' }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- ── Features ───────────────────────────────────────────────────────── -->
+<section class="section-light py-5">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <span class="section-badge">Features</span>
+      <h2 class="section-title">Platform Capabilities</h2>
+    </div>
+    <div class="row g-4">
+      {% set features = [
+        ("bi-graph-up-arrow","Price Prediction","AI-powered price estimation using Random Forest Regression trained on 2,500+ Karnataka properties."),
+        ("bi-map","Locality Comparison","Compare property prices across all localities in the same city side by side."),
+        ("bi-calendar-check","Future Forecast","5 and 10-year price forecasting based on locality-specific growth rates."),
+        ("bi-bar-chart-line","Visual Analytics","Interactive charts – locality comparisons, price trends, and market overviews."),
+        ("bi-lightbulb","Investment Insights","Get data-backed investment recommendations with ROI estimates."),
+        ("bi-database","Property Database","2,500+ residential property records across 8 Karnataka cities."),
+      ] %}
+      {% for icon, title, desc in features %}
+      <div class="col-md-6 col-lg-4">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="bi {{ icon }}"></i></div>
+          <h6 class="feature-title">{{ title }}</h6>
+          <p class="feature-desc">{{ desc }}</p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+  // Pass city data from Flask to JS
+  const CITY_DATA_INDEX = {{ stats | tojson }};
+  const META = {{ meta | tojson }};
+</script>
+<script src="{{ url_for('static', filename='js/charts.js') }}"></script>
+{% endblock %}

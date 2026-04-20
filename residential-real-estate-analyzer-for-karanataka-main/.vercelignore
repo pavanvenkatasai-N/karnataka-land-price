@@ -1,0 +1,19 @@
+# Strip files that are not needed at runtime to keep the Vercel bundle small.
+
+# Local SQLite database (Vercel uses /tmp instead)
+real_estate.db
+
+# Dataset generator script (not needed after CSV is generated)
+dataset/generate_dataset.py
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Dev / IDE
+.vscode/
+.idea/
+.DS_Store
+
+# README (not needed at runtime)
+README.md

@@ -1,0 +1,2521 @@
+id,city,locality,area_sqft,bedrooms,bathrooms,property_type,year_built,price_lakhs
+1,Tumakuru,Vasavi Nagar,1754,1,1,Apartment,2016,31.59
+2,Mysuru,Saraswathipuram,711,2,2,Apartment,2010,29.14
+3,Shivamogga,Vinoba Nagar,2242,2,2,Apartment,2013,54.23
+4,Bengaluru,Electronic City,639,1,1,Apartment,2007,33.63
+5,Bengaluru,Sarjapur Road,1479,2,2,Apartment,2008,91.88
+6,Tumakuru,SS Puram,1358,4,3,Independent House,2011,36.14
+7,Hubballi,Gokul Road,3002,4,3,Independent House,2023,142.18
+8,Davanagere,Kondajji Layout,2019,2,2,Apartment,2022,32.47
+9,Davanagere,MCC B Block,1097,2,2,Apartment,2023,21.72
+10,Mangaluru,Derebail,2338,3,2,Independent House,2019,93.74
+11,Shivamogga,Jyothi Nagar,663,2,2,Apartment,2011,12.64
+12,Davanagere,Hadadi Road,2825,2,3,Independent House,2003,71.58
+13,Bengaluru,Electronic City,1482,4,4,Independent House,2010,98.71
+14,Tumakuru,Tiptur Road,2220,4,3,Villa,2011,52.43
+15,Belagavi,Shastri Nagar,2133,4,4,Apartment,2014,51.85
+16,Bengaluru,Whitefield,1429,2,2,Independent House,2010,109.41
+17,Mysuru,Saraswathipuram,1389,4,4,Apartment,2020,72.46
+18,Belagavi,Tilakwadi,3059,4,3,Villa,2016,126.43
+19,Belagavi,Angol,1846,4,4,Apartment,2005,39.16
+20,Hubballi,Keshwapur,689,4,3,Apartment,2023,20.35
+21,Belagavi,Camp Area,949,1,1,Apartment,2013,28.45
+22,Hubballi,Vidyanagar,1725,3,3,Independent House,2023,67.77
+23,Davanagere,SS Layout,1715,2,4,Independent House,2004,35.15
+24,Mangaluru,Derebail,4611,3,5,Villa,2010,237.66
+25,Belagavi,Shastri Nagar,3246,2,4,Independent House,2017,96.6
+26,Mysuru,Hebbal,4165,4,4,Villa,2011,198.88
+27,Tumakuru,B H Road,1763,1,1,Apartment,2002,34.24
+28,Bengaluru,Jayanagar,1233,4,4,Apartment,2016,128.87
+29,Hubballi,Shivaji Nagar,2168,3,4,Independent House,2016,74.96
+30,Mangaluru,Bondel,2287,4,3,Villa,2002,110.23
+31,Mysuru,Nazarbad,1261,2,3,Independent House,2018,66.54
+32,Bengaluru,Whitefield,4958,5,5,Villa,2003,490.13
+33,Belagavi,Angol,3397,4,3,Independent House,2002,80.34
+34,Belagavi,Tilakwadi,1365,4,4,Apartment,2015,38.73
+35,Davanagere,Venkatesh Layout,918,2,2,Apartment,2001,12.89
+36,Shivamogga,Kuvempu Nagar,1732,2,2,Apartment,2012,42.89
+37,Belagavi,Angol,3355,5,4,Villa,2019,108.7
+38,Mysuru,Kuvempunagar,2305,2,1,Apartment,2007,77.34
+39,Mangaluru,Kuloor,889,3,3,Apartment,2007,29.91
+40,Davanagere,Venkatesh Layout,1231,2,1,Apartment,2000,18.16
+41,Bengaluru,Whitefield,2163,3,1,Apartment,2002,137.19
+42,Bengaluru,Marathahalli,1248,2,4,Independent House,2023,100.01
+43,Tumakuru,Vasavi Nagar,3348,3,2,Independent House,2023,84.28
+44,Tumakuru,Vasavi Nagar,3552,5,5,Villa,2019,109.88
+45,Mangaluru,Derebail,1892,4,2,Independent House,2021,89.32
+46,Belagavi,Mahantesh Nagar,3461,3,3,Villa,2015,132.96
+47,Belagavi,Nehru Nagar,1512,1,1,Apartment,2017,35.84
+48,Davanagere,PJ Extension,1510,2,2,Apartment,2023,32.98
+49,Tumakuru,Kyathasandra,678,4,1,Row House,2022,15.48
+50,Bengaluru,Yelahanka,802,3,1,Apartment,2004,37.76
+51,Bengaluru,Electronic City,1636,3,2,Independent House,2005,110.3
+52,Bengaluru,Sarjapur Road,1909,4,2,Independent House,2015,154.55
+53,Tumakuru,Vasavi Nagar,2472,3,2,Independent House,2020,61.85
+54,Mysuru,Dattagalli,2362,2,2,Apartment,2003,72.75
+55,Shivamogga,Shivaji Circle,3892,5,4,Villa,2021,175.14
+56,Belagavi,Vadgaon,1842,1,1,Apartment,2005,28.86
+57,Bengaluru,Whitefield,2488,4,1,Apartment,2017,181.6
+58,Mysuru,Kuvempunagar,1707,4,2,Independent House,2007,76.85
+59,Hubballi,Vidyanagar,2477,4,3,Independent House,2007,89.23
+60,Tumakuru,SS Puram,1496,1,1,Apartment,2011,29.2
+61,Mysuru,Bogadi,1427,1,1,Apartment,2005,34.4
+62,Shivamogga,Kuvempu Nagar,1349,2,4,Independent House,2006,38.98
+63,Tumakuru,Vasavi Nagar,628,2,2,Apartment,2009,11.82
+64,Shivamogga,Sagar Road,1956,2,4,Independent House,2021,43.9
+65,Belagavi,Angol,2217,3,2,Independent House,2016,58.63
+66,Davanagere,SS Layout,815,2,1,Row House,2008,14.08
+67,Shivamogga,Sagar Road,1943,2,2,Apartment,2020,39.1
+68,Tumakuru,SS Puram,1754,1,1,Apartment,2002,35.92
+69,Davanagere,PJ Extension,605,1,1,Studio,2017,9.97
+70,Belagavi,Angol,1896,2,2,Apartment,2018,40.97
+71,Hubballi,Gokul Road,2041,3,2,Independent House,2023,82.02
+72,Bengaluru,Electronic City,3180,3,3,Independent House,2023,242.37
+73,Shivamogga,Jyothi Nagar,3110,4,2,Independent House,2016,86.21
+74,Bengaluru,Jayanagar,1170,2,1,Apartment,2000,98.99
+75,Mangaluru,Kadri,1770,1,1,Apartment,2008,71.79
+76,Bengaluru,Sarjapur Road,790,4,3,Row House,2002,61.07
+77,Mysuru,Nazarbad,4215,3,4,Villa,2000,250.74
+78,Mysuru,Kuvempunagar,1008,3,1,Apartment,2010,40.52
+79,Bengaluru,Indiranagar,2896,3,2,Independent House,2016,383.45
+80,Mangaluru,Bejai,1871,4,4,Independent House,2003,92.48
+81,Mangaluru,Balmatta,2986,3,4,Independent House,2021,210.09
+82,Bengaluru,Whitefield,731,3,1,Apartment,2018,53.99
+83,Shivamogga,Kuvempu Nagar,1242,3,1,Row House,2021,37.64
+84,Tumakuru,Tiptur Road,3063,3,2,Independent House,2014,59.18
+85,Tumakuru,B H Road,3270,3,2,Independent House,2020,102.74
+86,Shivamogga,Vinoba Nagar,3657,3,5,Villa,2021,134.41
+87,Shivamogga,Vinoba Nagar,2571,4,2,Independent House,2021,80.31
+88,Bengaluru,HSR Layout,2151,2,1,Row House,2021,224.45
+89,Mysuru,Kuvempunagar,718,1,1,Apartment,2008,24.02
+90,Bengaluru,Whitefield,1975,3,2,Apartment,2016,144.29
+91,Bengaluru,Indiranagar,4249,5,5,Villa,2011,747.5
+92,Bengaluru,Electronic City,2752,3,2,Independent House,2015,201.95
+93,Hubballi,Vidyanagar,893,4,4,Apartment,2022,32.11
+94,Mangaluru,Derebail,2524,3,2,Independent House,2002,88.66
+95,Davanagere,Kondajji Layout,4539,5,3,Villa,2020,116.38
+96,Belagavi,Vadgaon,4164,4,5,Villa,2021,141.08
+97,Davanagere,SS Layout,2476,2,4,Independent House,2019,55.11
+98,Hubballi,Tarihal,2859,4,4,Independent House,2019,81.23
+99,Belagavi,Angol,1559,3,2,Apartment,2013,33.03
+100,Tumakuru,B H Road,1800,3,2,Apartment,2003,44.25
+101,Bengaluru,Marathahalli,3053,3,2,Independent House,2009,212.09
+102,Bengaluru,Bannerghatta Road,3472,4,3,Villa,2017,328.71
+103,Davanagere,Hadadi Road,2971,3,2,Independent House,2020,77.66
+104,Mysuru,Dattagalli,3070,4,4,Independent House,2020,143.05
+105,Bengaluru,Marathahalli,2924,3,3,Independent House,2002,206.55
+106,Tumakuru,Mandipet,625,1,1,Studio,2005,9.16
+107,Bengaluru,Yelahanka,4573,4,5,Villa,2018,416.56
+108,Davanagere,Venkatesh Layout,456,1,1,Studio,2015,5.79
+109,Belagavi,Camp Area,1276,1,1,Apartment,2014,37.84
+110,Shivamogga,Shivaji Circle,3710,5,3,Villa,2022,185.85
+111,Bengaluru,Sarjapur Road,1825,3,2,Independent House,2009,131.18
+112,Hubballi,Gokul Road,2716,5,5,Villa,2009,134.93
+113,Bengaluru,Yelahanka,2421,4,4,Apartment,2012,140.75
+114,Mangaluru,Kuloor,1645,4,4,Independent House,2012,71.92
+115,Davanagere,PJ Extension,3399,4,5,Villa,2001,98.35
+116,Hubballi,Tarihal,2902,3,4,Independent House,2018,77.24
+117,Mysuru,Nazarbad,2586,4,2,Independent House,2001,131.62
+118,Tumakuru,B H Road,2303,4,3,Independent House,2018,67.19
+119,Davanagere,Kondajji Layout,1855,3,2,Apartment,2021,32.35
+120,Mysuru,Kuvempunagar,1491,3,2,Independent House,2016,66.4
+121,Tumakuru,SS Puram,1437,2,2,Independent House,2002,34.03
+122,Shivamogga,Nehru Nagar,498,1,1,Studio,2019,8.53
+123,Shivamogga,Sagar Road,1930,1,1,Row House,2019,36.07
+124,Shivamogga,Shivaji Circle,1628,4,3,Apartment,2001,44.72
+125,Davanagere,Venkatesh Layout,3071,2,2,Independent House,2012,61.06
+126,Mysuru,Hebbal,1390,2,4,Independent House,2010,44.94
+127,Bengaluru,Jayanagar,2891,4,2,Independent House,2013,331.51
+128,Mysuru,Jayalakshmipuram,1632,4,4,Row House,2019,83.01
+129,Shivamogga,Vinoba Nagar,882,1,1,Apartment,2012,20.5
+130,Bengaluru,Bannerghatta Road,2271,1,1,Apartment,2018,140.42
+131,Bengaluru,Marathahalli,561,1,1,Studio,2000,28.06
+132,Mangaluru,Derebail,739,1,1,Apartment,2003,21.44
+133,Mangaluru,Bondel,1993,4,3,Apartment,2001,68.53
+134,Bengaluru,Indiranagar,1946,4,1,Apartment,2004,229.95
+135,Bengaluru,Bannerghatta Road,2068,2,2,Apartment,2001,104.15
+136,Tumakuru,Vasavi Nagar,1931,2,1,Apartment,2009,34.0
+137,Hubballi,Navanagar,1231,1,1,Apartment,2023,33.04
+138,Hubballi,Shivaji Nagar,766,1,1,Apartment,2021,20.98
+139,Bengaluru,HSR Layout,1971,2,1,Apartment,2001,144.11
+140,Bengaluru,Indiranagar,3465,4,4,Villa,2000,537.77
+141,Belagavi,Nehru Nagar,873,4,3,Apartment,2010,24.3
+142,Tumakuru,Mandipet,1323,1,1,Row House,2011,25.67
+143,Mangaluru,Derebail,629,1,1,Row House,2018,23.31
+144,Mangaluru,Balmatta,2663,2,2,Independent House,2008,154.22
+145,Tumakuru,Vasavi Nagar,1496,1,1,Apartment,2013,25.96
+146,Bengaluru,Bannerghatta Road,4051,4,4,Villa,2008,388.42
+147,Mysuru,Jayalakshmipuram,1171,3,1,Apartment,2005,41.95
+148,Davanagere,Kondajji Layout,2606,2,2,Independent House,2009,44.54
+149,Bengaluru,Electronic City,2405,4,1,Row House,2005,156.21
+150,Davanagere,PJ Extension,2967,3,2,Independent House,2009,70.5
+151,Mangaluru,Balmatta,1689,3,4,Independent House,2023,122.45
+152,Bengaluru,Yelahanka,3158,5,3,Villa,2009,281.72
+153,Tumakuru,Tiptur Road,2245,1,1,Row House,2010,35.48
+154,Belagavi,Mahantesh Nagar,889,2,1,Apartment,2002,20.96
+155,Bengaluru,HSR Layout,1566,4,4,Independent House,2007,170.25
+156,Bengaluru,Sarjapur Road,2159,4,4,Row House,2004,167.22
+157,Mysuru,Bogadi,634,1,1,Studio,2021,14.8
+158,Mysuru,Vijayanagar,2092,1,1,Apartment,2018,66.29
+159,Bengaluru,Koramangala,2331,4,2,Independent House,2016,322.18
+160,Bengaluru,Marathahalli,1796,4,3,Apartment,2004,113.31
+161,Belagavi,Nehru Nagar,1713,3,3,Apartment,2017,42.22
+162,Bengaluru,Electronic City,2582,3,3,Independent House,2013,173.11
+163,Mangaluru,Pandeshwar,3103,3,3,Villa,2013,227.85
+164,Bengaluru,HSR Layout,519,1,1,Studio,2023,39.63
+165,Bengaluru,Electronic City,3396,3,2,Independent House,2003,227.76
+166,Hubballi,Shivaji Nagar,3054,3,2,Independent House,2021,115.57
+167,Davanagere,PJ Extension,1896,4,3,Independent House,2008,46.2
+168,Mangaluru,Bondel,2141,3,3,Apartment,2019,88.26
+169,Bengaluru,Electronic City,2210,3,2,Apartment,2019,148.17
+170,Bengaluru,Koramangala,1179,4,1,Apartment,2021,128.65
+171,Davanagere,PJ Extension,463,1,1,Studio,2003,6.83
+172,Bengaluru,Electronic City,538,1,1,Studio,2019,27.01
+173,Shivamogga,Kuvempu Nagar,2991,4,3,Independent House,2022,106.62
+174,Davanagere,PJ Extension,3086,4,3,Independent House,2020,84.87
+175,Shivamogga,Nehru Nagar,1919,4,1,Apartment,2018,46.17
+176,Mysuru,Jayalakshmipuram,2241,4,2,Independent House,2006,91.4
+177,Mysuru,Nazarbad,856,4,1,Apartment,2007,37.29
+178,Bengaluru,Koramangala,1116,3,1,Apartment,2012,121.3
+179,Shivamogga,Kuvempu Nagar,3496,3,3,Villa,2014,144.58
+180,Bengaluru,Electronic City,1318,3,3,Independent House,2021,100.39
+181,Shivamogga,Vinoba Nagar,976,1,1,Apartment,2015,21.7
+182,Bengaluru,HSR Layout,480,1,1,Studio,2013,34.48
+183,Mysuru,Nazarbad,2488,4,4,Apartment,2009,115.23
+184,Tumakuru,Vasavi Nagar,3726,5,5,Villa,2003,104.84
+185,Davanagere,PJ Extension,898,3,3,Apartment,2003,18.51
+186,Tumakuru,B H Road,2420,3,4,Villa,2004,85.89
+187,Belagavi,Mahantesh Nagar,3603,3,3,Villa,2017,141.77
+188,Mysuru,Saraswathipuram,2380,2,1,Row House,2015,105.08
+189,Bengaluru,Indiranagar,1077,3,1,Row House,2019,134.06
+190,Tumakuru,Vasavi Nagar,2865,2,3,Independent House,2022,63.19
+191,Mysuru,Dattagalli,2646,4,4,Independent House,2000,102.72
+192,Tumakuru,Mandipet,1730,2,1,Apartment,2019,38.31
+193,Hubballi,Keshwapur,544,1,1,Studio,2008,9.83
+194,Belagavi,Mahantesh Nagar,2476,2,1,Apartment,2000,64.07
+195,Tumakuru,B H Road,519,1,1,Studio,2016,9.55
+196,Mangaluru,Bondel,1190,1,1,Row House,2005,41.18
+197,Mysuru,Dattagalli,2090,2,2,Apartment,2023,74.97
+198,Mangaluru,Kankanady,2153,4,1,Row House,2009,100.48
+199,Tumakuru,Tiptur Road,1602,4,3,Apartment,2001,28.31
+200,Mysuru,Jayalakshmipuram,3438,4,4,Independent House,2006,162.11
+201,Bengaluru,Whitefield,791,2,1,Apartment,2016,55.78
+202,Tumakuru,Tiptur Road,663,1,1,Studio,2017,9.59
+203,Bengaluru,Whitefield,2385,2,2,Independent House,2003,172.1
+204,Mysuru,Vijayanagar,2126,1,1,Apartment,2011,74.42
+205,Hubballi,Gokul Road,555,1,1,Studio,2009,13.87
+206,Bengaluru,Indiranagar,2188,2,2,Row House,2007,270.84
+207,Tumakuru,Mandipet,413,1,1,Studio,2003,6.31
+208,Shivamogga,Sagar Road,521,1,1,Studio,2003,7.56
+209,Mysuru,Bogadi,2827,2,3,Independent House,2017,98.9
+210,Bengaluru,Yelahanka,2113,1,1,Row House,2016,117.08
+211,Bengaluru,Marathahalli,1692,3,2,Apartment,2008,106.93
+212,Tumakuru,Mandipet,1841,1,1,Row House,2021,39.58
+213,Tumakuru,B H Road,2431,4,4,Independent House,2016,73.35
+214,Mysuru,Nazarbad,899,1,1,Row House,2012,39.69
+215,Davanagere,SS Layout,1228,4,4,Row House,2017,29.54
+216,Hubballi,Vidyanagar,4108,3,4,Villa,2021,194.81
+217,Mysuru,Nazarbad,2236,3,5,Villa,2022,169.46
+218,Tumakuru,Tiptur Road,1538,2,2,Apartment,2001,21.65
+219,Bengaluru,Electronic City,4869,3,3,Villa,2007,375.98
+220,Mysuru,Kuvempunagar,2090,3,2,Apartment,2021,96.46
+221,Davanagere,PJ Extension,2161,3,4,Independent House,2004,49.87
+222,Mangaluru,Pandeshwar,2304,2,3,Independent House,2004,118.26
+223,Mysuru,Dattagalli,1360,3,2,Row House,2018,55.25
+224,Bengaluru,Jayanagar,2425,4,3,Independent House,2016,305.24
+225,Bengaluru,Marathahalli,408,1,1,Studio,2016,22.64
+226,Mysuru,Kuvempunagar,701,2,1,Apartment,2007,26.02
+227,Tumakuru,Tiptur Road,1877,3,2,Independent House,2021,37.33
+228,Bengaluru,Bannerghatta Road,2486,3,2,Independent House,2017,179.62
+229,Davanagere,Kondajji Layout,2486,4,1,Apartment,2016,39.46
+230,Bengaluru,Yelahanka,1892,3,1,Apartment,2010,94.34
+231,Belagavi,Vadgaon,1672,2,1,Row House,2002,29.85
+232,Bengaluru,Electronic City,2092,3,4,Independent House,2008,149.38
+233,Hubballi,Navanagar,2034,3,3,Apartment,2003,51.82
+234,Hubballi,Keshwapur,517,1,1,Studio,2002,9.41
+235,Mangaluru,Derebail,4143,4,3,Villa,2016,230.01
+236,Bengaluru,Yelahanka,2169,2,2,Apartment,2004,102.34
+237,Belagavi,Angol,1838,2,2,Row House,2004,37.13
+238,Bengaluru,Marathahalli,1530,4,4,Independent House,2001,108.52
+239,Belagavi,Nehru Nagar,1884,1,1,Apartment,2003,39.58
+240,Tumakuru,SS Puram,2384,2,2,Apartment,2002,48.67
+241,Hubballi,Tarihal,1304,4,2,Apartment,2016,27.94
+242,Tumakuru,Tiptur Road,1423,3,3,Independent House,2008,28.82
+243,Bengaluru,Electronic City,1876,3,2,Independent House,2019,134.97
+244,Hubballi,Shivaji Nagar,2173,1,1,Apartment,2009,58.86
+245,Tumakuru,Mandipet,1385,2,4,Independent House,2011,35.51
+246,Mysuru,Vijayanagar,1573,3,2,Apartment,2000,50.38
+247,Tumakuru,Kyathasandra,2323,1,1,Apartment,2007,34.46
+248,Mysuru,Bogadi,2944,5,5,Villa,2016,133.35
+249,Shivamogga,Kuvempu Nagar,603,1,1,Studio,2013,11.86
+250,Mangaluru,Kankanady,3376,4,5,Villa,2010,211.18
+251,Bengaluru,Sarjapur Road,1037,4,1,Apartment,2004,68.98
+252,Bengaluru,Sarjapur Road,663,2,2,Apartment,2001,38.61
+253,Bengaluru,Indiranagar,1163,3,2,Apartment,2019,146.61
+254,Mysuru,Kuvempunagar,4560,3,4,Villa,2002,230.8
+255,Bengaluru,Whitefield,1377,3,3,Apartment,2022,109.0
+256,Tumakuru,Tiptur Road,2233,3,3,Independent House,2021,46.44
+257,Belagavi,Shastri Nagar,3210,3,3,Independent House,2018,86.87
+258,Belagavi,Mahantesh Nagar,3258,2,3,Independent House,2018,115.36
+259,Mysuru,Bogadi,4455,5,5,Villa,2021,224.67
+260,Tumakuru,Mandipet,2936,4,3,Villa,2005,81.13
+261,Mangaluru,Pandeshwar,2052,3,2,Independent House,2006,110.66
+262,Mysuru,Saraswathipuram,1439,3,1,Apartment,2001,55.8
+263,Shivamogga,Sagar Road,2294,4,3,Apartment,2011,46.81
+264,Bengaluru,Yelahanka,4279,5,3,Villa,2012,385.31
+265,Bengaluru,Koramangala,2379,3,4,Independent House,2015,286.52
+266,Hubballi,Shivaji Nagar,2211,2,1,Apartment,2022,67.57
+267,Bengaluru,Bannerghatta Road,1173,4,2,Apartment,2001,70.35
+268,Mysuru,Saraswathipuram,1647,1,1,Apartment,2008,63.35
+269,Belagavi,Camp Area,2464,4,4,Apartment,2007,74.57
+270,Davanagere,Venkatesh Layout,567,1,1,Studio,2010,7.87
+271,Shivamogga,Sagar Road,578,1,1,Studio,2018,9.02
+272,Belagavi,Vadgaon,2409,2,1,Apartment,2006,39.85
+273,Tumakuru,Tiptur Road,784,2,1,Apartment,2021,13.66
+274,Davanagere,Hadadi Road,595,1,1,Studio,2001,9.74
+275,Tumakuru,B H Road,1578,3,3,Independent House,2018,46.9
+276,Hubballi,Vidyanagar,1988,1,1,Apartment,2012,55.74
+277,Hubballi,Keshwapur,1080,4,3,Apartment,2019,30.72
+278,Mysuru,Hebbal,3410,3,4,Independent House,2004,114.22
+279,Mysuru,Bogadi,2774,3,4,Independent House,2020,100.95
+280,Belagavi,Mahantesh Nagar,1995,3,3,Independent House,2023,70.74
+281,Bengaluru,Whitefield,2067,4,4,Independent House,2022,188.0
+282,Davanagere,Hadadi Road,3329,4,5,Villa,2016,117.57
+283,Mangaluru,Derebail,1607,1,1,Apartment,2017,53.99
+284,Mangaluru,Kuloor,2496,3,4,Independent House,2021,111.89
+285,Davanagere,SS Layout,3409,2,4,Independent House,2016,69.23
+286,Belagavi,Camp Area,2271,3,1,Apartment,2015,71.4
+287,Shivamogga,Sagar Road,676,1,1,Apartment,2011,11.76
+288,Bengaluru,Sarjapur Road,1764,4,3,Independent House,2013,141.04
+289,Mysuru,Dattagalli,868,2,1,Apartment,2023,28.48
+290,Mysuru,Dattagalli,3042,4,3,Independent House,2008,117.11
+291,Belagavi,Nehru Nagar,632,1,1,Apartment,2020,14.44
+292,Bengaluru,Sarjapur Road,3092,2,3,Independent House,2020,241.01
+293,Bengaluru,Indiranagar,3040,3,5,Villa,2006,519.67
+294,Tumakuru,B H Road,1338,3,4,Independent House,2003,37.67
+295,Mysuru,Kuvempunagar,2396,3,2,Apartment,2004,84.28
+296,Bengaluru,Marathahalli,2237,3,5,Villa,2014,220.2
+297,Mangaluru,Bondel,4141,4,5,Villa,2021,245.22
+298,Davanagere,Venkatesh Layout,2667,4,3,Independent House,2013,53.36
+299,Mysuru,Vijayanagar,1447,4,4,Apartment,2011,56.55
+300,Hubballi,Keshwapur,1675,3,2,Independent House,2014,45.51
+301,Mangaluru,Kuloor,2965,3,4,Independent House,2010,127.31
+302,Bengaluru,Sarjapur Road,480,1,1,Studio,2014,25.52
+303,Tumakuru,B H Road,2356,3,1,Apartment,2020,61.79
+304,Davanagere,PJ Extension,3912,5,4,Villa,2010,132.07
+305,Mangaluru,Bondel,1381,2,3,Independent House,2023,67.11
+306,Mysuru,Kuvempunagar,1927,3,4,Independent House,2017,93.43
+307,Tumakuru,Vasavi Nagar,1473,3,4,Independent House,2017,36.99
+308,Belagavi,Angol,825,4,1,Apartment,2010,17.72
+309,Belagavi,Camp Area,2392,2,2,Independent House,2006,80.68
+310,Davanagere,Kondajji Layout,514,1,1,Studio,2014,6.26
+311,Shivamogga,Vinoba Nagar,542,1,1,Studio,2004,9.06
+312,Hubballi,Vidyanagar,1990,3,1,Row House,2000,64.14
+313,Davanagere,SS Layout,1821,4,4,Independent House,2016,39.13
+314,Bengaluru,Sarjapur Road,1820,3,4,Independent House,2021,158.1
+315,Hubballi,Gokul Road,895,2,2,Row House,2022,33.75
+316,Shivamogga,Kuvempu Nagar,2668,4,4,Villa,2001,99.27
+317,Hubballi,Gokul Road,2876,3,4,Independent House,2021,119.86
+318,Mangaluru,Kankanady,510,1,1,Studio,2016,16.78
+319,Bengaluru,Sarjapur Road,1733,3,3,Apartment,2000,116.26
+320,Shivamogga,Vinoba Nagar,1522,4,2,Independent House,2022,46.38
+321,Mangaluru,Balmatta,2194,4,4,Apartment,2010,137.6
+322,Shivamogga,Kuvempu Nagar,1249,3,3,Apartment,2015,33.16
+323,Tumakuru,Kyathasandra,568,1,1,Studio,2004,7.55
+324,Mangaluru,Kankanady,4948,3,4,Villa,2004,274.07
+325,Tumakuru,SS Puram,1804,4,3,Apartment,2002,37.51
+326,Mysuru,Nazarbad,2721,2,2,Independent House,2005,135.65
+327,Tumakuru,SS Puram,3265,3,4,Villa,2014,114.69
+328,Bengaluru,Jayanagar,1011,2,1,Apartment,2015,85.8
+329,Davanagere,SS Layout,2252,2,2,Apartment,2005,37.96
+330,Mysuru,Jayalakshmipuram,2049,3,3,Apartment,2007,82.2
+331,Hubballi,Keshwapur,1606,2,2,Apartment,2001,32.01
+332,Bengaluru,Sarjapur Road,1537,1,1,Apartment,2021,107.84
+333,Davanagere,MCC B Block,2428,4,2,Independent House,2018,57.13
+334,Tumakuru,Kyathasandra,458,1,1,Studio,2011,6.52
+335,Bengaluru,Koramangala,2044,3,2,Apartment,2015,235.94
+336,Mangaluru,Bejai,4632,5,5,Villa,2020,380.79
+337,Mangaluru,Pandeshwar,2355,4,2,Apartment,2018,133.44
+338,Shivamogga,Shivaji Circle,2723,2,3,Independent House,2003,75.32
+339,Bengaluru,Yelahanka,2066,4,1,Apartment,2009,108.09
+340,Bengaluru,Indiranagar,1410,3,1,Row House,2018,200.36
+341,Mangaluru,Bejai,1447,4,3,Apartment,2014,73.95
+342,Bengaluru,Bannerghatta Road,2367,1,1,Apartment,2001,120.89
+343,Mangaluru,Kadri,1705,2,2,Apartment,2016,86.34
+344,Mysuru,Vijayanagar,1523,3,4,Independent House,2001,60.42
+345,Hubballi,Gokul Road,1837,1,1,Row House,2014,64.84
+346,Mangaluru,Kankanady,2218,1,1,Apartment,2009,84.13
+347,Hubballi,Navanagar,1692,3,3,Apartment,2003,41.61
+348,Belagavi,Angol,1937,2,4,Independent House,2014,49.68
+349,Mysuru,Dattagalli,1340,3,1,Apartment,2017,43.73
+350,Mangaluru,Pandeshwar,1452,4,2,Row House,2006,78.18
+351,Bengaluru,Whitefield,3375,2,2,Independent House,2016,256.33
+352,Davanagere,SS Layout,2608,2,4,Independent House,2018,55.92
+353,Davanagere,PJ Extension,1521,4,3,Independent House,2017,43.44
+354,Mangaluru,Bejai,1395,3,3,Apartment,2021,67.98
+355,Hubballi,Gokul Road,1294,2,1,Apartment,2011,39.05
+356,Bengaluru,Whitefield,613,2,2,Row House,2010,44.0
+357,Bengaluru,Sarjapur Road,1470,1,1,Apartment,2009,94.46
+358,Bengaluru,Jayanagar,3202,3,3,Independent House,2011,358.51
+359,Shivamogga,Jyothi Nagar,2485,4,1,Apartment,2008,54.48
+360,Shivamogga,Sagar Road,2064,2,2,Apartment,2021,39.14
+361,Shivamogga,Sagar Road,1987,2,4,Independent House,2000,40.36
+362,Davanagere,Venkatesh Layout,2483,2,2,Apartment,2000,35.03
+363,Bengaluru,Marathahalli,915,4,2,Apartment,2023,67.48
+364,Mysuru,Vijayanagar,2397,4,4,Villa,2023,140.4
+365,Mangaluru,Balmatta,668,1,1,Studio,2010,26.01
+366,Mysuru,Jayalakshmipuram,1870,4,2,Apartment,2020,81.09
+367,Hubballi,Tarihal,1404,1,1,Apartment,2013,28.44
+368,Tumakuru,SS Puram,1141,2,2,Apartment,2014,23.5
+369,Belagavi,Vadgaon,601,1,1,Apartment,2006,9.54
+370,Belagavi,Shastri Nagar,2382,2,2,Apartment,2020,58.23
+371,Belagavi,Tilakwadi,1203,1,1,Row House,2007,28.74
+372,Mangaluru,Balmatta,3356,2,3,Independent House,2006,184.31
+373,Davanagere,Hadadi Road,541,1,1,Studio,2014,10.09
+374,Mangaluru,Kadri,1915,3,1,Apartment,2023,105.75
+375,Tumakuru,Vasavi Nagar,1813,2,1,Apartment,2023,33.69
+376,Mangaluru,Derebail,1940,4,4,Apartment,2021,79.86
+377,Shivamogga,Kuvempu Nagar,2496,2,4,Independent House,2013,74.22
+378,Belagavi,Vadgaon,1972,4,4,Independent House,2020,46.73
+379,Mangaluru,Bondel,959,2,1,Apartment,2007,31.09
+380,Bengaluru,Bannerghatta Road,1074,4,3,Apartment,2014,76.95
+381,Bengaluru,Electronic City,2333,2,2,Independent House,2010,156.55
+382,Bengaluru,Indiranagar,2288,4,3,Apartment,2023,331.39
+383,Mysuru,Hebbal,1684,4,2,Independent House,2013,64.85
+384,Belagavi,Shastri Nagar,1473,4,4,Independent House,2023,50.27
+385,Mysuru,Dattagalli,1883,2,1,Apartment,2016,64.27
+386,Hubballi,Keshwapur,1483,2,1,Apartment,2009,33.7
+387,Bengaluru,HSR Layout,1370,2,2,Apartment,2007,121.07
+388,Bengaluru,Indiranagar,2732,5,3,Villa,2018,561.47
+389,Belagavi,Angol,2854,2,2,Independent House,2003,59.04
+390,Mysuru,Nazarbad,1543,1,1,Apartment,2015,66.8
+391,Hubballi,Shivaji Nagar,1988,4,4,Independent House,2018,76.84
+392,Bengaluru,Koramangala,1759,2,3,Independent House,2013,204.12
+393,Davanagere,Venkatesh Layout,1597,2,2,Row House,2019,30.93
+394,Belagavi,Nehru Nagar,1909,2,2,Apartment,2004,41.12
+395,Mysuru,Nazarbad,3316,4,4,Independent House,2021,202.01
+396,Mysuru,Saraswathipuram,1247,4,2,Independent House,2016,69.46
+397,Tumakuru,SS Puram,2323,2,2,Row House,2023,61.41
+398,Belagavi,Vadgaon,1733,3,3,Independent House,2023,44.07
+399,Mangaluru,Balmatta,1760,2,2,Independent House,2012,103.91
+400,Mangaluru,Kankanady,612,1,1,Apartment,2010,22.98
+401,Mysuru,Bogadi,1902,1,1,Apartment,2004,45.96
+402,Belagavi,Tilakwadi,1458,4,4,Apartment,2022,45.48
+403,Shivamogga,Kuvempu Nagar,2629,3,3,Independent House,2020,87.78
+404,Davanagere,Kondajji Layout,3323,2,2,Independent House,2015,57.88
+405,Mangaluru,Bondel,1489,2,1,Apartment,2018,59.48
+406,Tumakuru,B H Road,616,2,2,Row House,2015,16.07
+407,Shivamogga,Vinoba Nagar,2007,3,3,Row House,2009,53.17
+408,Bengaluru,Bannerghatta Road,1320,3,2,Independent House,2015,96.6
+409,Mangaluru,Bejai,1603,4,2,Apartment,2000,67.44
+410,Hubballi,Shivaji Nagar,667,1,1,Studio,2006,14.55
+411,Shivamogga,Shivaji Circle,658,4,4,Apartment,2011,19.4
+412,Mysuru,Saraswathipuram,1461,1,1,Apartment,2019,60.7
+413,Mangaluru,Kankanady,2406,3,3,Apartment,2020,112.66
+414,Mysuru,Saraswathipuram,508,1,1,Studio,2023,16.76
+415,Belagavi,Tilakwadi,642,2,2,Row House,2020,20.1
+416,Hubballi,Tarihal,3198,2,4,Independent House,2001,70.92
+417,Mysuru,Nazarbad,2721,3,4,Independent House,2001,138.12
+418,Shivamogga,Vinoba Nagar,1330,3,2,Apartment,2016,32.29
+419,Mysuru,Hebbal,540,1,1,Studio,2023,13.2
+420,Bengaluru,Bannerghatta Road,2354,3,1,Apartment,2002,136.39
+421,Bengaluru,Koramangala,3122,3,3,Independent House,2010,358.8
+422,Bengaluru,HSR Layout,1305,4,3,Apartment,2022,132.86
+423,Shivamogga,Sagar Road,1905,2,1,Apartment,2008,33.11
+424,Shivamogga,Kuvempu Nagar,2557,4,3,Villa,2014,99.63
+425,Shivamogga,Nehru Nagar,2225,4,4,Apartment,2020,60.2
+426,Hubballi,Keshwapur,655,1,1,Studio,2008,12.09
+427,Belagavi,Vadgaon,1318,4,2,Apartment,2010,27.3
+428,Bengaluru,Yelahanka,3253,2,2,Independent House,2014,188.99
+429,Shivamogga,Kuvempu Nagar,1374,4,4,Independent House,2001,43.3
+430,Mangaluru,Kadri,1979,4,4,Apartment,2019,112.88
+431,Davanagere,SS Layout,457,1,1,Studio,2015,6.47
+432,Mangaluru,Kankanady,777,4,2,Apartment,2011,34.06
+433,Bengaluru,Sarjapur Road,2970,3,2,Independent House,2023,258.6
+434,Bengaluru,Indiranagar,1700,3,3,Independent House,2021,271.7
+435,Hubballi,Gokul Road,2782,5,4,Villa,2001,142.53
+436,Hubballi,Vidyanagar,714,4,3,Apartment,2015,23.93
+437,Belagavi,Mahantesh Nagar,2437,4,4,Independent House,2021,98.17
+438,Davanagere,MCC B Block,1587,3,3,Independent House,2020,38.76
+439,Belagavi,Camp Area,3139,3,3,Independent House,2012,104.56
+440,Tumakuru,Mandipet,2951,5,5,Villa,2016,95.08
+441,Belagavi,Vadgaon,3846,4,3,Villa,2003,100.07
+442,Shivamogga,Jyothi Nagar,2728,2,4,Independent House,2017,72.63
+443,Davanagere,Hadadi Road,1883,4,4,Apartment,2018,46.05
+444,Shivamogga,Sagar Road,1886,3,3,Apartment,2000,34.92
+445,Mysuru,Saraswathipuram,2446,4,3,Apartment,2006,100.29
+446,Bengaluru,HSR Layout,1567,1,1,Apartment,2000,125.18
+447,Belagavi,Vadgaon,2356,1,1,Row House,2009,43.53
+448,Mangaluru,Kadri,4731,4,3,Villa,2014,361.59
+449,Tumakuru,Kyathasandra,2304,1,1,Apartment,2006,34.74
+450,Bengaluru,Bannerghatta Road,2240,4,3,Apartment,2010,143.58
+451,Bengaluru,Yelahanka,2179,2,2,Row House,2001,114.97
+452,Hubballi,Shivaji Nagar,1714,3,4,Independent House,2013,58.52
+453,Tumakuru,Vasavi Nagar,4971,4,5,Villa,2010,146.37
+454,Bengaluru,Jayanagar,3258,4,2,Independent House,2018,415.04
+455,Mangaluru,Kuloor,2344,3,4,Independent House,2002,94.08
+456,Mangaluru,Pandeshwar,1866,1,1,Row House,2022,107.22
+457,Belagavi,Shastri Nagar,691,1,1,Studio,2005,11.5
+458,Bengaluru,Marathahalli,1824,3,2,Apartment,2000,106.8
+459,Mangaluru,Bejai,1127,4,1,Apartment,2017,58.36
+460,Hubballi,Gokul Road,609,1,1,Studio,2003,13.66
+461,Davanagere,MCC B Block,667,4,1,Apartment,2010,12.75
+462,Shivamogga,Sagar Road,670,1,1,Studio,2015,9.54
+463,Mangaluru,Balmatta,1512,1,1,Apartment,2023,87.01
+464,Belagavi,Shastri Nagar,3093,2,2,Independent House,2020,89.12
+465,Belagavi,Shastri Nagar,3038,3,4,Independent House,2020,95.38
+466,Bengaluru,Sarjapur Road,1812,4,4,Apartment,2000,125.91
+467,Mysuru,Bogadi,675,1,1,Studio,2018,14.89
+468,Mysuru,Kuvempunagar,765,4,3,Apartment,2020,37.08
+469,Mangaluru,Kadri,2197,1,1,Apartment,2011,103.64
+470,Belagavi,Tilakwadi,1861,2,2,Apartment,2004,43.58
+471,Bengaluru,Indiranagar,1386,2,3,Independent House,2019,182.14
+472,Bengaluru,Bannerghatta Road,479,1,1,Studio,2017,23.02
+473,Mysuru,Nazarbad,565,1,1,Studio,2005,19.99
+474,Tumakuru,SS Puram,1833,2,2,Apartment,2004,38.48
+475,Shivamogga,Nehru Nagar,1826,2,4,Independent House,2022,52.04
+476,Bengaluru,Jayanagar,4140,5,4,Villa,2004,590.47
+477,Shivamogga,Sagar Road,3439,2,3,Independent House,2015,73.06
+478,Bengaluru,Electronic City,2572,2,2,Independent House,2021,174.09
+479,Mangaluru,Bondel,1595,1,1,Apartment,2022,59.48
+480,Hubballi,Shivaji Nagar,886,3,2,Apartment,2006,24.59
+481,Belagavi,Angol,1040,2,1,Row House,2018,23.1
+482,Davanagere,SS Layout,605,1,1,Studio,2009,8.08
+483,Davanagere,Hadadi Road,3690,4,4,Villa,2011,123.84
+484,Mysuru,Kuvempunagar,1166,3,2,Apartment,2008,46.36
+485,Bengaluru,HSR Layout,548,1,1,Studio,2001,32.19
+486,Davanagere,SS Layout,3398,3,2,Independent House,2019,78.2
+487,Davanagere,Kondajji Layout,1542,4,4,Row House,2018,30.71
+488,Bengaluru,Marathahalli,670,1,1,Studio,2001,30.11
+489,Davanagere,SS Layout,1993,2,1,Apartment,2022,34.55
+490,Shivamogga,Kuvempu Nagar,450,1,1,Studio,2002,8.94
+491,Shivamogga,Kuvempu Nagar,691,1,1,Studio,2015,13.43
+492,Belagavi,Mahantesh Nagar,1468,2,1,Apartment,2015,37.43
+493,Bengaluru,Marathahalli,1948,2,2,Apartment,2012,116.39
+494,Mysuru,Nazarbad,1698,1,1,Apartment,2015,71.64
+495,Hubballi,Shivaji Nagar,1398,1,1,Apartment,2004,33.46
+496,Hubballi,Shivaji Nagar,2264,4,3,Apartment,2012,65.0
+497,Belagavi,Tilakwadi,2126,3,1,Apartment,2022,60.82
+498,Bengaluru,Electronic City,2552,4,3,Independent House,2021,207.16
+499,Mysuru,Hebbal,4172,5,4,Villa,2015,194.55
+500,Shivamogga,Nehru Nagar,1242,4,2,Apartment,2005,27.01
+501,Belagavi,Tilakwadi,1349,2,2,Independent House,2006,37.67
+502,Tumakuru,Kyathasandra,3130,3,3,Independent House,2013,62.6
+503,Mangaluru,Derebail,1917,1,1,Apartment,2022,61.55
+504,Tumakuru,Kyathasandra,1838,2,1,Row House,2023,37.91
+505,Davanagere,Kondajji Layout,1517,1,1,Apartment,2010,21.0
+506,Mangaluru,Balmatta,1802,1,1,Apartment,2006,83.23
+507,Hubballi,Deshpande Nagar,2574,4,3,Independent House,2013,111.23
+508,Davanagere,PJ Extension,798,3,3,Apartment,2022,17.11
+509,Belagavi,Nehru Nagar,1921,2,4,Independent House,2015,59.94
+510,Mysuru,Dattagalli,2413,4,3,Apartment,2007,78.65
+511,Mangaluru,Pandeshwar,2111,4,3,Row House,2003,129.15
+512,Belagavi,Vadgaon,1323,1,1,Apartment,2015,22.87
+513,Mysuru,Dattagalli,1188,1,1,Apartment,2021,39.82
+514,Shivamogga,Jyothi Nagar,2636,4,3,Independent House,2021,71.77
+515,Tumakuru,Vasavi Nagar,687,1,1,Studio,2017,10.69
+516,Davanagere,MCC B Block,1304,2,2,Apartment,2016,24.12
+517,Bengaluru,Electronic City,908,2,2,Apartment,2022,52.42
+518,Bengaluru,Indiranagar,2167,3,2,Independent House,2021,310.43
+519,Shivamogga,Nehru Nagar,1632,1,1,Row House,2020,42.03
+520,Hubballi,Deshpande Nagar,2544,4,2,Independent House,2003,95.91
+521,Davanagere,Hadadi Road,3238,4,5,Villa,2011,110.54
+522,Bengaluru,Marathahalli,1551,4,3,Independent House,2007,125.31
+523,Hubballi,Deshpande Nagar,724,1,1,Apartment,2010,24.8
+524,Mysuru,Kuvempunagar,2731,2,4,Independent House,2005,110.67
+525,Mangaluru,Bondel,1020,1,1,Apartment,2011,32.93
+526,Mangaluru,Kadri,2524,4,2,Independent House,2018,157.3
+527,Shivamogga,Nehru Nagar,537,1,1,Studio,2008,9.12
+528,Hubballi,Keshwapur,684,2,2,Row House,2005,16.32
+529,Tumakuru,Mandipet,1755,4,3,Apartment,2010,37.65
+530,Mangaluru,Kuloor,1721,4,2,Independent House,2012,78.18
+531,Tumakuru,Kyathasandra,2181,2,1,Apartment,2008,37.5
+532,Hubballi,Navanagar,570,1,1,Studio,2022,12.43
+533,Shivamogga,Sagar Road,3438,2,3,Independent House,2005,71.97
+534,Tumakuru,Tiptur Road,532,1,1,Studio,2006,6.71
+535,Belagavi,Vadgaon,1897,2,1,Apartment,2010,33.14
+536,Hubballi,Tarihal,2944,2,2,Independent House,2016,68.53
+537,Belagavi,Angol,1708,2,4,Independent House,2003,36.38
+538,Belagavi,Camp Area,1394,4,3,Apartment,2011,46.79
+539,Bengaluru,Jayanagar,954,4,3,Apartment,2017,97.61
+540,Tumakuru,Tiptur Road,1538,3,4,Independent House,2023,32.01
+541,Davanagere,SS Layout,2292,2,3,Independent House,2013,46.2
+542,Mysuru,Vijayanagar,3340,3,2,Independent House,2013,132.25
+543,Bengaluru,Marathahalli,653,1,1,Studio,2019,35.93
+544,Hubballi,Navanagar,4114,4,5,Villa,2017,184.25
+545,Davanagere,PJ Extension,826,3,1,Apartment,2005,16.74
+546,Mysuru,Saraswathipuram,2590,4,5,Villa,2023,178.03
+547,Hubballi,Vidyanagar,2494,2,1,Apartment,2011,76.5
+548,Hubballi,Keshwapur,2071,4,4,Apartment,2021,56.88
+549,Shivamogga,Shivaji Circle,702,2,1,Apartment,2007,17.06
+550,Mysuru,Nazarbad,1987,3,3,Independent House,2000,94.74
+551,Hubballi,Shivaji Nagar,1624,2,1,Row House,2011,48.05
+552,Mangaluru,Bondel,2309,3,2,Row House,2018,98.68
+553,Davanagere,Hadadi Road,1270,1,1,Apartment,2016,26.25
+554,Hubballi,Shivaji Nagar,871,2,2,Row House,2014,27.45
+555,Hubballi,Shivaji Nagar,2639,4,2,Independent House,2018,99.33
+556,Hubballi,Vidyanagar,1220,2,2,Row House,2013,37.32
+557,Belagavi,Shastri Nagar,1088,2,1,Apartment,2000,21.9
+558,Bengaluru,Indiranagar,4412,4,5,Villa,2023,909.54
+559,Bengaluru,Jayanagar,1385,3,2,Independent House,2018,160.26
+560,Bengaluru,HSR Layout,540,1,1,Studio,2009,34.49
+561,Bengaluru,Electronic City,2386,1,1,Apartment,2007,116.72
+562,Tumakuru,Vasavi Nagar,1405,4,4,Apartment,2022,30.99
+563,Davanagere,Hadadi Road,1431,3,3,Apartment,2015,34.9
+564,Bengaluru,Sarjapur Road,1320,4,2,Apartment,2021,103.8
+565,Belagavi,Tilakwadi,742,4,3,Apartment,2006,19.15
+566,Bengaluru,HSR Layout,3076,3,5,Villa,2008,428.24
+567,Mangaluru,Pandeshwar,522,1,1,Studio,2015,21.13
+568,Tumakuru,B H Road,2409,2,1,Apartment,2009,52.82
+569,Mangaluru,Balmatta,2433,3,4,Independent House,2022,178.28
+570,Mangaluru,Kuloor,1128,3,2,Row House,2005,43.87
+571,Hubballi,Keshwapur,423,1,1,Studio,2000,6.76
+572,Hubballi,Gokul Road,2478,4,3,Independent House,2020,100.99
+573,Bengaluru,Whitefield,1314,1,1,Apartment,2011,81.38
+574,Belagavi,Angol,769,1,1,Apartment,2020,15.89
+575,Hubballi,Keshwapur,944,3,3,Apartment,2021,24.85
+576,Mysuru,Saraswathipuram,837,4,4,Apartment,2012,36.42
+577,Mangaluru,Kadri,1378,3,2,Independent House,2001,69.42
+578,Mysuru,Kuvempunagar,4994,3,4,Villa,2004,279.58
+579,Hubballi,Shivaji Nagar,2090,3,1,Apartment,2019,63.29
+580,Davanagere,MCC B Block,3054,5,5,Villa,2008,87.19
+581,Tumakuru,B H Road,2314,3,3,Apartment,2005,58.93
+582,Tumakuru,Mandipet,2295,2,1,Apartment,2013,46.94
+583,Mysuru,Nazarbad,1725,1,1,Apartment,2015,77.72
+584,Hubballi,Navanagar,1448,4,3,Apartment,2019,43.21
+585,Belagavi,Mahantesh Nagar,675,1,1,Studio,2004,14.04
+586,Tumakuru,Mandipet,1891,4,4,Row House,2009,47.9
+587,Bengaluru,HSR Layout,2893,3,3,Independent House,2001,283.85
+588,Mysuru,Vijayanagar,2104,4,4,Independent House,2003,94.25
+589,Mangaluru,Bejai,1537,1,1,Apartment,2007,65.28
+590,Bengaluru,Marathahalli,621,1,1,Studio,2005,31.01
+591,Davanagere,Venkatesh Layout,2079,2,3,Independent House,2014,39.04
+592,Mysuru,Vijayanagar,1918,3,3,Independent House,2023,90.95
+593,Shivamogga,Shivaji Circle,3125,3,4,Villa,2009,131.35
+594,Tumakuru,SS Puram,1695,4,4,Apartment,2018,45.31
+595,Belagavi,Angol,619,2,1,Apartment,2004,11.25
+596,Shivamogga,Shivaji Circle,1530,4,1,Apartment,2011,47.25
+597,Davanagere,Venkatesh Layout,4124,3,5,Villa,2012,108.1
+598,Belagavi,Camp Area,464,1,1,Studio,2016,11.5
+599,Bengaluru,Koramangala,2380,4,3,Independent House,2017,292.03
+600,Tumakuru,SS Puram,719,1,1,Apartment,2019,15.8
+601,Tumakuru,Vasavi Nagar,1692,2,2,Row House,2000,33.41
+602,Bengaluru,Whitefield,4407,4,5,Villa,2018,501.68
+603,Hubballi,Tarihal,2493,4,2,Independent House,2008,64.29
+604,Belagavi,Mahantesh Nagar,1861,2,2,Independent House,2002,55.57
+605,Mangaluru,Kuloor,782,1,1,Apartment,2004,25.4
+606,Mysuru,Hebbal,2390,4,2,Independent House,2008,78.93
+607,Mangaluru,Pandeshwar,2335,4,2,Apartment,2000,122.41
+608,Tumakuru,Tiptur Road,3989,4,5,Villa,2022,118.52
+609,Bengaluru,HSR Layout,588,1,1,Studio,2019,41.18
+610,Davanagere,PJ Extension,2501,4,4,Independent House,2017,66.42
+611,Davanagere,PJ Extension,886,2,2,Apartment,2000,15.49
+612,Bengaluru,Electronic City,1102,1,1,Apartment,2014,57.33
+613,Davanagere,MCC B Block,1969,1,1,Apartment,2007,31.64
+614,Belagavi,Nehru Nagar,843,2,1,Apartment,2001,18.12
+615,Davanagere,SS Layout,805,1,1,Apartment,2007,11.85
+616,Bengaluru,Electronic City,2442,2,2,Apartment,2001,131.27
+617,Bengaluru,Indiranagar,1631,2,1,Apartment,2023,207.39
+618,Mangaluru,Bejai,1880,3,1,Apartment,2016,83.71
+619,Shivamogga,Nehru Nagar,3476,3,3,Villa,2023,122.79
+620,Davanagere,SS Layout,2353,3,3,Apartment,2008,39.17
+621,Mangaluru,Kankanady,1657,2,1,Apartment,2023,67.18
+622,Mysuru,Saraswathipuram,1985,4,2,Apartment,2017,97.5
+623,Bengaluru,HSR Layout,3163,2,3,Independent House,2009,338.53
+624,Tumakuru,Vasavi Nagar,2552,4,4,Independent House,2004,53.65
+625,Bengaluru,Yelahanka,2999,4,4,Independent House,2019,204.98
+626,Belagavi,Vadgaon,2113,1,1,Apartment,2005,35.43
+627,Mangaluru,Kankanady,2207,1,1,Apartment,2002,78.34
+628,Belagavi,Angol,1693,4,2,Apartment,2018,38.48
+629,Shivamogga,Kuvempu Nagar,3067,3,3,Independent House,2011,92.98
+630,Mangaluru,Bejai,2294,3,2,Apartment,2005,98.05
+631,Bengaluru,Marathahalli,2485,1,1,Apartment,2023,153.19
+632,Hubballi,Vidyanagar,648,1,1,Studio,2016,15.1
+633,Mysuru,Hebbal,2774,4,3,Villa,2005,119.95
+634,Mysuru,Bogadi,2543,4,5,Villa,2017,114.58
+635,Mangaluru,Kadri,1693,2,4,Independent House,2020,108.07
+636,Davanagere,Kondajji Layout,1283,4,2,Independent House,2017,23.94
+637,Hubballi,Tarihal,2265,3,3,Apartment,2021,55.58
+638,Bengaluru,Bannerghatta Road,1470,3,4,Independent House,2013,113.73
+639,Bengaluru,Marathahalli,2913,4,2,Independent House,2011,237.64
+640,Bengaluru,Yelahanka,1569,3,1,Row House,2020,94.27
+641,Hubballi,Deshpande Nagar,2984,3,5,Villa,2020,164.75
+642,Mangaluru,Derebail,1831,3,3,Independent House,2012,70.57
+643,Shivamogga,Shivaji Circle,700,4,4,Apartment,2006,19.94
+644,Mysuru,Bogadi,2744,4,3,Independent House,2007,95.66
+645,Tumakuru,Kyathasandra,1882,4,2,Independent House,2020,40.48
+646,Mangaluru,Kadri,1701,2,1,Apartment,2017,82.74
+647,Davanagere,Kondajji Layout,1705,3,1,Apartment,2019,26.47
+648,Mysuru,Dattagalli,611,1,1,Studio,2005,14.08
+649,Bengaluru,Electronic City,1695,4,2,Independent House,2011,119.27
+650,Davanagere,SS Layout,2695,2,2,Independent House,2000,48.97
+651,Mangaluru,Kadri,595,1,1,Studio,2001,20.11
+652,Hubballi,Tarihal,1578,3,1,Row House,2004,34.46
+653,Hubballi,Keshwapur,1416,3,1,Apartment,2007,34.15
+654,Mysuru,Jayalakshmipuram,3320,4,4,Villa,2009,185.49
+655,Davanagere,MCC B Block,1259,4,4,Apartment,2010,25.75
+656,Shivamogga,Shivaji Circle,794,4,3,Apartment,2008,22.62
+657,Mysuru,Vijayanagar,1596,2,4,Independent House,2011,69.19
+658,Mysuru,Dattagalli,1958,4,1,Apartment,2017,74.03
+659,Davanagere,Hadadi Road,3403,5,5,Villa,2002,111.6
+660,Davanagere,Venkatesh Layout,3971,3,4,Villa,2018,100.27
+661,Davanagere,SS Layout,1434,1,1,Apartment,2019,25.62
+662,Belagavi,Camp Area,1704,4,2,Independent House,2017,65.78
+663,Shivamogga,Nehru Nagar,1930,1,1,Apartment,2003,37.15
+664,Bengaluru,Koramangala,766,2,1,Apartment,2005,72.19
+665,Bengaluru,HSR Layout,408,1,1,Studio,2007,26.02
+666,Davanagere,Venkatesh Layout,2374,3,2,Row House,2019,46.53
+667,Hubballi,Vidyanagar,2190,4,4,Independent House,2002,71.67
+668,Davanagere,PJ Extension,403,1,1,Studio,2023,6.51
+669,Belagavi,Mahantesh Nagar,4800,5,4,Villa,2022,215.15
+670,Bengaluru,Sarjapur Road,2096,1,1,Apartment,2010,125.35
+671,Belagavi,Nehru Nagar,1942,3,1,Apartment,2021,49.45
+672,Mysuru,Dattagalli,1248,3,3,Apartment,2008,41.84
+673,Mangaluru,Balmatta,3902,4,4,Villa,2005,323.64
+674,Hubballi,Keshwapur,1016,2,2,Apartment,2009,23.63
+675,Mangaluru,Bejai,2131,3,2,Independent House,2018,110.69
+676,Bengaluru,Indiranagar,3827,5,4,Villa,2002,690.66
+677,Hubballi,Deshpande Nagar,2665,3,4,Independent House,2017,125.07
+678,Bengaluru,Koramangala,3462,3,2,Independent House,2007,432.86
+679,Mysuru,Saraswathipuram,1911,3,3,Apartment,2019,81.67
+680,Bengaluru,HSR Layout,1851,4,4,Apartment,2016,181.32
+681,Shivamogga,Nehru Nagar,411,1,1,Studio,2020,8.26
+682,Mangaluru,Bejai,1570,4,4,Independent House,2003,78.78
+683,Shivamogga,Nehru Nagar,2272,3,2,Apartment,2005,52.78
+684,Bengaluru,Bannerghatta Road,3300,5,3,Villa,2000,277.89
+685,Belagavi,Mahantesh Nagar,1166,1,1,Apartment,2000,27.76
+686,Mysuru,Jayalakshmipuram,1276,4,2,Apartment,2001,43.69
+687,Davanagere,Venkatesh Layout,2797,2,2,Independent House,2007,49.56
+688,Tumakuru,Tiptur Road,3062,2,3,Independent House,2020,67.47
+689,Tumakuru,Kyathasandra,2276,1,1,Apartment,2014,37.29
+690,Tumakuru,Tiptur Road,1939,2,2,Apartment,2004,28.98
+691,Mysuru,Jayalakshmipuram,1185,4,1,Row House,2016,48.81
+692,Davanagere,Kondajji Layout,1833,4,3,Independent House,2018,35.86
+693,Bengaluru,Yelahanka,1429,1,1,Apartment,2005,70.86
+694,Davanagere,Hadadi Road,1788,4,4,Apartment,2022,49.38
+695,Mysuru,Nazarbad,2417,1,1,Apartment,2003,92.89
+696,Belagavi,Camp Area,459,1,1,Studio,2018,11.01
+697,Belagavi,Vadgaon,3218,2,3,Independent House,2021,74.01
+698,Davanagere,SS Layout,1880,3,2,Apartment,2019,34.82
+699,Shivamogga,Sagar Road,3219,3,4,Independent House,2008,69.87
+700,Belagavi,Nehru Nagar,4612,5,5,Villa,2011,173.58
+701,Hubballi,Tarihal,1453,3,2,Apartment,2005,29.39
+702,Bengaluru,Whitefield,437,1,1,Studio,2017,23.78
+703,Mysuru,Vijayanagar,3137,2,2,Independent House,2008,119.84
+704,Mysuru,Jayalakshmipuram,2725,3,4,Villa,2021,164.19
+705,Mangaluru,Bejai,2462,2,2,Row House,2004,114.59
+706,Tumakuru,Vasavi Nagar,1669,3,3,Apartment,2002,31.79
+707,Belagavi,Tilakwadi,1775,4,4,Row House,2006,57.52
+708,Bengaluru,Koramangala,2545,4,4,Independent House,2012,355.3
+709,Bengaluru,Jayanagar,864,4,1,Apartment,2003,78.23
+710,Hubballi,Shivaji Nagar,677,1,1,Studio,2005,13.6
+711,Mangaluru,Kuloor,2903,3,4,Independent House,2019,141.53
+712,Bengaluru,Indiranagar,1559,1,1,Row House,2007,187.91
+713,Belagavi,Camp Area,912,2,1,Row House,2022,32.19
+714,Mangaluru,Balmatta,1965,3,2,Apartment,2004,105.46
+715,Mangaluru,Derebail,2498,4,4,Apartment,2021,95.97
+716,Bengaluru,Jayanagar,1513,4,2,Apartment,2022,159.67
+717,Bengaluru,Koramangala,602,4,4,Row House,2001,65.21
+718,Shivamogga,Sagar Road,2476,4,4,Apartment,2015,53.0
+719,Davanagere,SS Layout,2146,4,2,Apartment,2004,37.76
+720,Mangaluru,Derebail,2194,1,1,Apartment,2014,69.25
+721,Mangaluru,Kuloor,2841,4,3,Independent House,2007,122.82
+722,Bengaluru,Yelahanka,1303,1,1,Row House,2001,62.97
+723,Belagavi,Vadgaon,2999,2,2,Independent House,2011,65.18
+724,Davanagere,Venkatesh Layout,1500,1,1,Row House,2000,23.04
+725,Mysuru,Saraswathipuram,3241,3,3,Independent House,2003,163.44
+726,Shivamogga,Shivaji Circle,2324,3,2,Independent House,2003,70.59
+727,Tumakuru,Mandipet,2786,3,5,Villa,2023,89.59
+728,Bengaluru,Koramangala,3205,2,3,Independent House,2017,392.29
+729,Mysuru,Jayalakshmipuram,1536,2,2,Row House,2000,56.5
+730,Bengaluru,Electronic City,4144,4,4,Villa,2007,375.29
+731,Shivamogga,Shivaji Circle,3157,4,3,Independent House,2008,103.51
+732,Mangaluru,Pandeshwar,2786,3,2,Independent House,2014,176.43
+733,Bengaluru,HSR Layout,1639,3,3,Independent House,2014,190.48
+734,Mysuru,Jayalakshmipuram,2118,4,1,Row House,2023,100.86
+735,Bengaluru,Whitefield,1482,3,2,Apartment,2013,106.13
+736,Shivamogga,Kuvempu Nagar,1218,3,3,Apartment,2003,31.84
+737,Bengaluru,Bannerghatta Road,1425,3,4,Independent House,2023,117.3
+738,Mysuru,Vijayanagar,3177,4,2,Independent House,2013,148.19
+739,Bengaluru,Sarjapur Road,2436,1,1,Apartment,2003,142.77
+740,Mysuru,Nazarbad,1504,3,2,Row House,2013,76.35
+741,Bengaluru,Bannerghatta Road,922,4,4,Apartment,2020,63.52
+742,Mangaluru,Bondel,3245,2,3,Independent House,2010,129.78
+743,Shivamogga,Vinoba Nagar,2758,2,2,Independent House,2011,76.72
+744,Shivamogga,Jyothi Nagar,1567,1,1,Row House,2000,30.0
+745,Tumakuru,SS Puram,2132,2,2,Independent House,2000,51.1
+746,Tumakuru,Mandipet,2401,2,3,Independent House,2010,56.71
+747,Tumakuru,Mandipet,2903,2,4,Independent House,2013,74.74
+748,Bengaluru,Yelahanka,1735,1,1,Row House,2009,87.0
+749,Bengaluru,Indiranagar,2360,4,4,Independent House,2018,364.26
+750,Hubballi,Vidyanagar,2351,4,2,Apartment,2002,73.08
+751,Bengaluru,Yelahanka,1815,3,2,Independent House,2018,123.77
+752,Tumakuru,SS Puram,1386,4,1,Row House,2012,34.82
+753,Bengaluru,Electronic City,4267,4,5,Villa,2014,419.39
+754,Hubballi,Shivaji Nagar,2365,1,1,Apartment,2013,58.46
+755,Shivamogga,Jyothi Nagar,627,3,2,Apartment,2022,13.77
+756,Mangaluru,Bejai,4332,3,4,Villa,2014,308.15
+757,Bengaluru,Marathahalli,1511,3,4,Independent House,2019,136.2
+758,Mangaluru,Balmatta,1442,3,2,Independent House,2008,82.33
+759,Bengaluru,Whitefield,3466,2,4,Independent House,2023,289.68
+760,Hubballi,Shivaji Nagar,930,1,1,Apartment,2002,21.83
+761,Davanagere,MCC B Block,1163,3,3,Apartment,2014,21.52
+762,Belagavi,Shastri Nagar,1442,1,1,Row House,2002,32.85
+763,Bengaluru,Bannerghatta Road,3220,5,5,Villa,2000,312.09
+764,Shivamogga,Vinoba Nagar,4153,5,3,Villa,2009,146.18
+765,Mangaluru,Pandeshwar,2387,4,2,Independent House,2005,142.6
+766,Davanagere,Kondajji Layout,1927,4,2,Independent House,2014,35.0
+767,Bengaluru,Marathahalli,3162,3,2,Independent House,2012,260.67
+768,Bengaluru,Electronic City,521,1,1,Studio,2005,24.1
+769,Davanagere,MCC B Block,2169,4,1,Apartment,2021,43.51
+770,Mysuru,Kuvempunagar,652,4,3,Apartment,2008,28.53
+771,Shivamogga,Kuvempu Nagar,695,1,1,Studio,2000,12.68
+772,Shivamogga,Jyothi Nagar,3040,4,2,Independent House,2008,78.6
+773,Mangaluru,Bejai,4027,4,5,Villa,2005,252.16
+774,Belagavi,Camp Area,564,1,1,Studio,2000,12.26
+775,Hubballi,Gokul Road,3272,3,4,Independent House,2003,114.78
+776,Hubballi,Tarihal,1223,3,2,Independent House,2000,25.37
+777,Bengaluru,HSR Layout,767,4,3,Row House,2002,79.68
+778,Mangaluru,Kuloor,1451,2,2,Independent House,2004,57.91
+779,Davanagere,Venkatesh Layout,3529,5,4,Villa,2004,94.41
+780,Tumakuru,Vasavi Nagar,3201,4,3,Independent House,2010,78.53
+781,Bengaluru,Yelahanka,2368,4,5,Villa,2020,203.29
+782,Hubballi,Gokul Road,1172,2,2,Apartment,2014,39.03
+783,Shivamogga,Nehru Nagar,2069,3,2,Row House,2003,49.1
+784,Mangaluru,Bondel,2536,3,4,Independent House,2021,127.42
+785,Davanagere,PJ Extension,565,1,1,Studio,2004,8.27
+786,Bengaluru,Indiranagar,1410,3,4,Independent House,2009,191.55
+787,Hubballi,Gokul Road,456,1,1,Studio,2003,11.38
+788,Bengaluru,HSR Layout,685,1,1,Studio,2016,46.25
+789,Bengaluru,Koramangala,2377,2,4,Independent House,2002,261.76
+790,Davanagere,Kondajji Layout,2253,2,2,Apartment,2022,38.99
+791,Belagavi,Tilakwadi,2351,3,1,Apartment,2009,57.95
+792,Belagavi,Shastri Nagar,4964,5,3,Villa,2014,190.4
+793,Hubballi,Navanagar,1212,3,2,Independent House,2020,38.22
+794,Hubballi,Vidyanagar,1639,2,3,Independent House,2012,55.67
+795,Tumakuru,SS Puram,1021,4,2,Apartment,2021,25.62
+796,Hubballi,Navanagar,3249,2,4,Independent House,2021,112.12
+797,Bengaluru,HSR Layout,1938,3,3,Apartment,2007,160.01
+798,Mysuru,Bogadi,1377,4,4,Independent House,2013,47.12
+799,Tumakuru,SS Puram,1694,4,1,Row House,2017,44.89
+800,Bengaluru,Marathahalli,787,1,1,Apartment,2014,47.12
+801,Tumakuru,B H Road,1324,4,3,Independent House,2019,42.97
+802,Davanagere,PJ Extension,4295,5,5,Villa,2014,144.39
+803,Tumakuru,B H Road,2835,3,2,Independent House,2008,81.08
+804,Bengaluru,Sarjapur Road,790,4,3,Row House,2022,72.7
+805,Hubballi,Deshpande Nagar,1596,2,3,Independent House,2013,68.9
+806,Bengaluru,Jayanagar,3183,3,2,Independent House,2010,349.24
+807,Bengaluru,Jayanagar,1583,2,2,Apartment,2004,143.14
+808,Bengaluru,Sarjapur Road,2498,3,5,Villa,2002,216.57
+809,Mangaluru,Derebail,1680,1,1,Apartment,2002,51.74
+810,Belagavi,Angol,1283,3,1,Apartment,2007,24.43
+811,Bengaluru,Sarjapur Road,2055,4,2,Apartment,2019,145.3
+812,Mysuru,Saraswathipuram,2301,1,1,Apartment,2009,81.8
+813,Mangaluru,Derebail,560,1,1,Studio,2017,14.13
+814,Bengaluru,Yelahanka,2165,3,2,Independent House,2011,130.5
+815,Mysuru,Hebbal,2859,4,2,Independent House,2001,96.12
+816,Belagavi,Vadgaon,2422,3,2,Independent House,2000,47.04
+817,Tumakuru,Tiptur Road,1547,3,1,Apartment,2007,23.9
+818,Shivamogga,Nehru Nagar,578,1,1,Studio,2022,11.03
+819,Belagavi,Angol,487,1,1,Studio,2013,8.51
+820,Mysuru,Vijayanagar,2983,2,4,Independent House,2004,122.82
+821,Bengaluru,HSR Layout,3821,4,3,Villa,2023,530.82
+822,Davanagere,MCC B Block,3146,4,3,Independent House,2021,75.47
+823,Mangaluru,Kuloor,1902,1,1,Row House,2021,69.12
+824,Bengaluru,Marathahalli,871,1,1,Apartment,2013,52.51
+825,Tumakuru,Vasavi Nagar,4140,3,4,Villa,2013,109.79
+826,Mangaluru,Bejai,949,3,3,Apartment,2021,50.05
+827,Belagavi,Vadgaon,536,1,1,Studio,2003,7.22
+828,Bengaluru,Electronic City,1895,4,2,Independent House,2009,130.92
+829,Shivamogga,Kuvempu Nagar,1792,3,4,Independent House,2023,64.38
+830,Tumakuru,Tiptur Road,674,4,2,Apartment,2005,10.6
+831,Shivamogga,Vinoba Nagar,2338,2,2,Apartment,2014,53.31
+832,Davanagere,Venkatesh Layout,2176,1,1,Apartment,2011,35.67
+833,Belagavi,Nehru Nagar,1177,3,1,Apartment,2019,29.3
+834,Belagavi,Shastri Nagar,2101,4,4,Row House,2012,63.35
+835,Belagavi,Mahantesh Nagar,1621,3,1,Apartment,2004,41.78
+836,Tumakuru,Tiptur Road,2236,1,1,Apartment,2018,36.12
+837,Bengaluru,Jayanagar,2711,3,4,Independent House,2004,295.19
+838,Mysuru,Saraswathipuram,2037,2,1,Apartment,2022,91.21
+839,Belagavi,Tilakwadi,647,1,1,Apartment,2004,15.78
+840,Mangaluru,Balmatta,2436,4,3,Independent House,2015,169.3
+841,Hubballi,Deshpande Nagar,1614,3,4,Independent House,2021,78.07
+842,Tumakuru,Kyathasandra,1050,2,2,Apartment,2015,17.65
+843,Mysuru,Dattagalli,2417,4,3,Apartment,2023,93.82
+844,Shivamogga,Jyothi Nagar,742,2,1,Apartment,2010,15.35
+845,Belagavi,Nehru Nagar,2798,3,4,Independent House,2008,76.58
+846,Mysuru,Vijayanagar,2131,4,2,Independent House,2012,96.82
+847,Mangaluru,Kuloor,1875,1,1,Apartment,2017,62.22
+848,Belagavi,Mahantesh Nagar,475,1,1,Studio,2008,9.71
+849,Bengaluru,Indiranagar,2330,1,1,Row House,2000,237.95
+850,Bengaluru,HSR Layout,1361,2,2,Independent House,2018,147.56
+851,Mangaluru,Kuloor,2038,4,3,Apartment,2022,82.54
+852,Tumakuru,Tiptur Road,1264,3,3,Apartment,2001,20.56
+853,Hubballi,Shivaji Nagar,1526,3,2,Apartment,2015,47.0
+854,Bengaluru,Sarjapur Road,1888,3,4,Independent House,2023,175.22
+855,Mysuru,Bogadi,2341,3,1,Apartment,2001,62.78
+856,Davanagere,SS Layout,2546,4,3,Independent House,2021,60.87
+857,Mysuru,Vijayanagar,508,1,1,Studio,2006,12.69
+858,Shivamogga,Jyothi Nagar,559,1,1,Studio,2005,8.61
+859,Mysuru,Nazarbad,600,2,2,Apartment,2009,26.72
+860,Bengaluru,Electronic City,2192,4,2,Apartment,2008,129.08
+861,Bengaluru,Koramangala,522,1,1,Studio,2018,43.17
+862,Bengaluru,Whitefield,2682,2,2,Independent House,2016,218.14
+863,Mangaluru,Kuloor,3026,4,3,Independent House,2009,126.88
+864,Tumakuru,Kyathasandra,4181,4,5,Villa,2013,121.04
+865,Tumakuru,Tiptur Road,900,1,1,Apartment,2016,15.49
+866,Hubballi,Vidyanagar,1751,2,2,Independent House,2023,59.41
+867,Belagavi,Camp Area,1834,3,2,Apartment,2015,59.54
+868,Hubballi,Vidyanagar,1291,3,3,Independent House,2018,47.43
+869,Bengaluru,Koramangala,2200,4,3,Independent House,2018,302.24
+870,Hubballi,Gokul Road,1884,3,1,Apartment,2001,58.7
+871,Mysuru,Hebbal,1645,2,4,Independent House,2019,56.69
+872,Shivamogga,Nehru Nagar,4431,3,5,Villa,2014,152.72
+873,Hubballi,Tarihal,692,1,1,Apartment,2013,12.36
+874,Davanagere,Kondajji Layout,487,1,1,Studio,2000,5.56
+875,Bengaluru,Whitefield,1931,4,2,Independent House,2020,169.2
+876,Hubballi,Shivaji Nagar,2384,4,2,Independent House,2000,68.7
+877,Bengaluru,Yelahanka,2682,2,3,Independent House,2003,149.25
+878,Mysuru,Dattagalli,3428,4,5,Villa,2018,170.89
+879,Bengaluru,HSR Layout,2062,1,1,Apartment,2014,175.67
+880,Belagavi,Angol,2416,5,5,Villa,2011,82.97
+881,Bengaluru,Yelahanka,2354,3,4,Independent House,2016,158.23
+882,Mysuru,Hebbal,685,1,1,Apartment,2017,19.76
+883,Hubballi,Deshpande Nagar,1111,2,1,Apartment,2010,36.19
+884,Hubballi,Shivaji Nagar,1369,1,1,Apartment,2006,32.36
+885,Mysuru,Vijayanagar,1610,2,4,Independent House,2003,65.27
+886,Bengaluru,Indiranagar,2331,3,1,Apartment,2008,266.84
+887,Belagavi,Mahantesh Nagar,1922,3,2,Independent House,2022,64.02
+888,Hubballi,Shivaji Nagar,1681,3,2,Apartment,2008,43.53
+889,Hubballi,Shivaji Nagar,562,1,1,Studio,2021,14.14
+890,Bengaluru,Yelahanka,958,4,4,Row House,2020,63.34
+891,Mangaluru,Kadri,3199,4,4,Independent House,2018,216.37
+892,Mysuru,Jayalakshmipuram,708,1,1,Apartment,2008,24.61
+893,Tumakuru,Mandipet,1341,1,1,Row House,2017,29.06
+894,Tumakuru,B H Road,622,1,1,Studio,2011,12.03
+895,Belagavi,Camp Area,868,3,3,Apartment,2001,26.1
+896,Bengaluru,Whitefield,2694,2,3,Independent House,2011,205.42
+897,Belagavi,Shastri Nagar,1264,4,2,Apartment,2010,29.18
+898,Davanagere,Hadadi Road,2096,2,2,Independent House,2014,55.07
+899,Mysuru,Kuvempunagar,1273,4,2,Independent House,2020,66.96
+900,Bengaluru,Whitefield,975,3,2,Apartment,2007,71.01
+901,Mangaluru,Bejai,1529,2,2,Apartment,2002,59.61
+902,Tumakuru,Mandipet,1200,2,2,Row House,2007,26.81
+903,Davanagere,Venkatesh Layout,692,2,1,Row House,2005,11.76
+904,Hubballi,Tarihal,2038,4,4,Apartment,2015,43.56
+905,Bengaluru,Electronic City,2403,4,4,Apartment,2000,149.09
+906,Mysuru,Bogadi,1429,2,3,Independent House,2005,43.71
+907,Belagavi,Camp Area,1613,3,3,Row House,2012,51.28
+908,Bengaluru,Yelahanka,1008,2,2,Apartment,2001,50.16
+909,Bengaluru,Bannerghatta Road,3232,3,4,Independent House,2011,220.63
+910,Shivamogga,Nehru Nagar,1648,2,1,Apartment,2011,33.06
+911,Mangaluru,Kadri,941,2,2,Row House,2016,49.49
+912,Davanagere,Venkatesh Layout,972,3,2,Apartment,2016,17.95
+913,Davanagere,MCC B Block,3140,4,4,Independent House,2013,78.22
+914,Mysuru,Dattagalli,1892,4,1,Apartment,2002,56.09
+915,Shivamogga,Vinoba Nagar,2131,3,2,Independent House,2008,63.3
+916,Hubballi,Vidyanagar,3230,3,4,Independent House,2009,116.12
+917,Belagavi,Camp Area,2253,3,3,Row House,2014,74.9
+918,Hubballi,Vidyanagar,2869,2,3,Independent House,2003,91.36
+919,Mangaluru,Kuloor,456,1,1,Studio,2009,13.13
+920,Bengaluru,Koramangala,2608,3,4,Independent House,2017,330.16
+921,Davanagere,Kondajji Layout,1411,2,2,Apartment,2009,21.6
+922,Bengaluru,Koramangala,2133,3,2,Apartment,2003,207.1
+923,Mangaluru,Derebail,2204,3,4,Independent House,2023,100.57
+924,Bengaluru,Jayanagar,931,3,3,Apartment,2007,84.86
+925,Bengaluru,HSR Layout,877,4,3,Apartment,2012,83.38
+926,Davanagere,SS Layout,2344,4,4,Independent House,2010,50.54
+927,Bengaluru,Sarjapur Road,2483,4,3,Independent House,2019,214.8
+928,Bengaluru,Electronic City,1238,4,4,Apartment,2022,80.9
+929,Hubballi,Shivaji Nagar,2869,4,2,Independent House,2000,85.65
+930,Bengaluru,Sarjapur Road,1138,3,1,Apartment,2014,82.2
+931,Belagavi,Vadgaon,2480,2,4,Independent House,2002,46.79
+932,Mangaluru,Derebail,1827,1,1,Row House,2002,60.87
+933,Davanagere,Hadadi Road,2904,4,3,Villa,2010,94.66
+934,Belagavi,Mahantesh Nagar,1612,2,2,Independent House,2008,51.37
+935,Bengaluru,Indiranagar,632,1,1,Studio,2002,54.84
+936,Bengaluru,Marathahalli,3179,4,3,Independent House,2000,216.03
+937,Mangaluru,Derebail,1141,1,1,Apartment,2005,33.31
+938,Hubballi,Vidyanagar,3340,5,5,Villa,2018,164.0
+939,Bengaluru,Yelahanka,1088,4,4,Apartment,2002,56.23
+940,Hubballi,Tarihal,2028,4,1,Apartment,2005,39.55
+941,Bengaluru,Bannerghatta Road,1780,2,4,Independent House,2011,135.05
+942,Mangaluru,Kadri,2696,3,2,Independent House,2010,147.48
+943,Davanagere,Hadadi Road,4953,3,3,Villa,2014,154.79
+944,Bengaluru,Sarjapur Road,663,1,1,Studio,2021,39.26
+945,Belagavi,Mahantesh Nagar,1108,2,2,Row House,2016,33.53
+946,Shivamogga,Kuvempu Nagar,1569,3,2,Apartment,2020,47.42
+947,Davanagere,Kondajji Layout,648,4,1,Apartment,2010,10.62
+948,Mangaluru,Balmatta,2319,3,2,Independent House,2017,152.05
+949,Hubballi,Gokul Road,1617,4,2,Independent House,2016,62.17
+950,Belagavi,Vadgaon,2127,1,1,Row House,2022,43.65
+951,Bengaluru,Bannerghatta Road,472,1,1,Studio,2022,23.34
+952,Mangaluru,Kuloor,2445,1,1,Apartment,2022,87.01
+953,Hubballi,Navanagar,2209,3,2,Independent House,2011,66.98
+954,Davanagere,MCC B Block,2946,4,3,Villa,2010,87.12
+955,Bengaluru,Yelahanka,1179,4,4,Apartment,2010,71.26
+956,Davanagere,SS Layout,973,1,1,Apartment,2020,15.65
+957,Hubballi,Navanagar,2245,3,3,Apartment,2017,60.13
+958,Mangaluru,Kuloor,1716,2,1,Apartment,2015,56.42
+959,Bengaluru,Koramangala,2515,4,2,Independent House,2005,289.79
+960,Shivamogga,Jyothi Nagar,1665,3,3,Apartment,2003,32.79
+961,Bengaluru,Bannerghatta Road,1980,1,1,Row House,2023,132.44
+962,Davanagere,Kondajji Layout,1944,4,2,Independent House,2011,34.9
+963,Bengaluru,Bannerghatta Road,1999,4,2,Apartment,2011,121.74
+964,Tumakuru,Mandipet,1596,4,2,Apartment,2005,31.76
+965,Bengaluru,Yelahanka,1523,3,1,Apartment,2013,77.16
+966,Hubballi,Keshwapur,2234,1,1,Apartment,2017,53.58
+967,Belagavi,Mahantesh Nagar,1224,2,3,Independent House,2002,39.08
+968,Bengaluru,HSR Layout,1308,2,2,Apartment,2006,116.2
+969,Bengaluru,Yelahanka,2641,4,2,Independent House,2009,169.23
+970,Bengaluru,HSR Layout,2040,3,3,Row House,2003,197.18
+971,Hubballi,Deshpande Nagar,3038,3,2,Independent House,2012,120.29
+972,Mysuru,Bogadi,2148,4,2,Independent House,2021,72.54
+973,Mangaluru,Balmatta,933,1,1,Row House,2010,50.2
+974,Mysuru,Nazarbad,1373,3,3,Apartment,2004,60.13
+975,Bengaluru,Indiranagar,1269,4,2,Row House,2006,155.01
+976,Bengaluru,Jayanagar,2543,4,3,Independent House,2005,274.53
+977,Mysuru,Dattagalli,1676,4,4,Apartment,2017,57.97
+978,Shivamogga,Shivaji Circle,1633,1,1,Apartment,2007,43.31
+979,Mangaluru,Kuloor,2169,4,4,Independent House,2008,93.19
+980,Mangaluru,Kankanady,4238,4,3,Villa,2019,271.69
+981,Bengaluru,Indiranagar,730,4,4,Apartment,2011,93.36
+982,Bengaluru,Yelahanka,1355,3,1,Apartment,2020,82.39
+983,Shivamogga,Jyothi Nagar,2880,3,2,Independent House,2017,66.6
+984,Mangaluru,Kuloor,3175,3,2,Independent House,2010,124.08
+985,Mangaluru,Bondel,1430,2,2,Row House,2020,60.81
+986,Shivamogga,Kuvempu Nagar,4045,3,5,Villa,2014,166.18
+987,Mysuru,Jayalakshmipuram,2214,3,3,Apartment,2001,72.68
+988,Belagavi,Nehru Nagar,627,1,1,Apartment,2007,14.1
+989,Hubballi,Vidyanagar,2446,1,1,Apartment,2006,68.69
+990,Bengaluru,Sarjapur Road,2435,2,4,Independent House,2019,202.65
+991,Bengaluru,Bannerghatta Road,1578,1,1,Apartment,2019,88.67
+992,Bengaluru,Marathahalli,1925,1,1,Apartment,2010,122.87
+993,Tumakuru,Mandipet,1646,3,1,Row House,2012,39.16
+994,Shivamogga,Vinoba Nagar,1712,4,2,Independent House,2012,51.6
+995,Tumakuru,Kyathasandra,1843,4,3,Independent House,2022,41.85
+996,Bengaluru,Bannerghatta Road,1956,2,1,Apartment,2009,107.25
+997,Belagavi,Vadgaon,1474,1,1,Apartment,2003,22.78
+998,Shivamogga,Shivaji Circle,2276,4,2,Apartment,2015,64.72
+999,Hubballi,Deshpande Nagar,1232,3,2,Apartment,2011,47.59
+1000,Hubballi,Vidyanagar,610,1,1,Studio,2011,13.18
+1001,Hubballi,Keshwapur,1216,4,4,Independent House,2005,33.59
+1002,Hubballi,Vidyanagar,1224,1,1,Apartment,2005,29.49
+1003,Hubballi,Tarihal,1109,4,3,Apartment,2018,23.88
+1004,Shivamogga,Sagar Road,2123,2,4,Independent House,2005,43.56
+1005,Mysuru,Hebbal,1798,4,4,Independent House,2015,74.53
+1006,Mangaluru,Pandeshwar,2328,4,4,Apartment,2005,117.9
+1007,Belagavi,Camp Area,2453,1,1,Row House,2009,73.95
+1008,Mangaluru,Derebail,2714,2,3,Independent House,2022,108.23
+1009,Hubballi,Shivaji Nagar,2234,3,4,Villa,2011,98.69
+1010,Davanagere,MCC B Block,1364,4,3,Independent House,2017,31.7
+1011,Tumakuru,Tiptur Road,1981,1,1,Apartment,2000,27.18
+1012,Mangaluru,Balmatta,2374,3,3,Villa,2001,179.61
+1013,Mysuru,Kuvempunagar,2958,3,3,Independent House,2015,139.36
+1014,Hubballi,Keshwapur,1405,4,2,Apartment,2000,33.82
+1015,Bengaluru,Marathahalli,1678,3,2,Apartment,2008,113.6
+1016,Tumakuru,Vasavi Nagar,1222,3,4,Independent House,2006,25.29
+1017,Mangaluru,Bondel,2531,5,4,Villa,2023,175.28
+1018,Shivamogga,Vinoba Nagar,1332,2,3,Independent House,2002,36.99
+1019,Davanagere,Hadadi Road,1708,4,2,Row House,2002,43.71
+1020,Belagavi,Camp Area,1268,4,3,Apartment,2007,40.76
+1021,Bengaluru,Sarjapur Road,1479,3,1,Apartment,2007,92.21
+1022,Bengaluru,Jayanagar,1642,4,1,Apartment,2001,135.05
+1023,Belagavi,Camp Area,3027,2,3,Independent House,2021,111.96
+1024,Bengaluru,HSR Layout,1436,4,3,Independent House,2021,177.5
+1025,Davanagere,Venkatesh Layout,1007,3,2,Apartment,2019,18.91
+1026,Mysuru,Saraswathipuram,2272,3,4,Villa,2013,132.28
+1027,Shivamogga,Nehru Nagar,1967,3,2,Row House,2006,45.11
+1028,Shivamogga,Jyothi Nagar,516,1,1,Studio,2016,8.57
+1029,Belagavi,Angol,1655,3,3,Apartment,2013,38.33
+1030,Davanagere,PJ Extension,1848,1,1,Apartment,2000,30.93
+1031,Shivamogga,Nehru Nagar,2126,4,4,Apartment,2016,57.96
+1032,Davanagere,MCC B Block,607,1,1,Studio,2015,9.27
+1033,Tumakuru,B H Road,1629,1,1,Row House,2001,37.64
+1034,Bengaluru,Bannerghatta Road,941,3,1,Row House,2008,63.56
+1035,Shivamogga,Sagar Road,1072,1,1,Apartment,2000,16.04
+1036,Shivamogga,Sagar Road,2033,2,2,Independent House,2000,38.03
+1037,Mysuru,Saraswathipuram,871,1,1,Apartment,2003,31.03
+1038,Mangaluru,Kankanady,3058,3,3,Independent House,2002,144.32
+1039,Bengaluru,Indiranagar,1502,1,1,Apartment,2023,165.05
+1040,Hubballi,Tarihal,3470,5,5,Villa,2004,106.66
+1041,Mangaluru,Balmatta,645,1,1,Studio,2011,26.37
+1042,Mangaluru,Pandeshwar,1457,1,1,Apartment,2006,61.86
+1043,Tumakuru,Kyathasandra,1170,1,1,Apartment,2002,18.38
+1044,Tumakuru,Kyathasandra,1982,3,2,Apartment,2012,37.65
+1045,Shivamogga,Vinoba Nagar,2426,3,3,Independent House,2023,74.42
+1046,Mysuru,Vijayanagar,2331,4,3,Independent House,2000,97.64
+1047,Belagavi,Tilakwadi,1391,2,2,Apartment,2003,32.31
+1048,Hubballi,Tarihal,3349,2,3,Independent House,2014,79.57
+1049,Hubballi,Keshwapur,975,1,1,Apartment,2008,19.27
+1050,Davanagere,SS Layout,1122,3,2,Row House,2017,23.03
+1051,Hubballi,Gokul Road,4329,4,4,Villa,2012,231.71
+1052,Mysuru,Bogadi,3172,2,2,Independent House,2013,102.64
+1053,Shivamogga,Nehru Nagar,528,1,1,Studio,2005,8.36
+1054,Shivamogga,Kuvempu Nagar,890,1,1,Apartment,2012,20.04
+1055,Hubballi,Keshwapur,1811,2,3,Independent House,2005,49.34
+1056,Shivamogga,Sagar Road,1639,3,3,Independent House,2013,34.83
+1057,Bengaluru,Koramangala,1897,1,1,Apartment,2005,175.49
+1058,Bengaluru,Koramangala,4683,5,5,Villa,2007,787.57
+1059,Davanagere,Hadadi Road,3598,4,3,Villa,2012,128.59
+1060,Davanagere,Venkatesh Layout,1474,4,2,Independent House,2018,29.51
+1061,Shivamogga,Nehru Nagar,3438,2,2,Independent House,2016,93.04
+1062,Bengaluru,Koramangala,2149,4,4,Apartment,2001,212.2
+1063,Hubballi,Gokul Road,629,1,1,Studio,2009,15.94
+1064,Tumakuru,SS Puram,3058,2,2,Independent House,2015,83.34
+1065,Hubballi,Deshpande Nagar,1722,2,3,Independent House,2001,62.35
+1066,Bengaluru,Jayanagar,3456,3,2,Independent House,2020,389.09
+1067,Mangaluru,Derebail,3408,4,3,Independent House,2019,139.25
+1068,Mangaluru,Kuloor,2449,1,1,Apartment,2012,74.47
+1069,Davanagere,MCC B Block,1124,2,1,Apartment,2007,20.0
+1070,Mangaluru,Derebail,3150,4,4,Independent House,2007,126.56
+1071,Bengaluru,Marathahalli,1754,3,2,Independent House,2012,130.9
+1072,Mangaluru,Kadri,2678,4,4,Independent House,2013,174.58
+1073,Mangaluru,Pandeshwar,497,1,1,Studio,2009,20.18
+1074,Mysuru,Hebbal,2167,4,4,Apartment,2012,75.02
+1075,Bengaluru,HSR Layout,1467,3,3,Apartment,2002,125.9
+1076,Bengaluru,Whitefield,1683,1,1,Row House,2021,119.77
+1077,Belagavi,Angol,1906,4,4,Independent House,2012,51.8
+1078,Belagavi,Tilakwadi,2502,4,3,Independent House,2020,82.74
+1079,Hubballi,Keshwapur,2173,4,1,Apartment,2010,47.93
+1080,Hubballi,Tarihal,2932,2,3,Independent House,2011,70.03
+1081,Mangaluru,Pandeshwar,1762,3,2,Independent House,2001,98.69
+1082,Mysuru,Bogadi,2569,5,4,Villa,2023,131.38
+1083,Shivamogga,Jyothi Nagar,709,4,2,Row House,2012,17.44
+1084,Belagavi,Mahantesh Nagar,1491,3,2,Independent House,2003,44.79
+1085,Shivamogga,Sagar Road,1664,1,1,Row House,2006,28.19
+1086,Mangaluru,Pandeshwar,2106,2,2,Apartment,2020,103.92
+1087,Belagavi,Nehru Nagar,2461,4,1,Apartment,2023,67.54
+1088,Shivamogga,Jyothi Nagar,3088,4,2,Independent House,2012,80.78
+1089,Bengaluru,Koramangala,1798,4,4,Apartment,2002,187.03
+1090,Mangaluru,Kuloor,1580,4,2,Apartment,2009,60.52
+1091,Mangaluru,Pandeshwar,1810,1,1,Apartment,2003,79.85
+1092,Belagavi,Shastri Nagar,1877,3,1,Apartment,2002,42.96
+1093,Hubballi,Tarihal,2193,2,3,Independent House,2018,57.07
+1094,Tumakuru,Kyathasandra,2255,3,3,Villa,2016,56.25
+1095,Shivamogga,Vinoba Nagar,3262,2,4,Independent House,2004,80.59
+1096,Belagavi,Nehru Nagar,2711,3,2,Independent House,2022,88.23
+1097,Bengaluru,Koramangala,681,4,3,Apartment,2019,76.45
+1098,Mangaluru,Balmatta,592,1,1,Studio,2002,21.4
+1099,Shivamogga,Jyothi Nagar,1816,3,2,Row House,2018,40.29
+1100,Bengaluru,Indiranagar,1920,3,1,Row House,2012,237.63
+1101,Belagavi,Tilakwadi,497,1,1,Studio,2006,9.78
+1102,Davanagere,Venkatesh Layout,2352,2,2,Apartment,2017,39.99
+1103,Shivamogga,Sagar Road,1590,2,1,Apartment,2017,28.5
+1104,Davanagere,Venkatesh Layout,2489,4,2,Apartment,2002,42.68
+1105,Bengaluru,HSR Layout,591,1,1,Studio,2013,42.78
+1106,Bengaluru,Marathahalli,1731,4,1,Apartment,2020,114.87
+1107,Hubballi,Deshpande Nagar,427,1,1,Studio,2010,11.74
+1108,Tumakuru,Mandipet,3348,4,3,Independent House,2010,81.06
+1109,Hubballi,Vidyanagar,3962,3,4,Villa,2014,173.25
+1110,Bengaluru,Yelahanka,1567,2,2,Row House,2014,94.69
+1111,Shivamogga,Shivaji Circle,2207,1,1,Apartment,2001,56.0
+1112,Bengaluru,Whitefield,2649,3,5,Villa,2005,278.27
+1113,Tumakuru,SS Puram,1018,3,3,Apartment,2001,20.82
+1114,Davanagere,Venkatesh Layout,3315,2,2,Independent House,2006,56.33
+1115,Tumakuru,Tiptur Road,1869,3,4,Independent House,2016,41.61
+1116,Hubballi,Shivaji Nagar,650,3,3,Apartment,2020,18.9
+1117,Shivamogga,Sagar Road,3334,3,3,Villa,2011,90.03
+1118,Belagavi,Mahantesh Nagar,1169,3,3,Apartment,2001,31.32
+1119,Shivamogga,Nehru Nagar,827,4,1,Row House,2003,18.58
+1120,Mysuru,Hebbal,1115,1,1,Apartment,2008,29.37
+1121,Hubballi,Deshpande Nagar,2047,2,1,Row House,2006,78.97
+1122,Hubballi,Deshpande Nagar,1469,2,4,Independent House,2001,56.55
+1123,Davanagere,Hadadi Road,4195,4,3,Villa,2016,137.27
+1124,Mysuru,Vijayanagar,989,4,3,Apartment,2021,39.11
+1125,Bengaluru,Jayanagar,2644,4,3,Independent House,2008,304.08
+1126,Bengaluru,HSR Layout,1016,3,3,Apartment,2002,92.47
+1127,Bengaluru,Marathahalli,2105,3,3,Independent House,2012,163.68
+1128,Mangaluru,Bondel,885,1,1,Row House,2000,30.0
+1129,Mangaluru,Bondel,1579,2,1,Apartment,2010,54.52
+1130,Davanagere,Kondajji Layout,4606,3,3,Villa,2019,104.38
+1131,Bengaluru,HSR Layout,1134,4,2,Apartment,2014,112.6
+1132,Bengaluru,Koramangala,2460,4,3,Apartment,2018,307.96
+1133,Tumakuru,Kyathasandra,1161,4,2,Apartment,2003,19.56
+1134,Mangaluru,Pandeshwar,4401,3,3,Villa,2000,298.37
+1135,Belagavi,Mahantesh Nagar,1414,1,1,Row House,2013,38.35
+1136,Shivamogga,Jyothi Nagar,1600,3,1,Apartment,2013,32.33
+1137,Shivamogga,Sagar Road,1031,3,3,Row House,2016,22.32
+1138,Bengaluru,HSR Layout,2662,3,5,Villa,2013,366.87
+1139,Bengaluru,HSR Layout,1228,2,2,Apartment,2021,114.26
+1140,Belagavi,Angol,3377,4,4,Independent House,2012,87.58
+1141,Bengaluru,Jayanagar,1358,1,1,Apartment,2007,111.95
+1142,Shivamogga,Kuvempu Nagar,1006,3,2,Apartment,2015,27.34
+1143,Hubballi,Navanagar,1781,4,2,Row House,2021,62.29
+1144,Hubballi,Tarihal,782,1,1,Row House,2005,15.16
+1145,Bengaluru,Sarjapur Road,3292,2,4,Independent House,2003,232.83
+1146,Davanagere,Hadadi Road,1273,1,1,Apartment,2013,27.81
+1147,Davanagere,Venkatesh Layout,659,1,1,Studio,2011,8.59
+1148,Belagavi,Angol,1251,4,2,Apartment,2011,28.34
+1149,Hubballi,Vidyanagar,3200,2,4,Independent House,2021,114.26
+1150,Davanagere,SS Layout,1594,3,3,Independent House,2023,38.63
+1151,Bengaluru,Koramangala,619,4,3,Apartment,2021,73.98
+1152,Hubballi,Gokul Road,3489,4,3,Independent House,2008,139.23
+1153,Hubballi,Navanagar,1573,4,2,Row House,2011,49.81
+1154,Hubballi,Keshwapur,853,3,1,Row House,2006,22.13
+1155,Hubballi,Shivaji Nagar,1314,1,1,Apartment,2013,34.13
+1156,Tumakuru,SS Puram,1372,2,2,Apartment,2022,32.09
+1157,Bengaluru,Bannerghatta Road,2253,3,3,Apartment,2022,155.71
+1158,Bengaluru,Electronic City,1443,2,2,Apartment,2005,81.13
+1159,Davanagere,MCC B Block,3068,2,3,Independent House,2013,67.51
+1160,Mysuru,Dattagalli,1485,4,2,Apartment,2004,50.59
+1161,Davanagere,Kondajji Layout,598,1,1,Studio,2013,7.36
+1162,Shivamogga,Sagar Road,4228,3,3,Villa,2021,125.69
+1163,Belagavi,Vadgaon,663,1,1,Studio,2001,9.52
+1164,Mangaluru,Kuloor,1062,2,2,Apartment,2019,35.87
+1165,Davanagere,Hadadi Road,1416,4,1,Apartment,2006,31.77
+1166,Shivamogga,Sagar Road,1384,2,4,Independent House,2005,27.47
+1167,Mysuru,Jayalakshmipuram,3269,2,3,Independent House,2017,146.73
+1168,Mangaluru,Kankanady,996,1,1,Apartment,2000,34.89
+1169,Mysuru,Nazarbad,3219,4,4,Villa,2007,231.45
+1170,Tumakuru,B H Road,2382,2,3,Independent House,2022,77.0
+1171,Mangaluru,Pandeshwar,1444,2,2,Apartment,2007,65.19
+1172,Belagavi,Camp Area,491,1,1,Studio,2015,12.2
+1173,Tumakuru,SS Puram,1654,4,3,Independent House,2008,45.75
+1174,Hubballi,Keshwapur,1699,3,3,Independent House,2018,53.05
+1175,Bengaluru,Indiranagar,896,2,2,Row House,2005,100.15
+1176,Bengaluru,Indiranagar,2129,4,2,Apartment,2004,242.44
+1177,Mangaluru,Balmatta,4219,3,5,Villa,2023,366.72
+1178,Shivamogga,Vinoba Nagar,1822,1,1,Apartment,2006,39.27
+1179,Mangaluru,Kankanady,2360,3,2,Apartment,2016,102.82
+1180,Mysuru,Saraswathipuram,680,3,2,Apartment,2021,30.22
+1181,Belagavi,Nehru Nagar,2007,2,1,Row House,2004,45.06
+1182,Bengaluru,HSR Layout,3223,2,4,Independent House,2014,328.19
+1183,Mysuru,Vijayanagar,2328,1,1,Apartment,2012,75.88
+1184,Bengaluru,Electronic City,3102,2,4,Independent House,2007,216.18
+1185,Davanagere,Kondajji Layout,3359,4,4,Independent House,2022,73.1
+1186,Bengaluru,HSR Layout,2755,3,3,Independent House,2004,265.38
+1187,Shivamogga,Kuvempu Nagar,1858,4,3,Independent House,2011,63.86
+1188,Bengaluru,Whitefield,1999,1,1,Apartment,2017,139.06
+1189,Tumakuru,SS Puram,1660,3,2,Apartment,2019,37.15
+1190,Tumakuru,Mandipet,1815,3,3,Row House,2020,44.95
+1191,Mangaluru,Bejai,1103,4,1,Apartment,2017,52.33
+1192,Bengaluru,HSR Layout,2513,2,3,Independent House,2004,259.55
+1193,Davanagere,MCC B Block,3080,5,5,Villa,2014,100.65
+1194,Belagavi,Camp Area,1792,1,1,Apartment,2006,47.32
+1195,Bengaluru,Indiranagar,2071,2,4,Independent House,2015,277.31
+1196,Mysuru,Dattagalli,1723,1,1,Row House,2012,57.39
+1197,Tumakuru,Kyathasandra,756,1,1,Row House,2000,11.41
+1198,Bengaluru,Bannerghatta Road,677,1,1,Apartment,2007,37.07
+1199,Tumakuru,Vasavi Nagar,1262,1,1,Row House,2004,22.51
+1200,Belagavi,Angol,1055,4,1,Apartment,2003,19.87
+1201,Tumakuru,B H Road,659,2,1,Apartment,2004,13.48
+1202,Mangaluru,Kadri,1880,2,2,Apartment,2023,90.95
+1203,Hubballi,Tarihal,532,1,1,Studio,2021,8.59
+1204,Shivamogga,Vinoba Nagar,3171,4,3,Independent House,2019,105.52
+1205,Mangaluru,Kuloor,3473,2,3,Independent House,2005,130.09
+1206,Bengaluru,Yelahanka,1779,4,4,Row House,2022,128.52
+1207,Mangaluru,Bondel,1513,3,1,Row House,2010,56.84
+1208,Hubballi,Tarihal,1831,2,3,Independent House,2015,46.41
+1209,Bengaluru,Electronic City,1398,4,2,Apartment,2015,83.78
+1210,Mangaluru,Derebail,1368,2,4,Independent House,2020,55.91
+1211,Hubballi,Vidyanagar,4760,4,4,Villa,2003,201.96
+1212,Davanagere,MCC B Block,1169,1,1,Apartment,2011,19.99
+1213,Bengaluru,Bannerghatta Road,1685,2,2,Apartment,2015,110.2
+1214,Mangaluru,Kadri,1770,2,1,Apartment,2007,74.02
+1215,Bengaluru,HSR Layout,2312,4,4,Apartment,2005,228.83
+1216,Mangaluru,Kankanady,2139,3,3,Row House,2010,104.71
+1217,Bengaluru,Koramangala,2220,2,2,Apartment,2003,209.79
+1218,Mysuru,Nazarbad,982,3,2,Apartment,2023,50.45
+1219,Mangaluru,Kankanady,1556,3,3,Independent House,2001,67.12
+1220,Bengaluru,Whitefield,1141,1,1,Row House,2023,88.69
+1221,Hubballi,Vidyanagar,3421,3,4,Independent House,2017,119.5
+1222,Shivamogga,Kuvempu Nagar,1524,4,2,Row House,2021,52.75
+1223,Shivamogga,Vinoba Nagar,778,2,2,Apartment,2000,16.03
+1224,Shivamogga,Shivaji Circle,1219,3,3,Independent House,2004,40.46
+1225,Mysuru,Dattagalli,2102,4,4,Independent House,2007,87.74
+1226,Hubballi,Deshpande Nagar,1792,2,2,Independent House,2016,77.7
+1227,Davanagere,Venkatesh Layout,2019,4,2,Independent House,2014,40.27
+1228,Belagavi,Angol,1874,4,1,Apartment,2017,39.87
+1229,Hubballi,Deshpande Nagar,2024,2,3,Independent House,2006,80.97
+1230,Belagavi,Mahantesh Nagar,1872,4,2,Independent House,2007,60.7
+1231,Tumakuru,Tiptur Road,984,1,1,Apartment,2009,14.76
+1232,Mangaluru,Bejai,1199,4,2,Apartment,2012,57.01
+1233,Bengaluru,Sarjapur Road,1999,3,4,Independent House,2016,173.14
+1234,Shivamogga,Shivaji Circle,1750,1,1,Row House,2009,49.42
+1235,Mysuru,Hebbal,2495,3,2,Independent House,2000,77.07
+1236,Mangaluru,Kadri,1726,3,2,Apartment,2014,86.08
+1237,Bengaluru,Indiranagar,1698,1,1,Apartment,2011,186.53
+1238,Bengaluru,Sarjapur Road,2262,2,1,Apartment,2023,160.72
+1239,Bengaluru,Koramangala,2200,3,2,Apartment,2019,250.36
+1240,Belagavi,Nehru Nagar,411,1,1,Studio,2005,7.53
+1241,Mangaluru,Derebail,744,3,2,Apartment,2000,24.65
+1242,Hubballi,Deshpande Nagar,2143,3,4,Independent House,2006,84.83
+1243,Mangaluru,Bejai,1847,3,2,Independent House,2017,101.37
+1244,Shivamogga,Nehru Nagar,969,1,1,Apartment,2015,21.63
+1245,Shivamogga,Nehru Nagar,1025,4,1,Row House,2015,28.1
+1246,Bengaluru,Electronic City,2411,4,2,Independent House,2006,160.2
+1247,Mysuru,Hebbal,4824,4,4,Villa,2011,207.74
+1248,Tumakuru,Mandipet,2266,3,3,Independent House,2010,51.5
+1249,Shivamogga,Nehru Nagar,2231,4,3,Villa,2016,75.25
+1250,Davanagere,Venkatesh Layout,2431,2,4,Independent House,2002,45.34
+1251,Shivamogga,Jyothi Nagar,2621,3,2,Independent House,2000,57.37
+1252,Mysuru,Dattagalli,3196,4,3,Independent House,2002,117.6
+1253,Bengaluru,Indiranagar,416,1,1,Studio,2022,40.15
+1254,Mangaluru,Derebail,2639,2,4,Independent House,2009,97.66
+1255,Mysuru,Hebbal,2181,3,1,Apartment,2014,66.16
+1256,Shivamogga,Kuvempu Nagar,2757,2,3,Independent House,2013,89.98
+1257,Bengaluru,Sarjapur Road,3022,2,2,Independent House,2022,240.54
+1258,Hubballi,Navanagar,2457,4,1,Row House,2016,71.99
+1259,Tumakuru,Vasavi Nagar,1857,3,3,Apartment,2019,36.51
+1260,Shivamogga,Kuvempu Nagar,482,1,1,Studio,2002,8.81
+1261,Belagavi,Tilakwadi,1394,3,2,Apartment,2016,38.1
+1262,Bengaluru,Electronic City,1346,1,1,Apartment,2006,70.62
+1263,Hubballi,Deshpande Nagar,749,4,1,Apartment,2020,29.03
+1264,Hubballi,Keshwapur,1551,2,3,Independent House,2004,41.44
+1265,Tumakuru,SS Puram,2130,1,1,Apartment,2023,45.85
+1266,Tumakuru,B H Road,3113,4,3,Independent House,2011,94.16
+1267,Mangaluru,Bejai,2345,4,4,Apartment,2015,111.59
+1268,Tumakuru,Kyathasandra,2213,4,3,Independent House,2003,43.08
+1269,Hubballi,Deshpande Nagar,1918,2,4,Independent House,2004,77.92
+1270,Mysuru,Dattagalli,1958,3,2,Apartment,2015,66.43
+1271,Tumakuru,B H Road,486,1,1,Studio,2000,8.03
+1272,Bengaluru,Marathahalli,2642,2,2,Independent House,2023,212.77
+1273,Mysuru,Hebbal,4435,4,5,Villa,2004,189.29
+1274,Mysuru,Hebbal,1518,4,3,Independent House,2012,60.63
+1275,Mysuru,Saraswathipuram,2994,2,4,Independent House,2012,154.19
+1276,Shivamogga,Jyothi Nagar,1048,1,1,Apartment,2011,18.92
+1277,Belagavi,Nehru Nagar,1571,2,1,Apartment,2001,31.58
+1278,Bengaluru,Whitefield,2137,3,3,Row House,2010,158.21
+1279,Shivamogga,Jyothi Nagar,439,1,1,Studio,2005,6.89
+1280,Mysuru,Jayalakshmipuram,657,1,1,Studio,2017,20.61
+1281,Mysuru,Dattagalli,1840,2,1,Row House,2009,60.69
+1282,Bengaluru,Yelahanka,3346,2,3,Independent House,2009,211.75
+1283,Shivamogga,Jyothi Nagar,3298,4,3,Villa,2005,101.45
+1284,Bengaluru,Sarjapur Road,2406,3,1,Row House,2008,161.24
+1285,Shivamogga,Jyothi Nagar,3183,2,3,Independent House,2021,80.66
+1286,Davanagere,SS Layout,1915,1,1,Apartment,2003,27.92
+1287,Bengaluru,HSR Layout,554,1,1,Studio,2018,41.76
+1288,Belagavi,Mahantesh Nagar,1502,1,1,Row House,2002,38.14
+1289,Bengaluru,Yelahanka,913,1,1,Apartment,2020,48.38
+1290,Belagavi,Nehru Nagar,1796,4,1,Apartment,2003,39.67
+1291,Tumakuru,B H Road,2301,2,4,Independent House,2006,60.12
+1292,Shivamogga,Shivaji Circle,2768,2,4,Independent House,2000,79.79
+1293,Hubballi,Deshpande Nagar,3114,4,4,Independent House,2010,145.63
+1294,Bengaluru,HSR Layout,1645,4,1,Apartment,2014,144.76
+1295,Bengaluru,Indiranagar,877,4,4,Row House,2011,126.48
+1296,Mangaluru,Derebail,1395,3,1,Apartment,2008,48.76
+1297,Tumakuru,Tiptur Road,2313,4,1,Row House,2006,42.85
+1298,Mysuru,Vijayanagar,1142,1,1,Row House,2005,38.13
+1299,Tumakuru,B H Road,1610,2,3,Independent House,2009,41.57
+1300,Bengaluru,Sarjapur Road,3214,3,4,Independent House,2014,267.2
+1301,Davanagere,SS Layout,953,2,1,Apartment,2023,18.49
+1302,Tumakuru,Kyathasandra,1595,2,2,Independent House,2009,30.79
+1303,Belagavi,Vadgaon,1462,3,1,Apartment,2005,26.52
+1304,Mangaluru,Kankanady,2649,2,4,Independent House,2018,136.5
+1305,Shivamogga,Jyothi Nagar,2562,3,5,Villa,2009,81.43
+1306,Mangaluru,Kankanady,4344,4,4,Villa,2004,275.75
+1307,Bengaluru,Whitefield,4971,5,5,Villa,2002,531.83
+1308,Hubballi,Gokul Road,2277,2,1,Apartment,2006,67.6
+1309,Bengaluru,Jayanagar,3319,3,2,Independent House,2017,385.95
+1310,Davanagere,PJ Extension,675,1,1,Studio,2003,10.48
+1311,Bengaluru,Marathahalli,1817,2,2,Row House,2010,128.28
+1312,Shivamogga,Nehru Nagar,3748,4,5,Villa,2001,116.6
+1313,Hubballi,Deshpande Nagar,1771,1,1,Apartment,2022,61.67
+1314,Mysuru,Saraswathipuram,2395,4,4,Independent House,2011,130.63
+1315,Hubballi,Gokul Road,1217,1,1,Apartment,2017,37.1
+1316,Belagavi,Camp Area,1339,4,4,Row House,2019,47.47
+1317,Tumakuru,SS Puram,716,2,2,Apartment,2005,14.38
+1318,Tumakuru,Kyathasandra,752,3,1,Apartment,2016,13.38
+1319,Tumakuru,SS Puram,1937,1,1,Apartment,2009,39.57
+1320,Mangaluru,Pandeshwar,1976,2,2,Independent House,2006,100.94
+1321,Tumakuru,B H Road,4342,4,5,Villa,2021,186.54
+1322,Mysuru,Kuvempunagar,3099,2,3,Independent House,2001,135.6
+1323,Davanagere,MCC B Block,2846,5,5,Villa,2005,79.74
+1324,Shivamogga,Jyothi Nagar,4256,5,5,Villa,2004,143.55
+1325,Belagavi,Angol,2327,4,4,Independent House,2014,60.19
+1326,Tumakuru,Mandipet,2487,2,3,Independent House,2009,54.37
+1327,Bengaluru,Jayanagar,1176,4,4,Apartment,2009,118.91
+1328,Mangaluru,Pandeshwar,3860,3,3,Villa,2020,314.67
+1329,Bengaluru,Sarjapur Road,1225,2,2,Apartment,2020,80.12
+1330,Bengaluru,Whitefield,2681,4,2,Independent House,2022,229.28
+1331,Davanagere,Venkatesh Layout,1660,4,2,Independent House,2016,36.97
+1332,Bengaluru,Indiranagar,1667,3,2,Row House,2020,248.91
+1333,Mangaluru,Kuloor,622,1,1,Studio,2022,20.08
+1334,Belagavi,Tilakwadi,2875,3,3,Independent House,2010,85.36
+1335,Mangaluru,Derebail,1911,1,1,Apartment,2021,62.25
+1336,Mangaluru,Kankanady,2648,2,2,Independent House,2008,128.32
+1337,Bengaluru,Indiranagar,446,1,1,Studio,2023,44.49
+1338,Mysuru,Dattagalli,4137,3,3,Villa,2013,198.47
+1339,Bengaluru,Koramangala,1808,3,1,Apartment,2014,176.44
+1340,Mysuru,Bogadi,3408,2,4,Independent House,2020,117.55
+1341,Belagavi,Tilakwadi,1047,3,2,Apartment,2012,28.25
+1342,Shivamogga,Shivaji Circle,2458,4,4,Independent House,2003,76.66
+1343,Davanagere,MCC B Block,2262,3,4,Independent House,2016,55.21
+1344,Hubballi,Shivaji Nagar,2892,4,4,Independent House,2022,110.3
+1345,Tumakuru,Vasavi Nagar,3132,3,3,Independent House,2016,75.14
+1346,Mangaluru,Derebail,1944,2,1,Apartment,2022,64.21
+1347,Mysuru,Saraswathipuram,974,1,1,Row House,2012,44.62
+1348,Shivamogga,Sagar Road,1635,4,4,Apartment,2001,32.92
+1349,Bengaluru,Yelahanka,2017,4,3,Apartment,2016,117.11
+1350,Hubballi,Navanagar,2590,2,4,Independent House,2009,75.93
+1351,Mangaluru,Kankanady,3479,3,5,Villa,2009,221.05
+1352,Belagavi,Camp Area,1556,3,4,Independent House,2017,63.49
+1353,Shivamogga,Jyothi Nagar,1278,4,4,Apartment,2008,27.19
+1354,Belagavi,Shastri Nagar,621,3,1,Apartment,2022,16.64
+1355,Mangaluru,Derebail,1868,1,1,Apartment,2019,62.58
+1356,Shivamogga,Jyothi Nagar,583,1,1,Studio,2014,9.32
+1357,Mangaluru,Kadri,1655,3,3,Independent House,2015,90.86
+1358,Hubballi,Keshwapur,4859,3,5,Villa,2021,180.91
+1359,Mysuru,Jayalakshmipuram,613,1,1,Studio,2021,19.96
+1360,Mysuru,Saraswathipuram,2262,4,1,Row House,2007,99.8
+1361,Belagavi,Mahantesh Nagar,1503,4,4,Apartment,2004,45.78
+1362,Bengaluru,Sarjapur Road,619,1,1,Studio,2006,33.62
+1363,Mangaluru,Balmatta,2268,1,1,Apartment,2004,112.51
+1364,Bengaluru,Koramangala,1786,2,3,Independent House,2020,215.18
+1365,Mysuru,Nazarbad,2399,4,2,Independent House,2000,124.91
+1366,Belagavi,Camp Area,2563,2,4,Independent House,2019,88.06
+1367,Mysuru,Bogadi,748,3,2,Apartment,2003,20.87
+1368,Mangaluru,Derebail,1502,1,1,Apartment,2006,45.25
+1369,Shivamogga,Nehru Nagar,523,1,1,Studio,2017,10.27
+1370,Belagavi,Vadgaon,831,3,3,Apartment,2007,16.36
+1371,Bengaluru,Bannerghatta Road,1956,4,1,Apartment,2010,117.53
+1372,Mysuru,Saraswathipuram,2162,2,3,Independent House,2014,111.25
+1373,Davanagere,MCC B Block,2249,2,2,Apartment,2008,36.87
+1374,Tumakuru,SS Puram,2323,2,2,Independent House,2017,58.98
+1375,Davanagere,SS Layout,2375,2,2,Apartment,2016,40.52
+1376,Mangaluru,Bondel,2331,1,1,Apartment,2011,76.99
+1377,Bengaluru,Jayanagar,4988,5,5,Villa,2008,749.16
+1378,Davanagere,Kondajji Layout,2934,3,3,Villa,2020,76.94
+1379,Mysuru,Saraswathipuram,1169,1,1,Apartment,2017,48.14
+1380,Hubballi,Navanagar,522,1,1,Studio,2008,10.47
+1381,Davanagere,PJ Extension,1342,3,2,Apartment,2022,28.62
+1382,Davanagere,Kondajji Layout,3559,3,3,Villa,2012,83.28
+1383,Tumakuru,Kyathasandra,3207,4,3,Independent House,2019,72.79
+1384,Mangaluru,Pandeshwar,3397,2,4,Independent House,2018,204.92
+1385,Tumakuru,Mandipet,1202,1,1,Apartment,2011,20.97
+1386,Hubballi,Keshwapur,4187,4,4,Villa,2003,148.17
+1387,Shivamogga,Kuvempu Nagar,1240,4,4,Independent House,2006,36.55
+1388,Bengaluru,Jayanagar,3308,3,3,Independent House,2009,361.02
+1389,Mangaluru,Derebail,1275,4,1,Apartment,2016,47.38
+1390,Shivamogga,Shivaji Circle,1255,2,1,Apartment,2001,32.46
+1391,Mangaluru,Kadri,1244,1,1,Apartment,2017,57.98
+1392,Mysuru,Jayalakshmipuram,2141,4,1,Apartment,2003,79.41
+1393,Mangaluru,Balmatta,793,2,2,Apartment,2010,43.66
+1394,Bengaluru,Indiranagar,1335,3,3,Apartment,2009,146.32
+1395,Belagavi,Nehru Nagar,3019,2,3,Independent House,2010,82.77
+1396,Bengaluru,Bannerghatta Road,3670,4,5,Villa,2015,349.3
+1397,Tumakuru,Vasavi Nagar,1301,3,2,Independent House,2014,28.34
+1398,Bengaluru,Marathahalli,1243,2,3,Independent House,2007,90.07
+1399,Tumakuru,B H Road,3139,4,4,Independent House,2017,105.18
+1400,Mangaluru,Pandeshwar,1591,4,3,Independent House,2017,105.55
+1401,Shivamogga,Nehru Nagar,1950,1,1,Row House,2010,47.14
+1402,Belagavi,Shastri Nagar,1159,2,2,Apartment,2011,24.98
+1403,Tumakuru,Kyathasandra,3300,4,2,Independent House,2022,79.09
+1404,Hubballi,Keshwapur,969,4,2,Apartment,2000,21.04
+1405,Bengaluru,Whitefield,3432,3,2,Independent House,2014,290.39
+1406,Mysuru,Nazarbad,865,2,1,Row House,2006,38.19
+1407,Shivamogga,Nehru Nagar,692,1,1,Studio,2012,11.24
+1408,Belagavi,Nehru Nagar,2234,4,3,Independent House,2011,66.34
+1409,Bengaluru,Bannerghatta Road,435,1,1,Studio,2014,22.26
+1410,Tumakuru,Kyathasandra,1378,2,2,Apartment,2015,24.65
+1411,Davanagere,Hadadi Road,1603,4,2,Independent House,2003,43.8
+1412,Bengaluru,Bannerghatta Road,3345,2,3,Independent House,2022,270.58
+1413,Tumakuru,B H Road,991,2,2,Row House,2001,23.32
+1414,Mangaluru,Bejai,1974,2,1,Apartment,2002,74.5
+1415,Belagavi,Shastri Nagar,3801,5,3,Villa,2013,134.65
+1416,Bengaluru,Bannerghatta Road,3453,2,2,Independent House,2014,224.75
+1417,Hubballi,Gokul Road,1569,1,1,Apartment,2017,48.11
+1418,Hubballi,Keshwapur,3280,5,4,Villa,2013,131.18
+1419,Bengaluru,Electronic City,873,4,3,Apartment,2014,56.45
+1420,Mangaluru,Bondel,3232,2,2,Independent House,2016,150.5
+1421,Bengaluru,Whitefield,1522,2,4,Independent House,2015,134.39
+1422,Bengaluru,Jayanagar,552,1,1,Studio,2009,40.8
+1423,Mysuru,Dattagalli,1151,2,1,Row House,2015,42.24
+1424,Mangaluru,Kadri,2003,3,1,Apartment,2023,111.36
+1425,Mysuru,Nazarbad,2406,4,4,Apartment,2007,112.63
+1426,Tumakuru,SS Puram,467,1,1,Studio,2000,7.2
+1427,Bengaluru,Electronic City,2495,2,2,Apartment,2013,132.96
+1428,Bengaluru,Electronic City,2272,2,4,Independent House,2014,157.98
+1429,Mysuru,Hebbal,834,2,1,Apartment,2017,24.72
+1430,Tumakuru,Kyathasandra,1510,4,4,Row House,2008,29.4
+1431,Mysuru,Bogadi,2314,1,1,Row House,2004,59.36
+1432,Bengaluru,Koramangala,1889,1,1,Apartment,2004,176.49
+1433,Bengaluru,Marathahalli,2348,4,4,Independent House,2021,192.31
+1434,Bengaluru,Jayanagar,489,1,1,Studio,2011,35.6
+1435,Hubballi,Gokul Road,3446,5,5,Villa,2010,192.66
+1436,Shivamogga,Kuvempu Nagar,474,1,1,Studio,2020,9.84
+1437,Mangaluru,Bejai,624,1,1,Studio,2019,23.08
+1438,Shivamogga,Vinoba Nagar,2254,4,3,Villa,2004,72.26
+1439,Bengaluru,Whitefield,719,1,1,Apartment,2001,39.5
+1440,Bengaluru,Bannerghatta Road,4885,4,3,Villa,2010,423.92
+1441,Bengaluru,Bannerghatta Road,1610,2,1,Apartment,2004,81.23
+1442,Mangaluru,Pandeshwar,1522,4,2,Apartment,2005,79.77
+1443,Hubballi,Gokul Road,456,1,1,Studio,2023,11.78
+1444,Mangaluru,Bondel,2903,4,3,Villa,2015,164.36
+1445,Tumakuru,SS Puram,1701,4,2,Independent House,2002,41.18
+1446,Bengaluru,Sarjapur Road,2292,4,5,Villa,2003,232.0
+1447,Bengaluru,Koramangala,958,1,1,Apartment,2019,98.47
+1448,Belagavi,Tilakwadi,1504,2,2,Apartment,2020,38.16
+1449,Bengaluru,Whitefield,3451,2,3,Independent House,2016,303.68
+1450,Tumakuru,Mandipet,1735,4,1,Apartment,2004,36.8
+1451,Shivamogga,Kuvempu Nagar,782,1,1,Apartment,2022,21.2
+1452,Bengaluru,Electronic City,1239,2,2,Independent House,2022,92.73
+1453,Hubballi,Tarihal,2134,1,1,Apartment,2004,36.0
+1454,Hubballi,Navanagar,1828,1,1,Apartment,2010,45.74
+1455,Belagavi,Nehru Nagar,2692,3,5,Villa,2020,110.33
+1456,Belagavi,Tilakwadi,678,2,2,Apartment,2006,17.06
+1457,Davanagere,Kondajji Layout,520,1,1,Studio,2010,6.42
+1458,Bengaluru,Sarjapur Road,3901,4,5,Villa,2012,384.8
+1459,Shivamogga,Nehru Nagar,1467,3,2,Row House,2019,36.43
+1460,Mysuru,Vijayanagar,652,2,1,Apartment,2020,22.81
+1461,Bengaluru,Yelahanka,1994,3,3,Independent House,2023,150.37
+1462,Davanagere,Venkatesh Layout,714,3,2,Apartment,2017,12.45
+1463,Mysuru,Vijayanagar,1581,2,1,Apartment,2014,51.02
+1464,Bengaluru,Whitefield,4476,5,5,Villa,2015,493.93
+1465,Hubballi,Keshwapur,2439,3,4,Independent House,2011,64.88
+1466,Mysuru,Dattagalli,2035,3,2,Apartment,2012,65.46
+1467,Bengaluru,Bannerghatta Road,602,1,1,Studio,2016,27.41
+1468,Davanagere,SS Layout,2863,4,4,Villa,2000,71.99
+1469,Mysuru,Hebbal,612,1,1,Apartment,2022,19.18
+1470,Belagavi,Vadgaon,1006,4,1,Row House,2022,23.95
+1471,Bengaluru,HSR Layout,1676,4,2,Independent House,2022,197.58
+1472,Belagavi,Nehru Nagar,3986,3,4,Villa,2013,145.4
+1473,Bengaluru,Marathahalli,2017,4,3,Row House,2001,153.28
+1474,Davanagere,MCC B Block,2460,3,5,Villa,2009,63.19
+1475,Bengaluru,Electronic City,1843,1,1,Apartment,2009,90.18
+1476,Bengaluru,Indiranagar,1941,1,1,Row House,2019,238.74
+1477,Bengaluru,Jayanagar,1324,3,4,Independent House,2017,151.34
+1478,Mangaluru,Bondel,1687,4,4,Apartment,2022,78.57
+1479,Shivamogga,Shivaji Circle,1809,3,2,Apartment,2022,55.24
+1480,Mysuru,Nazarbad,1826,2,1,Row House,2016,87.78
+1481,Belagavi,Shastri Nagar,1764,1,1,Apartment,2022,43.83
+1482,Hubballi,Deshpande Nagar,2019,3,3,Apartment,2017,82.14
+1483,Bengaluru,Bannerghatta Road,1286,1,1,Row House,2023,89.02
+1484,Belagavi,Vadgaon,1304,1,1,Apartment,2001,21.17
+1485,Bengaluru,Electronic City,1812,1,1,Row House,2020,111.72
+1486,Davanagere,Hadadi Road,1746,2,2,Apartment,2019,41.7
+1487,Davanagere,Kondajji Layout,2553,2,4,Independent House,2016,52.5
+1488,Bengaluru,Whitefield,1302,4,3,Independent House,2007,104.16
+1489,Bengaluru,Indiranagar,1240,3,2,Apartment,2004,142.78
+1490,Hubballi,Vidyanagar,1220,1,1,Apartment,2021,37.41
+1491,Bengaluru,Koramangala,1728,2,2,Apartment,2006,177.34
+1492,Belagavi,Vadgaon,2017,2,2,Independent House,2012,41.86
+1493,Hubballi,Tarihal,2118,4,4,Independent House,2022,56.07
+1494,Belagavi,Tilakwadi,2111,1,1,Apartment,2021,57.35
+1495,Mangaluru,Balmatta,2658,2,3,Independent House,2009,162.61
+1496,Mangaluru,Pandeshwar,1114,3,3,Apartment,2014,56.03
+1497,Shivamogga,Jyothi Nagar,2520,4,2,Independent House,2021,70.3
+1498,Belagavi,Shastri Nagar,609,1,1,Apartment,2006,13.38
+1499,Bengaluru,Jayanagar,1482,2,2,Row House,2023,158.4
+1500,Mangaluru,Balmatta,2273,4,3,Apartment,2005,130.14
+1501,Mysuru,Bogadi,2306,4,1,Apartment,2007,59.79
+1502,Mangaluru,Kadri,1418,2,1,Apartment,2023,69.74
+1503,Belagavi,Nehru Nagar,3709,3,4,Villa,2002,123.46
+1504,Hubballi,Deshpande Nagar,1476,4,2,Independent House,2018,62.74
+1505,Shivamogga,Jyothi Nagar,2784,5,3,Villa,2013,91.65
+1506,Hubballi,Shivaji Nagar,1541,3,1,Apartment,2022,43.74
+1507,Shivamogga,Jyothi Nagar,2782,3,3,Independent House,2003,67.69
+1508,Bengaluru,Marathahalli,1447,1,1,Apartment,2023,89.27
+1509,Tumakuru,Kyathasandra,687,1,1,Studio,2008,9.24
+1510,Bengaluru,HSR Layout,2352,3,4,Villa,2005,313.71
+1511,Tumakuru,Mandipet,523,1,1,Studio,2014,8.88
+1512,Tumakuru,SS Puram,3577,4,5,Villa,2006,125.2
+1513,Mysuru,Vijayanagar,2402,3,2,Row House,2008,90.99
+1514,Belagavi,Shastri Nagar,1254,2,2,Independent House,2019,36.23
+1515,Belagavi,Shastri Nagar,3079,3,2,Independent House,2000,82.61
+1516,Shivamogga,Shivaji Circle,3385,4,2,Independent House,2010,116.4
+1517,Bengaluru,Sarjapur Road,2388,3,5,Villa,2014,227.68
+1518,Mangaluru,Bondel,1259,4,3,Independent House,2023,67.13
+1519,Davanagere,MCC B Block,1833,3,2,Independent House,2006,39.95
+1520,Hubballi,Navanagar,1208,4,2,Apartment,2019,36.62
+1521,Hubballi,Keshwapur,2036,2,1,Apartment,2012,46.55
+1522,Bengaluru,Electronic City,2194,2,4,Independent House,2009,153.77
+1523,Shivamogga,Sagar Road,3020,2,3,Independent House,2004,60.62
+1524,Mysuru,Jayalakshmipuram,2114,2,2,Row House,2007,82.09
+1525,Shivamogga,Nehru Nagar,1009,3,2,Apartment,2020,25.73
+1526,Shivamogga,Vinoba Nagar,822,1,1,Apartment,2011,18.58
+1527,Tumakuru,Mandipet,961,3,1,Apartment,2007,18.37
+1528,Shivamogga,Sagar Road,2051,3,1,Apartment,2022,40.06
+1529,Tumakuru,SS Puram,672,4,2,Apartment,2020,16.52
+1530,Mysuru,Vijayanagar,948,4,2,Apartment,2023,36.01
+1531,Belagavi,Tilakwadi,1028,1,1,Row House,2021,29.7
+1532,Belagavi,Vadgaon,2569,3,2,Independent House,2003,53.83
+1533,Mangaluru,Bondel,1540,1,1,Apartment,2014,56.24
+1534,Davanagere,PJ Extension,2913,3,2,Independent House,2020,68.89
+1535,Bengaluru,Marathahalli,1554,1,1,Row House,2010,108.27
+1536,Belagavi,Tilakwadi,2413,3,3,Apartment,2005,60.55
+1537,Bengaluru,Indiranagar,1294,4,4,Apartment,2013,173.85
+1538,Tumakuru,Tiptur Road,1433,2,1,Apartment,2013,23.92
+1539,Davanagere,PJ Extension,3044,4,3,Independent House,2018,78.35
+1540,Tumakuru,Mandipet,1059,4,1,Apartment,2016,24.39
+1541,Bengaluru,HSR Layout,1590,2,2,Independent House,2015,158.17
+1542,Bengaluru,HSR Layout,3824,3,5,Villa,2010,528.02
+1543,Mysuru,Bogadi,600,2,1,Apartment,2008,16.37
+1544,Mangaluru,Kuloor,3106,3,2,Independent House,2007,117.27
+1545,Davanagere,Venkatesh Layout,2652,4,4,Independent House,2004,50.39
+1546,Belagavi,Vadgaon,2175,3,1,Apartment,2015,40.85
+1547,Mangaluru,Balmatta,2014,1,1,Apartment,2000,95.45
+1548,Mysuru,Nazarbad,1139,3,2,Apartment,2000,51.45
+1549,Tumakuru,Kyathasandra,2102,4,3,Row House,2004,39.61
+1550,Mangaluru,Kadri,4377,4,3,Villa,2006,308.08
+1551,Davanagere,SS Layout,1575,4,3,Apartment,2004,27.55
+1552,Hubballi,Keshwapur,1865,4,2,Apartment,2011,46.38
+1553,Bengaluru,Yelahanka,2195,2,1,Apartment,2016,120.29
+1554,Mysuru,Bogadi,510,1,1,Studio,2014,11.57
+1555,Bengaluru,Sarjapur Road,3410,5,3,Villa,2007,345.66
+1556,Mysuru,Kuvempunagar,1010,3,2,Apartment,2018,44.92
+1557,Bengaluru,HSR Layout,3430,3,4,Independent House,2012,390.47
+1558,Davanagere,Hadadi Road,1887,4,2,Apartment,2021,47.41
+1559,Bengaluru,Sarjapur Road,2361,4,2,Apartment,2015,160.21
+1560,Shivamogga,Nehru Nagar,925,3,1,Row House,2002,19.69
+1561,Shivamogga,Sagar Road,1764,2,3,Independent House,2013,38.96
+1562,Bengaluru,HSR Layout,2049,2,2,Apartment,2001,164.95
+1563,Shivamogga,Nehru Nagar,3192,4,2,Independent House,2006,85.65
+1564,Mysuru,Hebbal,1431,3,2,Apartment,2015,46.71
+1565,Shivamogga,Vinoba Nagar,3153,4,2,Independent House,2000,79.93
+1566,Tumakuru,SS Puram,1508,3,2,Row House,2017,38.07
+1567,Davanagere,Hadadi Road,2031,3,1,Apartment,2006,43.83
+1568,Shivamogga,Vinoba Nagar,2939,3,2,Independent House,2022,84.43
+1569,Shivamogga,Sagar Road,1765,1,1,Row House,2016,33.37
+1570,Hubballi,Vidyanagar,1080,3,3,Apartment,2002,33.05
+1571,Tumakuru,Vasavi Nagar,1043,1,1,Apartment,2004,15.97
+1572,Hubballi,Navanagar,2436,4,3,Independent House,2013,81.84
+1573,Tumakuru,Mandipet,1663,4,2,Independent House,2007,38.14
+1574,Belagavi,Nehru Nagar,3380,4,2,Independent House,2005,93.69
+1575,Bengaluru,Jayanagar,2559,5,4,Villa,2021,398.56
+1576,Bengaluru,Marathahalli,1431,4,2,Apartment,2022,101.99
+1577,Mysuru,Bogadi,2217,4,3,Row House,2018,80.97
+1578,Bengaluru,Jayanagar,1405,4,2,Apartment,2006,134.39
+1579,Mangaluru,Kuloor,2427,3,3,Apartment,2014,84.44
+1580,Davanagere,Venkatesh Layout,420,1,1,Studio,2004,5.23
+1581,Mangaluru,Bondel,694,1,1,Studio,2004,18.91
+1582,Tumakuru,Kyathasandra,1593,1,1,Apartment,2009,24.68
+1583,Hubballi,Gokul Road,1364,4,2,Independent House,2003,49.54
+1584,Mysuru,Saraswathipuram,2047,4,4,Independent House,2014,118.63
+1585,Tumakuru,SS Puram,1463,3,1,Apartment,2010,34.28
+1586,Tumakuru,Tiptur Road,3939,5,4,Villa,2017,102.42
+1587,Mangaluru,Bondel,1865,4,3,Independent House,2003,86.04
+1588,Bengaluru,Marathahalli,645,1,1,Studio,2018,34.04
+1589,Bengaluru,Marathahalli,2421,1,1,Apartment,2002,144.49
+1590,Bengaluru,Electronic City,1789,3,1,Apartment,2003,97.92
+1591,Mangaluru,Balmatta,617,1,1,Studio,2023,30.22
+1592,Davanagere,MCC B Block,1695,1,1,Apartment,2014,29.98
+1593,Bengaluru,Electronic City,2519,3,3,Independent House,2014,182.17
+1594,Belagavi,Camp Area,1705,3,4,Independent House,2018,64.79
+1595,Belagavi,Angol,671,1,1,Row House,2016,13.96
+1596,Mysuru,Dattagalli,3293,3,3,Independent House,2007,128.83
+1597,Hubballi,Gokul Road,1773,4,3,Independent House,2016,77.03
+1598,Hubballi,Shivaji Nagar,451,1,1,Studio,2007,9.93
+1599,Hubballi,Tarihal,2237,3,3,Independent House,2018,53.67
+1600,Bengaluru,Whitefield,1818,1,1,Apartment,2012,110.36
+1601,Belagavi,Camp Area,1533,3,3,Independent House,2015,60.44
+1602,Bengaluru,Bannerghatta Road,1762,2,1,Apartment,2015,105.88
+1603,Belagavi,Shastri Nagar,1923,4,3,Apartment,2022,55.08
+1604,Mangaluru,Kuloor,1933,4,4,Independent House,2018,92.78
+1605,Shivamogga,Vinoba Nagar,1947,3,4,Independent House,2004,56.3
+1606,Belagavi,Camp Area,2578,3,4,Independent House,2010,99.95
+1607,Hubballi,Tarihal,1666,4,4,Independent House,2014,41.77
+1608,Hubballi,Navanagar,1832,3,1,Apartment,2013,51.32
+1609,Belagavi,Tilakwadi,984,4,4,Apartment,2006,26.78
+1610,Mysuru,Hebbal,1912,3,4,Independent House,2012,68.21
+1611,Belagavi,Angol,3752,3,5,Villa,2007,104.65
+1612,Davanagere,PJ Extension,3387,4,2,Independent House,2014,85.8
+1613,Mangaluru,Kankanady,2492,4,4,Independent House,2000,114.89
+1614,Bengaluru,Yelahanka,638,3,1,Row House,2004,35.96
+1615,Shivamogga,Shivaji Circle,2407,4,4,Apartment,2012,69.55
+1616,Davanagere,Kondajji Layout,1435,3,3,Independent House,2022,27.69
+1617,Belagavi,Vadgaon,791,2,1,Apartment,2002,13.63
+1618,Bengaluru,Marathahalli,651,1,1,Studio,2007,31.36
+1619,Belagavi,Vadgaon,1421,1,1,Apartment,2006,24.97
+1620,Bengaluru,Electronic City,1498,3,3,Independent House,2020,111.46
+1621,Mangaluru,Bejai,666,4,1,Apartment,2008,32.21
+1622,Bengaluru,Marathahalli,2549,3,3,Independent House,2013,211.05
+1623,Hubballi,Gokul Road,1657,2,2,Apartment,2014,50.47
+1624,Tumakuru,SS Puram,3227,4,4,Independent House,2011,96.72
+1625,Belagavi,Angol,1471,2,1,Apartment,2002,27.39
+1626,Bengaluru,Whitefield,1104,1,1,Row House,2013,81.08
+1627,Mangaluru,Pandeshwar,968,4,1,Apartment,2020,57.63
+1628,Davanagere,SS Layout,1054,1,1,Row House,2023,21.38
+1629,Hubballi,Keshwapur,1653,2,2,Independent House,2016,46.4
+1630,Bengaluru,Electronic City,2048,2,2,Row House,2005,125.63
+1631,Davanagere,MCC B Block,996,1,1,Row House,2006,17.46
+1632,Bengaluru,Marathahalli,1404,3,1,Row House,2018,100.49
+1633,Belagavi,Vadgaon,1721,3,3,Independent House,2016,41.07
+1634,Davanagere,Kondajji Layout,656,4,4,Row House,2022,14.16
+1635,Bengaluru,Indiranagar,1032,2,2,Apartment,2009,112.28
+1636,Tumakuru,SS Puram,1224,1,1,Apartment,2000,24.5
+1637,Mysuru,Nazarbad,665,4,4,Apartment,2016,35.95
+1638,Bengaluru,Marathahalli,1766,2,2,Apartment,2017,120.47
+1639,Davanagere,Hadadi Road,2997,3,4,Independent House,2017,91.87
+1640,Mangaluru,Pandeshwar,1891,3,2,Row House,2002,106.86
+1641,Bengaluru,Jayanagar,1502,2,3,Independent House,2020,159.58
+1642,Hubballi,Gokul Road,2231,3,1,Apartment,2009,73.81
+1643,Belagavi,Nehru Nagar,3456,2,3,Independent House,2007,90.25
+1644,Davanagere,SS Layout,617,1,1,Studio,2006,7.9
+1645,Hubballi,Navanagar,2374,1,1,Apartment,2015,60.82
+1646,Davanagere,PJ Extension,2794,4,4,Independent House,2006,73.28
+1647,Mangaluru,Kuloor,3061,4,3,Independent House,2017,147.31
+1648,Bengaluru,Koramangala,844,2,1,Apartment,2006,82.56
+1649,Davanagere,Hadadi Road,2434,3,1,Row House,2005,55.17
+1650,Mysuru,Bogadi,2716,4,4,Independent House,2015,94.73
+1651,Davanagere,Hadadi Road,2291,1,1,Apartment,2017,46.48
+1652,Bengaluru,Koramangala,2288,2,2,Independent House,2001,229.85
+1653,Shivamogga,Shivaji Circle,2330,4,4,Independent House,2015,84.85
+1654,Mysuru,Saraswathipuram,1735,3,3,Independent House,2003,86.28
+1655,Tumakuru,Tiptur Road,2252,4,3,Apartment,2015,43.26
+1656,Shivamogga,Vinoba Nagar,3217,4,4,Independent House,2007,93.43
+1657,Tumakuru,Vasavi Nagar,1544,4,1,Apartment,2003,27.55
+1658,Mysuru,Jayalakshmipuram,3614,5,3,Villa,2022,233.44
+1659,Mysuru,Jayalakshmipuram,1186,3,1,Apartment,2001,41.8
+1660,Belagavi,Tilakwadi,476,1,1,Studio,2012,9.34
+1661,Bengaluru,Indiranagar,2698,4,4,Independent House,2008,407.28
+1662,Shivamogga,Jyothi Nagar,2584,3,4,Villa,2023,83.23
+1663,Davanagere,PJ Extension,3148,4,2,Independent House,2010,75.61
+1664,Bengaluru,Jayanagar,560,1,1,Studio,2006,40.79
+1665,Mangaluru,Kuloor,2675,3,2,Independent House,2009,117.47
+1666,Bengaluru,Indiranagar,1143,1,1,Apartment,2023,131.79
+1667,Tumakuru,SS Puram,1309,4,4,Apartment,2008,29.22
+1668,Bengaluru,Yelahanka,3344,3,2,Independent House,2016,220.52
+1669,Bengaluru,Koramangala,1436,4,4,Apartment,2009,146.92
+1670,Bengaluru,Koramangala,1198,2,2,Apartment,2003,119.11
+1671,Mangaluru,Kankanady,3049,5,4,Villa,2013,191.5
+1672,Tumakuru,B H Road,1328,2,4,Independent House,2021,41.28
+1673,Tumakuru,B H Road,1289,3,4,Independent House,2014,39.35
+1674,Hubballi,Shivaji Nagar,539,1,1,Studio,2019,11.98
+1675,Hubballi,Deshpande Nagar,2107,4,2,Independent House,2008,90.86
+1676,Davanagere,Kondajji Layout,2452,3,3,Independent House,2021,51.37
+1677,Mangaluru,Kuloor,2483,4,1,Row House,2014,99.06
+1678,Bengaluru,Electronic City,489,1,1,Studio,2019,23.65
+1679,Mangaluru,Bondel,2185,2,4,Independent House,2000,89.66
+1680,Belagavi,Tilakwadi,661,3,1,Row House,2018,21.07
+1681,Mangaluru,Pandeshwar,4704,3,5,Villa,2017,401.3
+1682,Belagavi,Angol,2461,2,2,Apartment,2022,49.28
+1683,Bengaluru,Bannerghatta Road,1279,1,1,Row House,2014,74.26
+1684,Belagavi,Nehru Nagar,2346,1,1,Row House,2004,54.12
+1685,Bengaluru,Electronic City,1316,3,1,Row House,2007,74.45
+1686,Belagavi,Tilakwadi,1927,2,4,Independent House,2019,62.16
+1687,Tumakuru,Kyathasandra,2302,3,2,Apartment,2013,42.07
+1688,Davanagere,Hadadi Road,2132,3,3,Independent House,2003,56.77
+1689,Bengaluru,HSR Layout,1762,2,4,Independent House,2023,201.56
+1690,Tumakuru,Tiptur Road,2281,4,1,Apartment,2008,41.42
+1691,Mysuru,Kuvempunagar,948,2,2,Apartment,2003,33.8
+1692,Hubballi,Keshwapur,955,3,2,Apartment,2006,20.26
+1693,Shivamogga,Shivaji Circle,1543,1,1,Apartment,2010,41.56
+1694,Hubballi,Navanagar,3442,2,2,Independent House,2020,111.23
+1695,Bengaluru,Whitefield,2497,3,4,Villa,2019,295.48
+1696,Mangaluru,Pandeshwar,633,1,1,Row House,2001,29.44
+1697,Mysuru,Hebbal,2228,3,1,Row House,2017,80.57
+1698,Davanagere,MCC B Block,1593,2,2,Row House,2005,30.31
+1699,Mysuru,Kuvempunagar,1338,2,2,Apartment,2011,53.73
+1700,Shivamogga,Shivaji Circle,1778,3,1,Row House,2002,50.85
+1701,Davanagere,SS Layout,2108,1,1,Apartment,2020,33.98
+1702,Mangaluru,Bejai,2145,4,2,Independent House,2011,108.42
+1703,Mangaluru,Pandeshwar,1895,1,1,Apartment,2003,83.05
+1704,Shivamogga,Kuvempu Nagar,2281,1,1,Apartment,2003,49.54
+1705,Bengaluru,Electronic City,912,2,1,Apartment,2015,53.33
+1706,Bengaluru,Yelahanka,1859,4,4,Row House,2018,128.73
+1707,Bengaluru,Whitefield,664,3,1,Apartment,2016,45.91
+1708,Mysuru,Kuvempunagar,1344,4,4,Independent House,2018,73.38
+1709,Bengaluru,Yelahanka,1744,4,3,Apartment,2004,98.44
+1710,Mangaluru,Balmatta,3024,4,4,Independent House,2002,206.25
+1711,Bengaluru,Jayanagar,1860,4,2,Apartment,2005,182.9
+1712,Bengaluru,Bannerghatta Road,2408,3,3,Independent House,2017,180.98
+1713,Mangaluru,Kadri,1828,4,3,Apartment,2010,95.21
+1714,Shivamogga,Nehru Nagar,1270,2,1,Apartment,2002,26.19
+1715,Hubballi,Shivaji Nagar,3014,4,3,Independent House,2020,104.01
+1716,Tumakuru,B H Road,2700,4,2,Independent House,2021,84.04
+1717,Belagavi,Nehru Nagar,1204,2,2,Independent House,2007,31.35
+1718,Mangaluru,Kadri,2423,3,1,Apartment,2009,123.84
+1719,Bengaluru,Bannerghatta Road,2154,4,3,Independent House,2020,181.77
+1720,Bengaluru,Indiranagar,1573,2,2,Independent House,2013,195.24
+1721,Belagavi,Nehru Nagar,1771,2,1,Apartment,2016,42.29
+1722,Tumakuru,Vasavi Nagar,1982,3,3,Independent House,2005,44.83
+1723,Mysuru,Nazarbad,2047,4,3,Apartment,2017,110.6
+1724,Mangaluru,Balmatta,3214,4,4,Independent House,2007,196.13
+1725,Bengaluru,Jayanagar,545,1,1,Studio,2002,35.4
+1726,Mangaluru,Pandeshwar,937,4,2,Apartment,2018,49.4
+1727,Davanagere,PJ Extension,3114,2,2,Independent House,2019,77.06
+1728,Hubballi,Navanagar,3235,4,2,Independent House,2017,102.09
+1729,Mysuru,Nazarbad,2076,1,1,Apartment,2006,85.68
+1730,Davanagere,MCC B Block,553,1,1,Studio,2008,8.32
+1731,Belagavi,Shastri Nagar,2406,1,1,Apartment,2023,53.2
+1732,Shivamogga,Jyothi Nagar,1805,3,2,Independent House,2021,50.17
+1733,Mysuru,Jayalakshmipuram,2664,4,4,Villa,2017,165.06
+1734,Davanagere,Kondajji Layout,2274,4,2,Apartment,2012,35.44
+1735,Mysuru,Dattagalli,2255,3,2,Independent House,2013,81.85
+1736,Davanagere,MCC B Block,1324,3,2,Apartment,2009,24.35
+1737,Hubballi,Navanagar,4827,5,3,Villa,2020,208.21
+1738,Hubballi,Keshwapur,603,1,1,Studio,2021,11.26
+1739,Bengaluru,Whitefield,1635,4,3,Row House,2001,116.54
+1740,Bengaluru,Whitefield,1410,2,2,Apartment,2014,95.45
+1741,Mysuru,Vijayanagar,2019,1,1,Apartment,2008,67.04
+1742,Bengaluru,Yelahanka,2199,1,1,Apartment,2008,100.15
+1743,Bengaluru,HSR Layout,989,1,1,Apartment,2007,80.31
+1744,Tumakuru,Tiptur Road,2746,4,4,Villa,2009,73.12
+1745,Mysuru,Vijayanagar,1203,1,1,Row House,2008,45.05
+1746,Bengaluru,Whitefield,3058,2,4,Independent House,2023,262.07
+1747,Belagavi,Vadgaon,1822,1,1,Apartment,2015,31.04
+1748,Davanagere,Hadadi Road,3028,4,5,Villa,2015,106.53
+1749,Davanagere,Venkatesh Layout,1609,3,3,Independent House,2009,33.32
+1750,Mysuru,Dattagalli,1893,2,1,Apartment,2020,66.22
+1751,Tumakuru,SS Puram,3357,3,3,Independent House,2022,97.55
+1752,Davanagere,Hadadi Road,2214,4,4,Apartment,2018,60.5
+1753,Bengaluru,Sarjapur Road,2373,2,1,Apartment,2004,148.87
+1754,Tumakuru,Tiptur Road,1975,1,1,Apartment,2005,29.82
+1755,Mangaluru,Kankanady,1588,2,1,Apartment,2010,67.45
+1756,Belagavi,Mahantesh Nagar,720,2,1,Apartment,2008,20.25
+1757,Mangaluru,Kuloor,4193,5,4,Villa,2004,208.6
+1758,Bengaluru,HSR Layout,860,2,1,Apartment,2000,71.71
+1759,Tumakuru,SS Puram,1530,4,3,Independent House,2004,38.54
+1760,Bengaluru,Koramangala,2196,3,4,Independent House,2018,281.81
+1761,Tumakuru,Kyathasandra,2054,4,2,Independent House,2001,40.13
+1762,Mysuru,Vijayanagar,2413,1,1,Apartment,2014,73.96
+1763,Bengaluru,Yelahanka,1804,2,2,Independent House,2004,99.44
+1764,Tumakuru,Kyathasandra,2267,2,3,Independent House,2015,49.07
+1765,Mangaluru,Balmatta,663,1,1,Studio,2006,28.02
+1766,Bengaluru,HSR Layout,644,1,1,Studio,2004,41.77
+1767,Hubballi,Keshwapur,631,1,1,Studio,2015,12.53
+1768,Shivamogga,Jyothi Nagar,1452,2,2,Apartment,2009,26.69
+1769,Belagavi,Angol,1294,4,4,Independent House,2018,35.11
+1770,Bengaluru,HSR Layout,1917,4,4,Independent House,2013,219.06
+1771,Mangaluru,Derebail,1850,3,2,Row House,2008,65.14
+1772,Mangaluru,Balmatta,621,1,1,Apartment,2019,31.16
+1773,Mysuru,Kuvempunagar,3852,3,5,Villa,2018,221.18
+1774,Mangaluru,Bejai,3438,2,3,Independent House,2013,173.62
+1775,Mysuru,Kuvempunagar,1619,2,4,Independent House,2021,85.56
+1776,Bengaluru,Bannerghatta Road,1197,3,3,Apartment,2019,76.37
+1777,Belagavi,Mahantesh Nagar,547,1,1,Studio,2000,10.44
+1778,Bengaluru,Yelahanka,1201,3,1,Apartment,2002,58.41
+1779,Mangaluru,Pandeshwar,2433,2,2,Apartment,2018,129.83
+1780,Mangaluru,Bejai,2401,3,4,Villa,2014,159.65
+1781,Hubballi,Vidyanagar,1985,3,2,Apartment,2010,55.41
+1782,Belagavi,Angol,2976,3,4,Independent House,2004,65.55
+1783,Mysuru,Jayalakshmipuram,1445,3,3,Apartment,2017,61.68
+1784,Mysuru,Kuvempunagar,473,1,1,Studio,2010,15.16
+1785,Bengaluru,Whitefield,1304,3,1,Apartment,2023,98.34
+1786,Tumakuru,Tiptur Road,1296,1,1,Apartment,2002,19.0
+1787,Bengaluru,Marathahalli,1216,3,2,Apartment,2004,70.81
+1788,Bengaluru,Sarjapur Road,2525,4,3,Independent House,2009,208.53
+1789,Tumakuru,Mandipet,649,2,1,Row House,2004,13.27
+1790,Bengaluru,Koramangala,1034,3,2,Apartment,2010,102.94
+1791,Belagavi,Nehru Nagar,2493,1,1,Apartment,2019,55.56
+1792,Belagavi,Vadgaon,1683,2,2,Apartment,2003,30.61
+1793,Mysuru,Jayalakshmipuram,1965,2,4,Independent House,2016,83.34
+1794,Bengaluru,Yelahanka,2371,4,4,Villa,2016,200.81
+1795,Hubballi,Shivaji Nagar,1441,4,3,Independent House,2005,43.89
+1796,Bengaluru,Bannerghatta Road,795,2,2,Apartment,2002,44.36
+1797,Davanagere,Kondajji Layout,1718,2,2,Apartment,2010,24.81
+1798,Shivamogga,Shivaji Circle,1274,4,3,Apartment,2022,39.32
+1799,Bengaluru,HSR Layout,2431,1,1,Apartment,2001,176.08
+1800,Belagavi,Shastri Nagar,1035,4,2,Apartment,2002,24.24
+1801,Davanagere,PJ Extension,2131,3,2,Apartment,2009,45.39
+1802,Mangaluru,Kadri,2486,2,2,Apartment,2002,108.81
+1803,Davanagere,PJ Extension,4887,3,5,Villa,2003,138.9
+1804,Bengaluru,Bannerghatta Road,625,2,1,Apartment,2005,34.5
+1805,Hubballi,Deshpande Nagar,1378,4,2,Independent House,2001,52.63
+1806,Mangaluru,Balmatta,1064,3,1,Apartment,2006,51.72
+1807,Mangaluru,Kadri,1734,2,3,Independent House,2017,95.73
+1808,Mangaluru,Kankanady,2348,1,1,Apartment,2010,95.69
+1809,Mangaluru,Derebail,2557,3,3,Independent House,2009,97.12
+1810,Bengaluru,Koramangala,1380,4,2,Row House,2015,181.54
+1811,Mysuru,Kuvempunagar,552,1,1,Studio,2006,15.3
+1812,Hubballi,Vidyanagar,1543,4,4,Apartment,2008,45.47
+1813,Bengaluru,Jayanagar,1855,2,2,Independent House,2019,211.72
+1814,Tumakuru,Kyathasandra,553,1,1,Studio,2007,7.85
+1815,Tumakuru,Vasavi Nagar,1237,3,1,Apartment,2001,20.55
+1816,Bengaluru,Indiranagar,3101,4,3,Independent House,2020,470.31
+1817,Shivamogga,Vinoba Nagar,2512,3,3,Villa,2020,88.95
+1818,Mangaluru,Kuloor,2153,1,1,Apartment,2018,69.39
+1819,Shivamogga,Jyothi Nagar,702,3,1,Row House,2011,16.69
+1820,Tumakuru,Vasavi Nagar,1862,4,2,Apartment,2001,35.19
+1821,Mangaluru,Bejai,3492,4,5,Villa,2017,238.64
+1822,Davanagere,SS Layout,1655,2,4,Independent House,2022,35.87
+1823,Mangaluru,Kankanady,1015,1,1,Apartment,2000,35.52
+1824,Bengaluru,Sarjapur Road,1448,4,4,Apartment,2002,101.18
+1825,Tumakuru,B H Road,2292,2,2,Independent House,2014,59.09
+1826,Belagavi,Camp Area,1636,3,2,Independent House,2017,62.9
+1827,Tumakuru,B H Road,606,3,2,Row House,2017,16.73
+1828,Hubballi,Vidyanagar,1271,4,1,Apartment,2012,38.07
+1829,Shivamogga,Shivaji Circle,763,3,2,Apartment,2019,21.31
+1830,Hubballi,Shivaji Nagar,1276,2,4,Independent House,2017,41.31
+1831,Davanagere,Hadadi Road,2229,3,2,Independent House,2000,49.84
+1832,Mangaluru,Bondel,2690,2,2,Independent House,2012,110.91
+1833,Tumakuru,Tiptur Road,2814,4,2,Independent House,2015,60.54
+1834,Belagavi,Mahantesh Nagar,1084,4,2,Apartment,2019,31.61
+1835,Davanagere,Venkatesh Layout,1331,4,3,Independent House,2017,28.83
+1836,Davanagere,Venkatesh Layout,2026,3,2,Independent House,2013,43.42
+1837,Bengaluru,HSR Layout,872,3,1,Row House,2005,86.87
+1838,Hubballi,Gokul Road,1039,4,1,Apartment,2011,35.98
+1839,Mysuru,Kuvempunagar,2453,2,2,Independent House,2001,96.2
+1840,Belagavi,Mahantesh Nagar,1892,1,1,Row House,2008,53.04
+1841,Mangaluru,Bondel,1453,2,2,Apartment,2011,52.16
+1842,Mysuru,Saraswathipuram,2589,3,3,Villa,2004,152.69
+1843,Mangaluru,Pandeshwar,847,3,1,Apartment,2013,41.5
+1844,Bengaluru,Bannerghatta Road,2279,2,1,Apartment,2012,140.52
+1845,Belagavi,Mahantesh Nagar,2441,3,4,Independent House,2014,91.05
+1846,Mangaluru,Bejai,1904,3,1,Row House,2006,83.92
+1847,Hubballi,Navanagar,2079,4,1,Row House,2001,60.13
+1848,Mysuru,Kuvempunagar,3514,4,5,Villa,2013,222.0
+1849,Davanagere,SS Layout,1950,1,1,Apartment,2022,33.84
+1850,Bengaluru,Marathahalli,1532,2,2,Apartment,2011,97.11
+1851,Hubballi,Gokul Road,1144,3,3,Apartment,2013,38.33
+1852,Tumakuru,B H Road,2094,1,1,Apartment,2010,46.88
+1853,Bengaluru,Marathahalli,1226,3,2,Independent House,2020,95.48
+1854,Bengaluru,Sarjapur Road,1023,1,1,Apartment,2017,63.59
+1855,Mysuru,Dattagalli,1855,3,2,Apartment,2005,58.53
+1856,Tumakuru,SS Puram,2298,4,4,Apartment,2023,65.73
+1857,Mysuru,Nazarbad,3458,2,4,Independent House,2009,179.82
+1858,Bengaluru,Whitefield,3136,2,3,Independent House,2013,242.03
+1859,Bengaluru,Koramangala,1219,1,1,Apartment,2008,103.88
+1860,Mangaluru,Bejai,568,1,1,Studio,2014,20.41
+1861,Mangaluru,Pandeshwar,1303,2,2,Apartment,2019,65.36
+1862,Mysuru,Jayalakshmipuram,2439,2,2,Apartment,2016,85.94
+1863,Bengaluru,Yelahanka,1235,4,2,Row House,2019,84.86
+1864,Belagavi,Nehru Nagar,497,1,1,Studio,2023,10.78
+1865,Hubballi,Gokul Road,1820,4,3,Independent House,2007,66.98
+1866,Belagavi,Camp Area,4330,5,5,Villa,2016,201.11
+1867,Mysuru,Hebbal,1629,1,1,Apartment,2021,46.49
+1868,Tumakuru,Vasavi Nagar,940,3,3,Row House,2004,19.89
+1869,Davanagere,SS Layout,996,2,2,Apartment,2002,15.31
+1870,Bengaluru,Bannerghatta Road,1362,1,1,Row House,2002,71.58
+1871,Mangaluru,Derebail,2490,3,3,Apartment,2018,87.6
+1872,Bengaluru,Yelahanka,969,2,2,Apartment,2015,50.07
+1873,Mangaluru,Balmatta,1787,3,1,Apartment,2000,82.78
+1874,Bengaluru,Yelahanka,565,1,1,Studio,2020,24.72
+1875,Hubballi,Vidyanagar,1630,3,3,Independent House,2016,61.59
+1876,Davanagere,Kondajji Layout,945,1,1,Apartment,2000,12.23
+1877,Hubballi,Vidyanagar,1541,1,1,Apartment,2005,40.59
+1878,Hubballi,Gokul Road,1694,4,2,Independent House,2015,66.33
+1879,Mysuru,Vijayanagar,2845,2,3,Independent House,2010,117.87
+1880,Hubballi,Navanagar,2184,2,4,Independent House,2021,74.64
+1881,Mysuru,Saraswathipuram,1652,4,4,Independent House,2015,84.92
+1882,Tumakuru,Tiptur Road,1310,2,4,Independent House,2005,25.5
+1883,Hubballi,Navanagar,2375,4,2,Independent House,2008,75.54
+1884,Tumakuru,Mandipet,2789,3,3,Independent House,2004,63.37
+1885,Bengaluru,Whitefield,1343,3,1,Apartment,2001,82.56
+1886,Mangaluru,Kankanady,700,2,1,Row House,2001,29.19
+1887,Davanagere,PJ Extension,2190,2,3,Independent House,2016,54.56
+1888,Bengaluru,Marathahalli,2831,2,3,Independent House,2005,203.6
+1889,Belagavi,Camp Area,1768,2,4,Independent House,2003,61.13
+1890,Mangaluru,Kankanady,1559,3,4,Independent House,2022,87.48
+1891,Mangaluru,Kuloor,2797,4,4,Independent House,2014,121.46
+1892,Bengaluru,Sarjapur Road,2116,2,1,Apartment,2017,134.27
+1893,Bengaluru,Yelahanka,3612,3,5,Villa,2021,323.03
+1894,Bengaluru,Bannerghatta Road,2028,3,3,Row House,2000,132.14
+1895,Hubballi,Vidyanagar,1572,3,3,Row House,2018,53.4
+1896,Mangaluru,Bejai,2161,3,3,Apartment,2018,107.31
+1897,Davanagere,PJ Extension,2315,3,1,Row House,2007,50.0
+1898,Mysuru,Kuvempunagar,2060,2,2,Apartment,2021,82.79
+1899,Bengaluru,Koramangala,1871,1,1,Apartment,2006,172.63
+1900,Bengaluru,Indiranagar,3458,4,2,Independent House,2013,491.68
+1901,Mysuru,Jayalakshmipuram,2390,5,5,Villa,2018,143.04
+1902,Bengaluru,Koramangala,2074,4,4,Apartment,2017,253.76
+1903,Tumakuru,Kyathasandra,1322,1,1,Apartment,2016,21.27
+1904,Mangaluru,Bejai,896,2,1,Apartment,2013,37.71
+1905,Bengaluru,Jayanagar,647,1,1,Studio,2007,47.8
+1906,Belagavi,Vadgaon,3792,3,3,Villa,2003,100.57
+1907,Mysuru,Nazarbad,411,1,1,Studio,2005,15.32
+1908,Mysuru,Nazarbad,3796,4,3,Villa,2008,242.43
+1909,Mangaluru,Kankanady,645,1,1,Studio,2015,22.78
+1910,Hubballi,Deshpande Nagar,3159,4,4,Villa,2001,152.82
+1911,Tumakuru,B H Road,1171,2,2,Apartment,2013,26.87
+1912,Mangaluru,Bejai,4295,5,3,Villa,2012,304.46
+1913,Shivamogga,Jyothi Nagar,1866,3,3,Independent House,2009,41.7
+1914,Bengaluru,Marathahalli,492,1,1,Studio,2021,28.12
+1915,Tumakuru,Mandipet,2087,2,2,Apartment,2020,41.62
+1916,Mangaluru,Pandeshwar,4835,4,4,Villa,2017,427.26
+1917,Belagavi,Vadgaon,1175,1,1,Apartment,2022,20.92
+1918,Belagavi,Angol,2465,3,3,Apartment,2017,54.8
+1919,Mysuru,Vijayanagar,982,4,1,Apartment,2008,34.73
+1920,Bengaluru,Jayanagar,1949,3,3,Apartment,2001,182.49
+1921,Mysuru,Bogadi,1276,4,4,Independent House,2021,50.9
+1922,Mangaluru,Kankanady,2250,2,1,Apartment,2020,91.84
+1923,Bengaluru,Whitefield,2497,4,3,Apartment,2013,196.41
+1924,Bengaluru,HSR Layout,2159,4,2,Independent House,2001,201.42
+1925,Mysuru,Saraswathipuram,1006,2,2,Apartment,2016,45.97
+1926,Bengaluru,Bannerghatta Road,1255,3,1,Row House,2018,85.83
+1927,Bengaluru,Jayanagar,1509,1,1,Apartment,2016,131.16
+1928,Mangaluru,Bejai,1299,4,2,Apartment,2002,59.07
+1929,Mysuru,Bogadi,1859,2,4,Independent House,2016,58.32
+1930,Bengaluru,Whitefield,1229,2,4,Independent House,2020,99.59
+1931,Bengaluru,Indiranagar,3499,3,4,Independent House,2007,490.61
+1932,Davanagere,SS Layout,2925,3,3,Independent House,2010,57.59
+1933,Bengaluru,HSR Layout,2108,3,2,Apartment,2018,205.09
+1934,Mangaluru,Balmatta,1309,2,2,Independent House,2008,75.05
+1935,Bengaluru,Jayanagar,3078,5,4,Villa,2022,527.89
+1936,Bengaluru,Jayanagar,3131,4,4,Independent House,2001,350.48
+1937,Shivamogga,Kuvempu Nagar,823,1,1,Row House,2023,22.2
+1938,Tumakuru,Mandipet,518,1,1,Studio,2014,8.22
+1939,Shivamogga,Sagar Road,3245,4,3,Independent House,2010,77.24
+1940,Belagavi,Mahantesh Nagar,591,1,1,Studio,2012,12.97
+1941,Tumakuru,Tiptur Road,2088,2,2,Apartment,2013,36.87
+1942,Bengaluru,Whitefield,672,1,1,Studio,2004,32.6
+1943,Mysuru,Jayalakshmipuram,704,3,2,Apartment,2018,28.28
+1944,Mysuru,Bogadi,2238,3,4,Independent House,2013,77.88
+1945,Bengaluru,Jayanagar,1761,1,1,Apartment,2021,160.9
+1946,Hubballi,Navanagar,1088,1,1,Apartment,2006,23.16
+1947,Belagavi,Nehru Nagar,1889,4,2,Apartment,2014,47.21
+1948,Mysuru,Hebbal,2292,2,1,Apartment,2008,66.21
+1949,Tumakuru,B H Road,1971,1,1,Row House,2006,48.76
+1950,Belagavi,Mahantesh Nagar,2281,4,4,Villa,2002,94.8
+1951,Bengaluru,Yelahanka,2645,2,4,Independent House,2013,160.88
+1952,Belagavi,Nehru Nagar,2248,5,3,Villa,2012,84.04
+1953,Bengaluru,Whitefield,2495,3,2,Independent House,2021,226.68
+1954,Shivamogga,Shivaji Circle,2311,2,1,Apartment,2022,62.47
+1955,Mysuru,Dattagalli,664,1,1,Studio,2017,18.3
+1956,Tumakuru,SS Puram,675,3,2,Apartment,2020,17.28
+1957,Belagavi,Tilakwadi,3105,4,4,Independent House,2010,100.1
+1958,Hubballi,Deshpande Nagar,1423,3,3,Independent House,2006,62.05
+1959,Bengaluru,Yelahanka,3561,3,3,Villa,2011,280.87
+1960,Bengaluru,Jayanagar,1710,3,2,Apartment,2005,159.41
+1961,Mangaluru,Kadri,2666,4,3,Independent House,2022,177.74
+1962,Mangaluru,Kadri,2448,2,3,Independent House,2019,151.51
+1963,Davanagere,Hadadi Road,785,4,3,Apartment,2004,18.47
+1964,Belagavi,Nehru Nagar,1242,3,2,Independent House,2023,41.21
+1965,Mangaluru,Kadri,3524,5,5,Villa,2002,241.69
+1966,Mysuru,Bogadi,1561,2,3,Independent House,2007,47.39
+1967,Shivamogga,Shivaji Circle,1058,1,1,Apartment,2004,24.06
+1968,Belagavi,Vadgaon,2337,4,1,Row House,2011,45.55
+1969,Belagavi,Mahantesh Nagar,2885,4,2,Independent House,2003,93.69
+1970,Shivamogga,Nehru Nagar,599,1,1,Studio,2023,10.82
+1971,Mysuru,Kuvempunagar,4489,3,5,Villa,2010,268.95
+1972,Mangaluru,Kadri,1484,3,2,Apartment,2004,64.96
+1973,Shivamogga,Vinoba Nagar,2476,4,3,Apartment,2008,66.1
+1974,Mangaluru,Kadri,1876,2,2,Row House,2001,96.14
+1975,Davanagere,Hadadi Road,1791,3,3,Apartment,2022,45.98
+1976,Mysuru,Jayalakshmipuram,1041,4,2,Row House,2022,47.51
+1977,Hubballi,Gokul Road,1818,4,2,Independent House,2020,82.72
+1978,Tumakuru,B H Road,471,1,1,Studio,2004,8.64
+1979,Bengaluru,Jayanagar,2287,4,4,Independent House,2018,270.66
+1980,Mangaluru,Balmatta,1604,3,3,Apartment,2019,95.41
+1981,Bengaluru,Marathahalli,2089,4,2,Apartment,2014,153.87
+1982,Bengaluru,HSR Layout,2297,2,1,Apartment,2005,180.31
+1983,Belagavi,Tilakwadi,950,4,1,Apartment,2003,22.65
+1984,Mangaluru,Derebail,1587,1,1,Row House,2010,54.88
+1985,Tumakuru,Tiptur Road,1711,3,1,Row House,2009,30.2
+1986,Mangaluru,Kankanady,1713,1,1,Row House,2007,67.1
+1987,Belagavi,Shastri Nagar,1850,4,4,Independent House,2009,54.22
+1988,Mysuru,Vijayanagar,2422,4,2,Apartment,2001,78.08
+1989,Mangaluru,Kankanady,3172,2,4,Independent House,2014,168.73
+1990,Mysuru,Jayalakshmipuram,3937,3,3,Villa,2017,234.12
+1991,Mangaluru,Bejai,1537,2,2,Apartment,2012,70.57
+1992,Belagavi,Camp Area,779,1,1,Apartment,2010,21.97
+1993,Belagavi,Tilakwadi,1337,1,1,Row House,2006,32.22
+1994,Mysuru,Jayalakshmipuram,836,3,3,Apartment,2015,33.68
+1995,Mangaluru,Kadri,1222,1,1,Apartment,2016,52.8
+1996,Mysuru,Kuvempunagar,2052,3,2,Apartment,2012,86.72
+1997,Belagavi,Angol,3137,4,5,Villa,2002,100.28
+1998,Davanagere,PJ Extension,1419,3,1,Row House,2017,35.04
+1999,Bengaluru,Sarjapur Road,2489,1,1,Apartment,2016,153.72
+2000,Mangaluru,Bondel,2092,2,3,Independent House,2009,84.18
+2001,Bengaluru,Koramangala,443,1,1,Studio,2007,32.24
+2002,Shivamogga,Jyothi Nagar,626,4,4,Apartment,2010,12.88
+2003,Hubballi,Tarihal,2391,2,3,Independent House,2012,56.39
+2004,Davanagere,Kondajji Layout,3399,5,4,Villa,2012,85.42
+2005,Hubballi,Tarihal,1294,4,2,Row House,2009,31.35
+2006,Hubballi,Gokul Road,3887,3,3,Villa,2001,167.48
+2007,Mysuru,Jayalakshmipuram,3378,5,5,Villa,2001,201.28
+2008,Davanagere,Kondajji Layout,1319,1,1,Apartment,2014,20.41
+2009,Tumakuru,Kyathasandra,2465,3,2,Row House,2013,47.2
+2010,Belagavi,Shastri Nagar,2192,4,3,Independent House,2004,59.42
+2011,Mangaluru,Balmatta,2781,3,2,Independent House,2009,168.37
+2012,Mysuru,Kuvempunagar,1234,2,3,Independent House,2019,61.53
+2013,Bengaluru,Indiranagar,2437,2,3,Independent House,2015,313.74
+2014,Hubballi,Tarihal,632,2,1,Apartment,2006,11.87
+2015,Belagavi,Tilakwadi,1030,3,2,Apartment,2007,25.87
+2016,Davanagere,Hadadi Road,585,1,1,Studio,2007,10.48
+2017,Davanagere,MCC B Block,1454,1,1,Apartment,2001,24.68
+2018,Davanagere,Hadadi Road,413,1,1,Studio,2015,7.1
+2019,Hubballi,Shivaji Nagar,1102,4,4,Apartment,2001,28.67
+2020,Shivamogga,Kuvempu Nagar,1337,4,1,Apartment,2022,40.78
+2021,Belagavi,Shastri Nagar,2835,4,2,Independent House,2016,80.82
+2022,Hubballi,Tarihal,2439,2,2,Independent House,2004,48.94
+2023,Bengaluru,Koramangala,2162,4,4,Apartment,2010,255.19
+2024,Mysuru,Nazarbad,3386,3,3,Independent House,2015,194.75
+2025,Belagavi,Camp Area,3356,5,3,Villa,2022,179.01
+2026,Belagavi,Tilakwadi,3119,4,3,Independent House,2010,104.45
+2027,Hubballi,Vidyanagar,3409,4,3,Independent House,2015,130.78
+2028,Bengaluru,Koramangala,3210,3,2,Independent House,2002,345.51
+2029,Hubballi,Deshpande Nagar,1381,4,1,Apartment,2019,55.76
+2030,Shivamogga,Kuvempu Nagar,1421,4,2,Row House,2014,43.02
+2031,Mysuru,Saraswathipuram,1459,3,4,Independent House,2010,67.91
+2032,Mangaluru,Kankanady,1028,1,1,Apartment,2018,43.23
+2033,Davanagere,Kondajji Layout,1700,1,1,Apartment,2009,22.81
+2034,Bengaluru,Koramangala,3309,4,4,Villa,2007,473.65
+2035,Bengaluru,Koramangala,2364,4,1,Apartment,2002,229.14
+2036,Bengaluru,Jayanagar,2071,3,3,Apartment,2011,214.89
+2037,Davanagere,Hadadi Road,1927,3,3,Row House,2012,51.44
+2038,Bengaluru,Bannerghatta Road,2697,3,3,Villa,2007,215.82
+2039,Bengaluru,Sarjapur Road,1720,2,2,Apartment,2010,118.75
+2040,Hubballi,Tarihal,2295,1,1,Apartment,2010,42.37
+2041,Shivamogga,Jyothi Nagar,1529,1,1,Apartment,2009,29.8
+2042,Shivamogga,Vinoba Nagar,3060,4,4,Independent House,2008,97.38
+2043,Hubballi,Keshwapur,3973,3,4,Villa,2003,124.46
+2044,Davanagere,MCC B Block,1138,4,3,Apartment,2011,21.5
+2045,Mangaluru,Derebail,1878,1,1,Row House,2015,61.18
+2046,Bengaluru,Sarjapur Road,2324,4,1,Apartment,2011,172.62
+2047,Hubballi,Deshpande Nagar,2655,3,3,Independent House,2023,124.58
+2048,Hubballi,Gokul Road,898,1,1,Apartment,2002,24.37
+2049,Davanagere,Venkatesh Layout,2393,4,1,Row House,2008,46.17
+2050,Belagavi,Vadgaon,2956,2,4,Independent House,2004,63.04
+2051,Mysuru,Nazarbad,1044,3,2,Apartment,2009,50.81
+2052,Mangaluru,Bondel,1489,3,4,Independent House,2010,67.15
+2053,Tumakuru,Tiptur Road,2499,3,2,Apartment,2012,39.58
+2054,Mangaluru,Balmatta,3135,2,4,Independent House,2021,226.28
+2055,Belagavi,Mahantesh Nagar,1379,4,3,Apartment,2014,40.91
+2056,Mysuru,Kuvempunagar,1057,3,2,Apartment,2010,40.79
+2057,Mangaluru,Kadri,2087,1,1,Apartment,2019,90.9
+2058,Hubballi,Navanagar,805,2,2,Row House,2016,21.78
+2059,Mysuru,Hebbal,920,2,1,Apartment,2023,28.15
+2060,Mysuru,Hebbal,1030,3,1,Apartment,2013,33.02
+2061,Bengaluru,Jayanagar,1702,2,2,Independent House,2014,172.5
+2062,Bengaluru,Sarjapur Road,2136,4,1,Apartment,2008,153.03
+2063,Mysuru,Hebbal,1183,1,1,Apartment,2010,32.05
+2064,Davanagere,PJ Extension,1944,3,1,Apartment,2007,40.22
+2065,Mangaluru,Kuloor,1788,4,1,Apartment,2004,64.12
+2066,Mysuru,Bogadi,2001,4,2,Row House,2019,64.37
+2067,Mysuru,Jayalakshmipuram,936,4,2,Apartment,2022,41.42
+2068,Tumakuru,Mandipet,3263,4,3,Villa,2007,99.57
+2069,Bengaluru,Whitefield,4372,3,5,Villa,2010,455.64
+2070,Mysuru,Jayalakshmipuram,2183,1,1,Apartment,2006,73.76
+2071,Shivamogga,Vinoba Nagar,1342,4,2,Row House,2003,32.87
+2072,Bengaluru,Yelahanka,3120,3,4,Independent House,2009,211.0
+2073,Mangaluru,Bondel,1468,2,3,Independent House,2002,54.36
+2074,Shivamogga,Shivaji Circle,1479,2,2,Row House,2007,40.06
+2075,Mysuru,Hebbal,2856,3,3,Independent House,2000,91.12
+2076,Davanagere,Kondajji Layout,1860,4,2,Independent House,2007,37.25
+2077,Mysuru,Bogadi,870,1,1,Apartment,2006,21.54
+2078,Shivamogga,Shivaji Circle,1526,2,2,Apartment,2006,37.25
+2079,Mysuru,Hebbal,2159,4,2,Apartment,2002,60.74
+2080,Hubballi,Navanagar,1216,1,1,Row House,2009,30.07
+2081,Davanagere,MCC B Block,3149,2,2,Independent House,2017,69.86
+2082,Bengaluru,Jayanagar,693,3,3,Apartment,2006,67.0
+2083,Bengaluru,Indiranagar,1287,2,3,Independent House,2007,179.25
+2084,Davanagere,SS Layout,3558,3,4,Villa,2001,89.11
+2085,Mangaluru,Kadri,711,2,1,Apartment,2009,29.91
+2086,Tumakuru,Kyathasandra,1373,4,2,Row House,2023,32.63
+2087,Bengaluru,Whitefield,1916,4,2,Row House,2008,142.85
+2088,Tumakuru,Mandipet,1268,3,2,Apartment,2013,28.48
+2089,Bengaluru,HSR Layout,1277,2,2,Row House,2020,124.67
+2090,Davanagere,Kondajji Layout,3232,4,3,Villa,2005,70.65
+2091,Bengaluru,Jayanagar,1107,2,1,Apartment,2001,87.96
+2092,Tumakuru,Kyathasandra,1148,2,2,Apartment,2001,18.48
+2093,Bengaluru,Bannerghatta Road,1015,2,1,Apartment,2004,52.1
+2094,Bengaluru,Indiranagar,1529,3,1,Apartment,2011,171.73
+2095,Bengaluru,Sarjapur Road,2702,4,2,Independent House,2023,237.68
+2096,Bengaluru,Marathahalli,1934,2,2,Independent House,2016,138.71
+2097,Hubballi,Keshwapur,4165,4,5,Villa,2008,150.43
+2098,Shivamogga,Nehru Nagar,1449,1,1,Row House,2000,28.28
+2099,Mysuru,Vijayanagar,516,1,1,Studio,2004,13.05
+2100,Davanagere,Hadadi Road,1097,4,2,Row House,2018,29.65
+2101,Hubballi,Tarihal,1607,1,1,Apartment,2015,30.19
+2102,Bengaluru,Whitefield,3425,4,3,Independent House,2019,338.34
+2103,Bengaluru,Whitefield,2647,3,3,Villa,2006,259.18
+2104,Bengaluru,Jayanagar,2785,4,2,Independent House,2008,320.67
+2105,Bengaluru,Jayanagar,1104,3,3,Apartment,2009,100.2
+2106,Mangaluru,Bejai,883,2,1,Apartment,2009,38.3
+2107,Mysuru,Vijayanagar,2465,1,1,Apartment,2012,81.45
+2108,Davanagere,Venkatesh Layout,2267,4,4,Independent House,2009,48.6
+2109,Belagavi,Tilakwadi,2229,3,1,Apartment,2016,64.55
+2110,Tumakuru,Vasavi Nagar,1796,3,2,Row House,2019,41.35
+2111,Bengaluru,Jayanagar,1717,2,2,Independent House,2020,187.82
+2112,Mangaluru,Bejai,4797,4,3,Villa,2016,346.34
+2113,Bengaluru,Marathahalli,1623,4,3,Apartment,2018,129.05
+2114,Bengaluru,Sarjapur Road,1383,2,1,Apartment,2002,82.96
+2115,Bengaluru,Electronic City,3160,4,4,Villa,2010,295.36
+2116,Tumakuru,B H Road,844,1,1,Row House,2020,22.82
+2117,Tumakuru,Mandipet,2063,3,2,Apartment,2000,40.39
+2118,Hubballi,Navanagar,1162,4,4,Apartment,2008,34.34
+2119,Bengaluru,Jayanagar,2427,3,2,Independent House,2011,256.73
+2120,Shivamogga,Kuvempu Nagar,1261,2,3,Independent House,2017,41.7
+2121,Bengaluru,Jayanagar,1686,2,2,Independent House,2012,174.0
+2122,Mangaluru,Derebail,1885,2,4,Independent House,2023,85.0
+2123,Mangaluru,Pandeshwar,1422,3,2,Independent House,2006,87.35
+2124,Shivamogga,Sagar Road,1417,4,2,Independent House,2016,31.34
+2125,Mysuru,Hebbal,1969,2,2,Apartment,2012,57.44
+2126,Davanagere,SS Layout,400,1,1,Studio,2002,4.94
+2127,Hubballi,Gokul Road,1878,4,3,Row House,2020,76.24
+2128,Bengaluru,Bannerghatta Road,718,2,1,Row House,2013,43.58
+2129,Hubballi,Gokul Road,1327,1,1,Apartment,2004,39.7
+2130,Belagavi,Camp Area,1180,2,1,Apartment,2019,34.68
+2131,Belagavi,Vadgaon,1477,2,2,Apartment,2003,27.17
+2132,Tumakuru,Mandipet,1938,4,2,Row House,2014,49.26
+2133,Hubballi,Deshpande Nagar,1827,1,1,Apartment,2012,59.49
+2134,Hubballi,Tarihal,1802,4,4,Apartment,2019,45.09
+2135,Belagavi,Tilakwadi,772,3,2,Apartment,2016,20.72
+2136,Mangaluru,Derebail,1952,1,1,Apartment,2008,61.24
+2137,Bengaluru,Koramangala,4127,5,5,Villa,2014,748.43
+2138,Belagavi,Shastri Nagar,3418,3,3,Independent House,2003,85.11
+2139,Davanagere,Venkatesh Layout,2178,4,1,Apartment,2002,37.74
+2140,Shivamogga,Shivaji Circle,1621,4,3,Independent House,2022,61.79
+2141,Mysuru,Bogadi,2493,3,3,Independent House,2003,73.53
+2142,Belagavi,Tilakwadi,1486,3,2,Independent House,2011,45.37
+2143,Mangaluru,Balmatta,978,3,1,Row House,2002,50.75
+2144,Bengaluru,Electronic City,3430,5,4,Villa,2021,334.53
+2145,Bengaluru,Whitefield,1421,1,1,Apartment,2012,84.53
+2146,Bengaluru,Sarjapur Road,2362,4,3,Apartment,2017,183.38
+2147,Bengaluru,Koramangala,1807,3,1,Apartment,2006,171.29
+2148,Hubballi,Tarihal,1352,2,2,Apartment,2014,29.37
+2149,Bengaluru,Jayanagar,2418,3,2,Independent House,2022,265.07
+2150,Shivamogga,Kuvempu Nagar,3342,3,2,Independent House,2005,96.39
+2151,Mangaluru,Derebail,4412,3,3,Villa,2012,231.77
+2152,Bengaluru,Koramangala,1441,1,1,Row House,2023,162.19
+2153,Hubballi,Tarihal,1095,4,2,Apartment,2002,21.31
+2154,Belagavi,Nehru Nagar,4350,4,4,Villa,2007,151.58
+2155,Shivamogga,Vinoba Nagar,1995,2,1,Apartment,2016,48.11
+2156,Mangaluru,Kuloor,2703,2,2,Independent House,2018,112.86
+2157,Hubballi,Vidyanagar,1818,4,1,Apartment,2007,57.18
+2158,Mangaluru,Bejai,2749,5,5,Villa,2015,212.47
+2159,Bengaluru,Indiranagar,1580,4,4,Apartment,2021,203.55
+2160,Mysuru,Saraswathipuram,1704,3,4,Independent House,2020,97.04
+2161,Hubballi,Navanagar,3166,4,3,Villa,2004,110.18
+2162,Shivamogga,Sagar Road,2022,2,2,Independent House,2000,36.54
+2163,Bengaluru,Electronic City,1449,4,3,Apartment,2017,93.6
+2164,Tumakuru,Kyathasandra,1657,2,1,Row House,2013,29.16
+2165,Mangaluru,Pandeshwar,427,1,1,Studio,2020,17.86
+2166,Tumakuru,Mandipet,3268,2,4,Independent House,2015,82.28
+2167,Mysuru,Hebbal,1345,1,1,Apartment,2019,40.23
+2168,Mangaluru,Kankanady,2371,1,1,Apartment,2009,96.05
+2169,Hubballi,Deshpande Nagar,2569,3,2,Independent House,2003,99.17
+2170,Mysuru,Saraswathipuram,2009,4,3,Row House,2007,88.83
+2171,Davanagere,PJ Extension,1355,2,1,Apartment,2015,29.29
+2172,Bengaluru,Electronic City,2648,4,3,Independent House,2019,208.72
+2173,Shivamogga,Sagar Road,2427,4,4,Apartment,2002,42.89
+2174,Hubballi,Shivaji Nagar,1546,4,4,Independent House,2010,53.19
+2175,Bengaluru,Jayanagar,1191,1,1,Apartment,2016,104.93
+2176,Mangaluru,Bondel,3010,3,4,Independent House,2003,132.48
+2177,Hubballi,Navanagar,2475,4,3,Row House,2020,80.4
+2178,Mysuru,Bogadi,3603,4,5,Villa,2018,154.51
+2179,Bengaluru,Marathahalli,2871,2,2,Independent House,2002,190.95
+2180,Mysuru,Vijayanagar,447,1,1,Studio,2010,12.44
+2181,Belagavi,Mahantesh Nagar,2366,4,1,Apartment,2011,67.18
+2182,Mangaluru,Balmatta,3353,4,4,Independent House,2017,246.62
+2183,Bengaluru,Bannerghatta Road,907,2,1,Apartment,2017,57.61
+2184,Davanagere,Kondajji Layout,1727,2,4,Independent House,2022,34.49
+2185,Bengaluru,Yelahanka,4361,4,3,Villa,2009,334.48
+2186,Hubballi,Deshpande Nagar,2394,1,1,Apartment,2007,80.47
+2187,Bengaluru,Jayanagar,1453,3,3,Apartment,2022,155.12
+2188,Hubballi,Tarihal,3138,2,3,Independent House,2019,83.63
+2189,Hubballi,Gokul Road,1226,2,3,Independent House,2010,43.85
+2190,Shivamogga,Sagar Road,846,4,1,Apartment,2018,16.61
+2191,Tumakuru,Vasavi Nagar,3207,4,3,Independent House,2021,74.72
+2192,Shivamogga,Vinoba Nagar,3181,2,2,Independent House,2010,80.21
+2193,Mysuru,Jayalakshmipuram,550,1,1,Studio,2014,15.52
+2194,Shivamogga,Vinoba Nagar,493,1,1,Studio,2012,9.17
+2195,Hubballi,Deshpande Nagar,1654,3,4,Independent House,2016,73.73
+2196,Davanagere,MCC B Block,1923,3,4,Independent House,2015,44.93
+2197,Mysuru,Saraswathipuram,1332,4,3,Apartment,2023,61.3
+2198,Shivamogga,Shivaji Circle,443,1,1,Studio,2011,9.55
+2199,Belagavi,Tilakwadi,690,1,1,Studio,2020,15.74
+2200,Shivamogga,Shivaji Circle,2008,4,2,Apartment,2005,52.69
+2201,Belagavi,Shastri Nagar,2360,4,4,Apartment,2005,61.96
+2202,Bengaluru,Bannerghatta Road,1415,2,2,Independent House,2016,107.54
+2203,Bengaluru,Koramangala,3294,3,4,Villa,2023,527.27
+2204,Davanagere,Venkatesh Layout,844,4,4,Apartment,2012,16.4
+2205,Shivamogga,Vinoba Nagar,1910,4,2,Independent House,2000,50.47
+2206,Mysuru,Vijayanagar,4501,5,5,Villa,2011,246.97
+2207,Bengaluru,Marathahalli,2023,4,2,Apartment,2010,135.22
+2208,Mangaluru,Kankanady,1319,2,2,Independent House,2010,64.86
+2209,Mangaluru,Pandeshwar,2534,2,2,Independent House,2010,138.27
+2210,Shivamogga,Shivaji Circle,2547,2,3,Independent House,2018,89.92
+2211,Mysuru,Kuvempunagar,2431,3,3,Apartment,2022,99.79
+2212,Belagavi,Camp Area,1933,1,1,Apartment,2023,61.08
+2213,Tumakuru,Vasavi Nagar,1539,3,1,Apartment,2001,26.85
+2214,Bengaluru,Sarjapur Road,2140,1,1,Apartment,2017,130.95
+2215,Belagavi,Angol,1383,2,2,Independent House,2006,28.83
+2216,Mysuru,Kuvempunagar,3370,3,3,Independent House,2001,153.46
+2217,Mysuru,Vijayanagar,2314,3,3,Apartment,2001,73.89
+2218,Mysuru,Kuvempunagar,2093,3,3,Independent House,2021,105.33
+2219,Bengaluru,HSR Layout,789,2,1,Row House,2008,70.34
+2220,Hubballi,Vidyanagar,1257,4,2,Independent House,2022,46.83
+2221,Mangaluru,Bondel,1511,4,3,Row House,2018,66.03
+2222,Mysuru,Saraswathipuram,3137,4,4,Independent House,2011,171.47
+2223,Hubballi,Tarihal,1283,1,1,Apartment,2020,27.25
+2224,Shivamogga,Shivaji Circle,430,1,1,Studio,2006,8.31
+2225,Shivamogga,Vinoba Nagar,657,2,2,Row House,2005,16.4
+2226,Hubballi,Navanagar,1440,3,1,Row House,2020,41.85
+2227,Hubballi,Deshpande Nagar,1767,2,2,Apartment,2006,61.95
+2228,Bengaluru,Yelahanka,2172,3,4,Independent House,2009,145.9
+2229,Hubballi,Vidyanagar,2642,3,4,Villa,2015,119.9
+2230,Mysuru,Dattagalli,941,4,1,Apartment,2003,27.66
+2231,Mysuru,Vijayanagar,701,4,4,Apartment,2004,23.9
+2232,Mysuru,Bogadi,1409,4,2,Apartment,2016,39.75
+2233,Hubballi,Shivaji Nagar,724,3,2,Apartment,2017,21.16
+2234,Hubballi,Navanagar,2328,1,1,Apartment,2008,50.69
+2235,Bengaluru,HSR Layout,1574,4,2,Row House,2009,154.44
+2236,Hubballi,Keshwapur,2232,2,1,Row House,2001,52.9
+2237,Bengaluru,Indiranagar,2962,2,4,Independent House,2003,399.05
+2238,Bengaluru,Whitefield,2077,4,2,Independent House,2023,205.51
+2239,Bengaluru,Electronic City,3772,4,4,Villa,2007,305.72
+2240,Bengaluru,Jayanagar,1772,1,1,Apartment,2000,137.39
+2241,Bengaluru,Yelahanka,4279,5,5,Villa,2016,360.6
+2242,Bengaluru,HSR Layout,1373,4,1,Row House,2021,159.71
+2243,Davanagere,MCC B Block,3230,2,2,Independent House,2002,65.47
+2244,Tumakuru,Vasavi Nagar,1237,3,2,Independent House,2013,29.48
+2245,Hubballi,Navanagar,3471,4,4,Villa,2017,156.76
+2246,Shivamogga,Jyothi Nagar,796,2,2,Row House,2022,18.43
+2247,Bengaluru,Sarjapur Road,1623,1,1,Apartment,2011,106.87
+2248,Davanagere,Venkatesh Layout,2334,3,3,Independent House,2023,48.06
+2249,Shivamogga,Nehru Nagar,1338,4,3,Independent House,2018,38.41
+2250,Hubballi,Navanagar,1351,2,2,Independent House,2008,36.38
+2251,Belagavi,Angol,445,1,1,Studio,2014,7.71
+2252,Mysuru,Vijayanagar,779,3,3,Apartment,2020,31.01
+2253,Mysuru,Bogadi,1359,4,4,Independent House,2003,42.0
+2254,Davanagere,Hadadi Road,981,4,4,Apartment,2023,25.26
+2255,Davanagere,Hadadi Road,625,3,1,Apartment,2000,13.45
+2256,Mangaluru,Derebail,1571,3,4,Independent House,2010,59.19
+2257,Mysuru,Saraswathipuram,1674,2,2,Row House,2016,78.51
+2258,Belagavi,Shastri Nagar,930,2,1,Apartment,2019,20.58
+2259,Mysuru,Dattagalli,1095,3,1,Apartment,2007,32.78
+2260,Bengaluru,Electronic City,2305,4,4,Apartment,2018,164.75
+2261,Shivamogga,Vinoba Nagar,2469,4,2,Row House,2006,70.15
+2262,Mysuru,Jayalakshmipuram,2143,1,1,Apartment,2014,70.23
+2263,Davanagere,PJ Extension,1606,2,2,Row House,2010,33.91
+2264,Tumakuru,Mandipet,676,1,1,Studio,2017,11.85
+2265,Belagavi,Shastri Nagar,2535,3,3,Independent House,2005,64.38
+2266,Mysuru,Kuvempunagar,1504,2,2,Apartment,2023,62.57
+2267,Tumakuru,Tiptur Road,1347,1,1,Row House,2013,23.28
+2268,Davanagere,PJ Extension,1613,4,3,Row House,2014,37.8
+2269,Mysuru,Nazarbad,1193,1,1,Apartment,2019,53.75
+2270,Mysuru,Bogadi,2052,1,1,Apartment,2016,50.36
+2271,Bengaluru,Indiranagar,869,1,1,Row House,2007,100.44
+2272,Belagavi,Angol,1587,4,2,Independent House,2012,39.62
+2273,Mangaluru,Balmatta,1454,4,1,Row House,2003,88.02
+2274,Davanagere,PJ Extension,1765,4,1,Apartment,2011,34.5
+2275,Tumakuru,B H Road,2309,4,2,Apartment,2017,62.34
+2276,Bengaluru,Marathahalli,2521,5,5,Villa,2011,247.58
+2277,Shivamogga,Shivaji Circle,2361,1,1,Row House,2021,74.7
+2278,Bengaluru,Bannerghatta Road,2448,4,2,Apartment,2002,154.81
+2279,Belagavi,Mahantesh Nagar,2037,2,4,Independent House,2002,61.1
+2280,Mysuru,Dattagalli,453,1,1,Studio,2008,11.47
+2281,Hubballi,Vidyanagar,4837,4,4,Villa,2015,234.14
+2282,Belagavi,Tilakwadi,591,1,1,Studio,2008,11.85
+2283,Belagavi,Camp Area,2269,2,1,Apartment,2017,66.5
+2284,Tumakuru,Tiptur Road,2046,2,1,Row House,2012,34.2
+2285,Shivamogga,Nehru Nagar,4058,5,5,Villa,2011,139.76
+2286,Hubballi,Deshpande Nagar,1474,1,1,Apartment,2013,51.32
+2287,Mysuru,Hebbal,2350,2,2,Independent House,2005,70.87
+2288,Mysuru,Hebbal,1508,2,4,Independent House,2020,51.89
+2289,Mysuru,Nazarbad,3378,3,3,Independent House,2006,190.27
+2290,Mangaluru,Kankanady,1926,3,4,Independent House,2018,100.97
+2291,Davanagere,Kondajji Layout,1467,4,3,Independent House,2018,29.07
+2292,Tumakuru,Vasavi Nagar,860,1,1,Apartment,2016,15.88
+2293,Bengaluru,Bannerghatta Road,1659,3,1,Apartment,2011,93.94
+2294,Belagavi,Mahantesh Nagar,2026,4,4,Apartment,2020,64.11
+2295,Hubballi,Keshwapur,1466,3,1,Apartment,2003,32.15
+2296,Hubballi,Tarihal,3141,3,2,Independent House,2003,66.73
+2297,Hubballi,Deshpande Nagar,1698,4,4,Independent House,2014,77.46
+2298,Shivamogga,Nehru Nagar,2108,3,2,Independent House,2017,60.68
+2299,Davanagere,MCC B Block,2726,3,5,Villa,2009,79.64
+2300,Shivamogga,Vinoba Nagar,1101,1,1,Apartment,2018,27.17
+2301,Shivamogga,Kuvempu Nagar,1417,1,1,Apartment,2012,36.24
+2302,Shivamogga,Nehru Nagar,1141,3,2,Row House,2021,29.4
+2303,Belagavi,Angol,3455,5,4,Villa,2003,106.22
+2304,Belagavi,Vadgaon,2029,1,1,Row House,2000,35.59
+2305,Belagavi,Camp Area,1378,1,1,Row House,2001,38.84
+2306,Mysuru,Dattagalli,1234,2,4,Independent House,2006,44.28
+2307,Hubballi,Shivaji Nagar,2153,3,3,Independent House,2017,69.49
+2308,Bengaluru,Sarjapur Road,1599,3,3,Apartment,2000,107.61
+2309,Belagavi,Camp Area,3146,4,3,Independent House,2021,118.62
+2310,Mangaluru,Kadri,590,1,1,Studio,2013,23.6
+2311,Tumakuru,B H Road,766,2,2,Apartment,2021,19.94
+2312,Belagavi,Angol,715,1,1,Apartment,2015,13.16
+2313,Shivamogga,Nehru Nagar,2760,2,2,Independent House,2015,76.52
+2314,Bengaluru,Koramangala,694,3,1,Row House,2009,74.87
+2315,Bengaluru,Bannerghatta Road,3153,3,3,Villa,2007,274.88
+2316,Mangaluru,Balmatta,1046,2,1,Apartment,2006,54.42
+2317,Belagavi,Nehru Nagar,1728,3,2,Independent House,2018,47.86
+2318,Bengaluru,Electronic City,901,1,1,Row House,2007,54.87
+2319,Hubballi,Deshpande Nagar,881,1,1,Apartment,2004,26.27
+2320,Mysuru,Kuvempunagar,1749,3,2,Row House,2021,77.11
+2321,Mangaluru,Kuloor,3534,5,5,Villa,2002,197.67
+2322,Belagavi,Shastri Nagar,1262,2,1,Apartment,2012,29.02
+2323,Mysuru,Saraswathipuram,1572,4,4,Independent House,2020,86.04
+2324,Mangaluru,Bondel,2052,2,1,Apartment,2010,69.52
+2325,Bengaluru,Bannerghatta Road,3653,3,3,Villa,2007,315.27
+2326,Mysuru,Nazarbad,1652,2,4,Independent House,2021,90.01
+2327,Hubballi,Shivaji Nagar,643,1,1,Studio,2000,13.66
+2328,Tumakuru,Vasavi Nagar,2178,3,3,Row House,2013,44.77
+2329,Shivamogga,Kuvempu Nagar,1033,1,1,Apartment,2008,23.21
+2330,Davanagere,Venkatesh Layout,3054,4,3,Villa,2014,78.07
+2331,Shivamogga,Jyothi Nagar,3152,4,3,Independent House,2022,83.0
+2332,Shivamogga,Kuvempu Nagar,710,1,1,Apartment,2010,18.12
+2333,Hubballi,Gokul Road,1873,3,2,Independent House,2012,74.8
+2334,Mangaluru,Kankanady,2572,3,3,Independent House,2023,130.25
+2335,Shivamogga,Sagar Road,2998,4,4,Independent House,2003,65.35
+2336,Mangaluru,Bejai,2954,4,3,Villa,2023,200.8
+2337,Shivamogga,Kuvempu Nagar,1027,1,1,Apartment,2018,26.45
+2338,Belagavi,Shastri Nagar,2261,1,1,Row House,2022,55.91
+2339,Mangaluru,Pandeshwar,2349,2,2,Independent House,2014,137.26
+2340,Belagavi,Shastri Nagar,1694,4,2,Apartment,2002,39.76
+2341,Shivamogga,Shivaji Circle,2125,1,1,Row House,2000,58.35
+2342,Bengaluru,Electronic City,1201,3,3,Independent House,2006,78.5
+2343,Bengaluru,Jayanagar,2434,3,5,Villa,2020,359.66
+2344,Tumakuru,B H Road,3176,4,3,Independent House,2009,86.74
+2345,Davanagere,PJ Extension,3328,3,3,Independent House,2002,78.98
+2346,Bengaluru,Koramangala,1424,3,3,Apartment,2017,157.86
+2347,Mysuru,Nazarbad,1401,3,2,Independent House,2019,83.67
+2348,Bengaluru,Sarjapur Road,974,3,3,Apartment,2004,64.09
+2349,Davanagere,MCC B Block,1066,1,1,Apartment,2018,18.61
+2350,Belagavi,Shastri Nagar,572,1,1,Studio,2006,10.28
+2351,Bengaluru,Indiranagar,686,4,1,Row House,2014,99.1
+2352,Davanagere,PJ Extension,1023,4,4,Row House,2007,25.22
+2353,Bengaluru,Whitefield,2470,3,1,Apartment,2020,183.5
+2354,Belagavi,Shastri Nagar,1456,4,1,Apartment,2012,37.86
+2355,Bengaluru,Whitefield,2014,2,3,Independent House,2005,154.58
+2356,Mangaluru,Kadri,1589,2,1,Apartment,2012,75.16
+2357,Bengaluru,Marathahalli,2254,3,4,Independent House,2020,198.07
+2358,Davanagere,Venkatesh Layout,4364,3,5,Villa,2011,101.67
+2359,Bengaluru,Koramangala,1545,1,1,Row House,2015,176.21
+2360,Hubballi,Deshpande Nagar,3557,5,4,Villa,2006,189.57
+2361,Hubballi,Navanagar,3443,4,3,Independent House,2014,117.13
+2362,Mysuru,Saraswathipuram,2412,3,3,Independent House,2001,103.98
+2363,Bengaluru,Electronic City,1272,3,1,Apartment,2008,69.68
+2364,Davanagere,Kondajji Layout,1370,2,2,Independent House,2009,25.48
+2365,Tumakuru,Kyathasandra,618,1,1,Studio,2023,9.24
+2366,Belagavi,Camp Area,2208,2,2,Apartment,2013,67.09
+2367,Bengaluru,Yelahanka,479,1,1,Studio,2002,18.18
+2368,Davanagere,SS Layout,632,1,1,Studio,2019,8.91
+2369,Bengaluru,Indiranagar,1534,3,3,Independent House,2021,226.22
+2370,Hubballi,Navanagar,1569,3,4,Independent House,2004,45.01
+2371,Tumakuru,Tiptur Road,1217,3,1,Row House,2005,20.39
+2372,Bengaluru,Bannerghatta Road,2517,3,3,Independent House,2005,159.92
+2373,Mysuru,Kuvempunagar,2432,5,4,Villa,2021,158.36
+2374,Davanagere,PJ Extension,3105,3,5,Villa,2009,97.8
+2375,Mangaluru,Bondel,2442,3,2,Row House,2019,105.56
+2376,Tumakuru,Vasavi Nagar,946,2,2,Apartment,2018,17.4
+2377,Mangaluru,Kankanady,1453,2,1,Apartment,2021,60.57
+2378,Bengaluru,Yelahanka,1822,1,1,Row House,2022,101.68
+2379,Shivamogga,Vinoba Nagar,1514,4,1,Apartment,2003,35.98
+2380,Bengaluru,Electronic City,972,1,1,Row House,2012,55.55
+2381,Belagavi,Nehru Nagar,2285,1,1,Row House,2005,57.49
+2382,Hubballi,Tarihal,2480,2,1,Apartment,2005,43.23
+2383,Mysuru,Hebbal,613,2,2,Row House,2005,17.9
+2384,Mysuru,Jayalakshmipuram,2198,2,4,Independent House,2010,93.05
+2385,Mangaluru,Kadri,2438,5,4,Villa,2016,180.82
+2386,Bengaluru,Yelahanka,2363,3,4,Independent House,2021,179.29
+2387,Tumakuru,SS Puram,2647,5,4,Villa,2023,109.99
+2388,Mangaluru,Bondel,679,1,1,Studio,2016,19.95
+2389,Mysuru,Vijayanagar,2239,2,1,Row House,2014,80.83
+2390,Belagavi,Tilakwadi,555,1,1,Studio,2002,9.96
+2391,Belagavi,Mahantesh Nagar,2175,4,4,Independent House,2014,81.38
+2392,Bengaluru,Indiranagar,1762,1,1,Apartment,2004,168.43
+2393,Mysuru,Bogadi,1305,4,2,Apartment,2021,38.87
+2394,Shivamogga,Nehru Nagar,1659,2,2,Row House,2007,36.11
+2395,Hubballi,Gokul Road,662,1,1,Studio,2016,16.42
+2396,Mysuru,Saraswathipuram,2155,2,1,Apartment,2010,83.74
+2397,Mangaluru,Kankanady,1368,2,2,Apartment,2005,54.19
+2398,Hubballi,Tarihal,696,1,1,Apartment,2008,12.5
+2399,Mysuru,Vijayanagar,3393,4,3,Independent House,2018,166.03
+2400,Bengaluru,Whitefield,1838,2,2,Apartment,2006,124.1
+2401,Davanagere,MCC B Block,1249,4,4,Independent House,2007,29.52
+2402,Bengaluru,Koramangala,1307,3,3,Apartment,2013,145.05
+2403,Hubballi,Navanagar,668,1,1,Studio,2008,13.27
+2404,Mysuru,Dattagalli,934,1,1,Apartment,2008,27.21
+2405,Mysuru,Hebbal,4195,4,4,Villa,2004,186.51
+2406,Tumakuru,SS Puram,2084,2,1,Apartment,2007,44.55
+2407,Bengaluru,Koramangala,631,2,2,Row House,2020,79.79
+2408,Shivamogga,Vinoba Nagar,2927,4,4,Independent House,2022,101.75
+2409,Bengaluru,Bannerghatta Road,1384,2,2,Apartment,2006,80.42
+2410,Belagavi,Nehru Nagar,810,3,1,Row House,2016,23.67
+2411,Hubballi,Deshpande Nagar,1783,3,3,Independent House,2006,73.76
+2412,Belagavi,Nehru Nagar,1177,1,1,Apartment,2005,26.5
+2413,Mangaluru,Bejai,1423,4,4,Independent House,2004,75.43
+2414,Bengaluru,Yelahanka,1520,2,2,Apartment,2002,79.91
+2415,Bengaluru,Jayanagar,685,1,1,Studio,2011,51.82
+2416,Mysuru,Jayalakshmipuram,1658,3,3,Apartment,2016,65.83
+2417,Belagavi,Shastri Nagar,1641,3,3,Independent House,2017,48.56
+2418,Bengaluru,Koramangala,522,1,1,Studio,2022,42.8
+2419,Mangaluru,Kadri,1351,2,1,Apartment,2008,64.18
+2420,Bengaluru,Marathahalli,773,2,1,Apartment,2021,50.92
+2421,Bengaluru,Marathahalli,2184,3,1,Apartment,2020,145.96
+2422,Shivamogga,Jyothi Nagar,1189,3,3,Apartment,2000,21.59
+2423,Shivamogga,Shivaji Circle,3372,3,3,Independent House,2000,96.34
+2424,Bengaluru,Koramangala,1980,1,1,Apartment,2018,181.86
+2425,Tumakuru,Kyathasandra,1529,3,1,Apartment,2022,30.16
+2426,Bengaluru,Sarjapur Road,768,3,3,Apartment,2020,53.96
+2427,Mysuru,Bogadi,2203,2,1,Apartment,2006,56.68
+2428,Shivamogga,Sagar Road,528,1,1,Studio,2012,7.99
+2429,Tumakuru,Tiptur Road,531,1,1,Studio,2023,7.78
+2430,Bengaluru,Jayanagar,3497,3,4,Independent House,2015,409.23
+2431,Mysuru,Bogadi,4647,3,3,Villa,2020,201.06
+2432,Belagavi,Mahantesh Nagar,3169,2,3,Independent House,2004,99.2
+2433,Bengaluru,Sarjapur Road,1858,1,1,Apartment,2010,106.58
+2434,Bengaluru,Marathahalli,2793,4,4,Independent House,2010,223.55
+2435,Mangaluru,Kuloor,1750,2,2,Independent House,2020,68.57
+2436,Davanagere,MCC B Block,1799,4,4,Apartment,2003,34.68
+2437,Davanagere,SS Layout,471,1,1,Studio,2012,6.16
+2438,Mangaluru,Bondel,2697,3,2,Independent House,2020,126.59
+2439,Tumakuru,Vasavi Nagar,1935,3,1,Row House,2000,38.21
+2440,Mangaluru,Bondel,408,1,1,Studio,2015,12.56
+2441,Belagavi,Mahantesh Nagar,3610,3,4,Villa,2023,155.28
+2442,Mangaluru,Kuloor,2530,3,3,Independent House,2000,90.79
+2443,Mysuru,Saraswathipuram,455,1,1,Studio,2020,16.77
+2444,Hubballi,Keshwapur,639,1,1,Studio,2004,10.27
+2445,Tumakuru,Vasavi Nagar,500,1,1,Studio,2014,7.27
+2446,Mysuru,Jayalakshmipuram,1053,2,2,Apartment,2010,37.15
+2447,Bengaluru,Yelahanka,2994,4,5,Villa,2018,287.29
+2448,Shivamogga,Sagar Road,1586,3,1,Apartment,2003,28.64
+2449,Mysuru,Kuvempunagar,2302,4,3,Independent House,2016,106.75
+2450,Bengaluru,Marathahalli,1816,1,1,Row House,2007,118.82
+2451,Bengaluru,Marathahalli,741,4,4,Row House,2004,56.29
+2452,Bengaluru,Yelahanka,1392,3,2,Apartment,2023,76.92
+2453,Mysuru,Nazarbad,1959,2,4,Independent House,2011,111.19
+2454,Bengaluru,Sarjapur Road,1931,2,2,Apartment,2011,130.88
+2455,Shivamogga,Vinoba Nagar,4868,5,4,Villa,2014,200.71
+2456,Bengaluru,Koramangala,3198,4,2,Independent House,2019,392.5
+2457,Belagavi,Mahantesh Nagar,3732,4,4,Villa,2013,173.95
+2458,Bengaluru,Whitefield,791,2,1,Row House,2013,58.89
+2459,Mangaluru,Kankanady,1010,2,2,Apartment,2008,40.57
+2460,Shivamogga,Jyothi Nagar,3321,3,2,Independent House,2002,68.66
+2461,Mysuru,Hebbal,1950,3,3,Apartment,2018,59.89
+2462,Mangaluru,Pandeshwar,614,2,1,Apartment,2022,33.42
+2463,Belagavi,Tilakwadi,1427,4,1,Apartment,2015,40.6
+2464,Belagavi,Angol,863,2,1,Apartment,2002,15.9
+2465,Belagavi,Angol,2450,2,2,Apartment,2014,46.78
+2466,Bengaluru,Whitefield,2254,1,1,Apartment,2020,166.94
+2467,Belagavi,Camp Area,4074,5,3,Villa,2018,188.16
+2468,Mangaluru,Derebail,4158,4,4,Villa,2023,244.24
+2469,Mysuru,Bogadi,1312,3,2,Independent House,2008,38.91
+2470,Hubballi,Vidyanagar,4196,3,5,Villa,2021,202.57
+2471,Davanagere,MCC B Block,3506,5,3,Villa,2006,97.68
+2472,Belagavi,Vadgaon,604,4,2,Apartment,2009,12.48
+2473,Mangaluru,Kuloor,1957,1,1,Apartment,2003,60.56
+2474,Mangaluru,Kankanady,2173,3,2,Apartment,2011,98.32
+2475,Davanagere,Hadadi Road,2199,4,4,Apartment,2019,57.38
+2476,Bengaluru,Bannerghatta Road,621,1,1,Studio,2023,31.51
+2477,Mysuru,Vijayanagar,3473,4,4,Villa,2022,210.67
+2478,Davanagere,Kondajji Layout,2238,3,1,Apartment,2005,31.94
+2479,Belagavi,Camp Area,2032,2,2,Apartment,2014,61.62
+2480,Belagavi,Tilakwadi,1931,2,2,Independent House,2005,56.87
+2481,Mangaluru,Kadri,1833,2,2,Independent House,2014,99.59
+2482,Belagavi,Shastri Nagar,3502,5,4,Villa,2002,117.6
+2483,Mysuru,Jayalakshmipuram,1486,4,2,Apartment,2022,64.09
+2484,Hubballi,Keshwapur,1262,2,1,Apartment,2002,25.99
+2485,Mangaluru,Bejai,2758,4,3,Independent House,2012,156.36
+2486,Bengaluru,Whitefield,1460,3,3,Independent House,2019,139.14
+2487,Mangaluru,Bondel,482,1,1,Studio,2022,15.29
+2488,Bengaluru,Marathahalli,3249,2,3,Independent House,2000,221.35
+2489,Mysuru,Dattagalli,1735,2,2,Apartment,2010,53.49
+2490,Belagavi,Shastri Nagar,866,2,2,Row House,2013,23.1
+2491,Bengaluru,Indiranagar,1760,4,2,Independent House,2020,271.81
+2492,Bengaluru,Electronic City,2712,4,4,Independent House,2004,184.68
+2493,Davanagere,MCC B Block,2074,4,2,Row House,2018,49.52
+2494,Mysuru,Dattagalli,1866,3,1,Apartment,2003,53.33
+2495,Shivamogga,Sagar Road,2491,2,2,Row House,2003,48.23
+2496,Mysuru,Bogadi,1312,3,2,Row House,2007,40.34
+2497,Bengaluru,Yelahanka,1469,1,1,Apartment,2019,83.48
+2498,Hubballi,Navanagar,1506,4,1,Apartment,2012,43.68
+2499,Mysuru,Nazarbad,577,1,1,Studio,2014,22.26
+2500,Mysuru,Hebbal,2068,3,1,Apartment,2002,53.16
+2501,Shivamogga,Kuvempu Nagar,1880,4,3,Independent House,2006,56.87
+2502,Bengaluru,HSR Layout,668,4,1,Apartment,2007,61.45
+2503,Mysuru,Dattagalli,1157,4,2,Row House,2022,47.73
+2504,Bengaluru,Indiranagar,2400,5,5,Villa,2015,492.09
+2505,Hubballi,Deshpande Nagar,613,3,1,Row House,2002,21.59
+2506,Tumakuru,Mandipet,1637,4,3,Apartment,2001,33.57
+2507,Mysuru,Jayalakshmipuram,4467,5,3,Villa,2006,238.17
+2508,Tumakuru,Kyathasandra,2079,1,1,Apartment,2002,32.85
+2509,Tumakuru,Mandipet,1865,1,1,Apartment,2003,33.74
+2510,Belagavi,Nehru Nagar,4831,3,3,Villa,2017,166.51
+2511,Bengaluru,Indiranagar,4016,3,3,Villa,2010,684.12
+2512,Tumakuru,B H Road,2831,2,4,Independent House,2022,83.37
+2513,Hubballi,Shivaji Nagar,1180,2,1,Apartment,2023,34.39
+2514,Mysuru,Hebbal,891,2,1,Row House,2007,27.58
+2515,Belagavi,Shastri Nagar,3761,4,5,Villa,2012,145.89
+2516,Hubballi,Vidyanagar,3336,5,4,Villa,2011,149.65
+2517,Bengaluru,Indiranagar,2760,4,3,Independent House,2003,383.24
+2518,Bengaluru,Electronic City,3207,2,3,Independent House,2011,216.61
+2519,Tumakuru,Vasavi Nagar,2384,4,2,Row House,2005,45.2
+2520,Bengaluru,Indiranagar,676,3,2,Apartment,2003,70.13

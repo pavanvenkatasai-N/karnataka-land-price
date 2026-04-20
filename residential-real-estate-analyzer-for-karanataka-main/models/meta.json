@@ -1,0 +1,97 @@
+{
+  "cities": [
+    "Belagavi",
+    "Bengaluru",
+    "Davanagere",
+    "Hubballi",
+    "Mangaluru",
+    "Mysuru",
+    "Shivamogga",
+    "Tumakuru"
+  ],
+  "city_localities": {
+    "Belagavi": [
+      "Angol",
+      "Camp Area",
+      "Mahantesh Nagar",
+      "Nehru Nagar",
+      "Shastri Nagar",
+      "Tilakwadi",
+      "Vadgaon"
+    ],
+    "Bengaluru": [
+      "Bannerghatta Road",
+      "Electronic City",
+      "HSR Layout",
+      "Indiranagar",
+      "Jayanagar",
+      "Koramangala",
+      "Marathahalli",
+      "Sarjapur Road",
+      "Whitefield",
+      "Yelahanka"
+    ],
+    "Davanagere": [
+      "Hadadi Road",
+      "Kondajji Layout",
+      "MCC B Block",
+      "PJ Extension",
+      "SS Layout",
+      "Venkatesh Layout"
+    ],
+    "Hubballi": [
+      "Deshpande Nagar",
+      "Gokul Road",
+      "Keshwapur",
+      "Navanagar",
+      "Shivaji Nagar",
+      "Tarihal",
+      "Vidyanagar"
+    ],
+    "Mangaluru": [
+      "Balmatta",
+      "Bejai",
+      "Bondel",
+      "Derebail",
+      "Kadri",
+      "Kankanady",
+      "Kuloor",
+      "Pandeshwar"
+    ],
+    "Mysuru": [
+      "Bogadi",
+      "Dattagalli",
+      "Hebbal",
+      "Jayalakshmipuram",
+      "Kuvempunagar",
+      "Nazarbad",
+      "Saraswathipuram",
+      "Vijayanagar"
+    ],
+    "Shivamogga": [
+      "Jyothi Nagar",
+      "Kuvempu Nagar",
+      "Nehru Nagar",
+      "Sagar Road",
+      "Shivaji Circle",
+      "Vinoba Nagar"
+    ],
+    "Tumakuru": [
+      "B H Road",
+      "Kyathasandra",
+      "Mandipet",
+      "SS Puram",
+      "Tiptur Road",
+      "Vasavi Nagar"
+    ]
+  },
+  "property_types": [
+    "Apartment",
+    "Independent House",
+    "Row House",
+    "Studio",
+    "Villa"
+  ],
+  "mae": 10.15,
+  "r2": 0.9548
+}

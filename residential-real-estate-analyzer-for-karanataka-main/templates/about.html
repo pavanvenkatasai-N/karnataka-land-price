@@ -1,0 +1,281 @@
+{% extends "base.html" %}
+{% block title %}About – Karnataka Real Estate Analyzer{% endblock %}
+
+{% block content %}
+
+<!-- ── Page Header ────────────────────────────────────────────────────── -->
+<section class="page-header">
+  <div class="container text-center">
+    <div class="hero-badge mb-3"><i class="bi bi-info-circle me-1"></i>About This Project</div>
+    <h1 class="page-title">Karnataka Real Estate <span class="text-accent">Analyzer</span></h1>
+    <p class="page-sub">A BCA Final Year Major Project built with Machine Learning & Flask</p>
+  </div>
+</section>
+
+<!-- ── Project Overview ───────────────────────────────────────────────── -->
+<section class="section-light py-5">
+  <div class="container">
+    <div class="row g-5 align-items-center mb-5">
+      <div class="col-lg-6">
+        <span class="section-badge">Project Overview</span>
+        <h2 class="section-title mt-2">What Is This Platform?</h2>
+        <p class="text-muted">
+          The <strong>Residential Real Estate Analyzer for Karnataka</strong> is a full-stack
+          web application that uses <strong>Machine Learning</strong> to predict residential
+          property prices within major cities and districts of Karnataka, India.
+        </p>
+        <p class="text-muted">
+          It enables users to estimate current property prices, compare values across
+          different localities in the same city, and forecast future property values for
+          5 and 10 years using compound growth modeling.
+        </p>
+        <div class="row g-3 mt-2">
+          <div class="col-6">
+            <div class="about-stat"><span>2,520+</span><small>Property Records</small></div>
+          </div>
+          <div class="col-6">
+            <div class="about-stat"><span>8</span><small>Karnataka Cities</small></div>
+          </div>
+          <div class="col-6">
+            <div class="about-stat"><span>58+</span><small>Localities</small></div>
+          </div>
+          <div class="col-6">
+            <div class="about-stat"><span>200</span><small>RF Estimators</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="tech-stack-card">
+          <h5 class="mb-4"><i class="bi bi-layers-fill me-2 text-accent"></i>Technology Stack</h5>
+          <div class="tech-grid">
+            {% set techs = [
+              ("bi-filetype-html","HTML5","Structure & markup"),
+              ("bi-filetype-css","CSS3 + Bootstrap 5","Responsive design"),
+              ("bi-javascript","JavaScript","Interactivity & charts"),
+              ("bi-filetype-py","Python 3","Backend language"),
+              ("bi-server","Flask","Web framework"),
+              ("bi-robot","Scikit-learn","Machine learning"),
+              ("bi-diagram-3","Random Forest","ML algorithm"),
+              ("bi-database","SQLite","Database storage"),
+            ] %}
+            {% for icon, name, desc in techs %}
+            <div class="tech-item">
+              <div class="tech-icon"><i class="bi {{ icon }}"></i></div>
+              <div>
+                <div class="tech-name">{{ name }}</div>
+                <div class="tech-desc">{{ desc }}</div>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Machine Learning Section ────────────────────────────────── -->
+    <div class="row g-4 mb-5">
+      <div class="col-12">
+        <div class="ml-info-card">
+          <div class="row g-4">
+            <div class="col-lg-6">
+              <h4><i class="bi bi-cpu me-2 text-accent"></i>Machine Learning Model</h4>
+              <p class="text-muted">
+                The prediction engine uses a <strong>Random Forest Regressor</strong> —
+                an ensemble learning method that builds multiple decision trees and averages
+                their outputs to produce robust, accurate price estimates.
+              </p>
+              <h6 class="mt-3 mb-2">Training Features</h6>
+              <div class="feature-pill-list mb-3">
+                <span class="feature-pill">City</span>
+                <span class="feature-pill">Locality</span>
+                <span class="feature-pill">Area (sq ft)</span>
+                <span class="feature-pill">Bedrooms</span>
+                <span class="feature-pill">Bathrooms</span>
+                <span class="feature-pill">Property Type</span>
+                <span class="feature-pill">Property Age</span>
+              </div>
+              <h6 class="mt-3 mb-2">Model Parameters</h6>
+              <ul class="param-list">
+                <li><strong>n_estimators:</strong> 200</li>
+                <li><strong>max_depth:</strong> None (full depth)</li>
+                <li><strong>min_samples_leaf:</strong> 2</li>
+                <li><strong>train/test split:</strong> 80% / 20%</li>
+                <li><strong>random_state:</strong> 42</li>
+              </ul>
+            </div>
+            <div class="col-lg-6">
+              <h4><i class="bi bi-diagram-3 me-2 text-accent"></i>How Random Forest Works</h4>
+              <div class="rf-steps">
+                <div class="rf-step">
+                  <span class="rf-step-num">1</span>
+                  <div>
+                    <strong>Bootstrap Sampling</strong>
+                    <p>200 random subsets are drawn from the training data (with replacement).</p>
+                  </div>
+                </div>
+                <div class="rf-step">
+                  <span class="rf-step-num">2</span>
+                  <div>
+                    <strong>Tree Building</strong>
+                    <p>A decision tree is built for each subset, splitting on random feature subsets.</p>
+                  </div>
+                </div>
+                <div class="rf-step">
+                  <span class="rf-step-num">3</span>
+                  <div>
+                    <strong>Ensemble Prediction</strong>
+                    <p>All 200 trees predict independently and their results are averaged.</p>
+                  </div>
+                </div>
+                <div class="rf-step">
+                  <span class="rf-step-num">4</span>
+                  <div>
+                    <strong>Final Output</strong>
+                    <p>The averaged prediction gives a robust estimate with reduced overfitting.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Dataset ────────────────────────────────────────────────── -->
+    <div class="row g-4 mb-5">
+      <div class="col-12">
+        <div class="dataset-card">
+          <h4 class="mb-3"><i class="bi bi-table me-2 text-accent"></i>Dataset Information</h4>
+          <p class="text-muted mb-3">
+            The system uses a curated synthetic dataset of <strong>2,520 residential property records</strong>
+            across 8 major Karnataka cities, designed to reflect realistic market conditions.
+          </p>
+          <div class="table-responsive">
+            <table class="table about-table">
+              <thead>
+                <tr>
+                  <th>Field</th><th>Type</th><th>Description</th><th>Example</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>city</td><td>Text</td><td>City in Karnataka</td><td>Bengaluru</td></tr>
+                <tr><td>locality</td><td>Text</td><td>Neighbourhood/area</td><td>Whitefield</td></tr>
+                <tr><td>area_sqft</td><td>Numeric</td><td>Carpet area in square feet</td><td>1200</td></tr>
+                <tr><td>bedrooms</td><td>Integer</td><td>Number of bedrooms (BHK)</td><td>2</td></tr>
+                <tr><td>bathrooms</td><td>Integer</td><td>Number of bathrooms</td><td>2</td></tr>
+                <tr><td>property_type</td><td>Categorical</td><td>Type of property</td><td>Apartment</td></tr>
+                <tr><td>year_built</td><td>Integer</td><td>Year of construction</td><td>2018</td></tr>
+                <tr><td>price_lakhs</td><td>Float</td><td>Price in Indian Lakhs (₹)</td><td>85.50</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Project Structure ─────────────────────────────────────── -->
+    <div class="row g-4 mb-5">
+      <div class="col-lg-6">
+        <div class="folder-card">
+          <h5><i class="bi bi-folder2-open me-2 text-accent"></i>Project Structure</h5>
+          <pre class="folder-tree">
+karnataka-real-estate/
+├── app.py              ← Flask application
+├── model.py            ← ML model logic
+├── database.py         ← SQLite database
+├── real_estate.db      ← Database file
+├── requirements.txt    ← Dependencies
+├── dataset/
+│   ├── generate_dataset.py
+│   └── karnataka_properties.csv
+├── models/
+│   ├── rf_model.joblib
+│   ├── encoders.joblib
+│   └── meta.json
+├── static/
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       ├── main.js
+│       ├── charts.js
+│       └── results.js
+└── templates/
+    ├── base.html
+    ├── index.html
+    ├── predict.html
+    ├── results.html
+    └── about.html</pre>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="folder-card">
+          <h5><i class="bi bi-terminal me-2 text-accent"></i>How to Run Locally</h5>
+          <div class="run-steps">
+            <div class="run-step">
+              <span class="run-num">1</span>
+              <div>
+                <strong>Install dependencies</strong>
+                <code>pip install -r requirements.txt</code>
+              </div>
+            </div>
+            <div class="run-step">
+              <span class="run-num">2</span>
+              <div>
+                <strong>Generate dataset</strong>
+                <code>python dataset/generate_dataset.py</code>
+              </div>
+            </div>
+            <div class="run-step">
+              <span class="run-num">3</span>
+              <div>
+                <strong>Train ML model</strong>
+                <code>python model.py</code>
+              </div>
+            </div>
+            <div class="run-step">
+              <span class="run-num">4</span>
+              <div>
+                <strong>Run the server</strong>
+                <code>python app.py</code>
+              </div>
+            </div>
+            <div class="run-step">
+              <span class="run-num">5</span>
+              <div>
+                <strong>Open in browser</strong>
+                <code>http://localhost:5000</code>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Cities & Localities ──────────────────────────────────── -->
+    <div class="row g-4">
+      <div class="col-12">
+        <div class="section-header text-center mb-4">
+          <span class="section-badge">Coverage</span>
+          <h3 class="section-title">Cities & Localities Covered</h3>
+        </div>
+        <div class="row g-3">
+          {% for city, localities in meta["city_localities"].items() %}
+          <div class="col-md-6 col-lg-3">
+            <div class="locality-card">
+              <h6 class="locality-city">{{ city }}</h6>
+              <div class="locality-list">
+                {% for loc in localities %}
+                <span class="locality-tag">{{ loc }}</span>
+                {% endfor %}
+              </div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+{% endblock %}
